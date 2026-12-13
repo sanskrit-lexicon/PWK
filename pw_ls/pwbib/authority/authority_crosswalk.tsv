@@ -1,0 +1,847 @@
+# abbrev	pwbib1_num	authority_id	authority_expansion	key_kind	dup_group_size
+ĀŚV.ŚR.	001	1001	ĀŚVALĀYANA's ŚRAUTASŪTRA in der Bibl. ind.	normalized	1
+ĀŚV.GṚHY.	002	1002	ĀŚVALĀYANA'S GṚHYASŪTRA; Ausg. von STENZLER.	normalized	1
+ĀŚV.GṚHY. PARIŚ.	003	1003	PARIŚIṢṬA ZU ĀŚV. GṚHY. in der Bibl. ind.	normalized	1
+AGNI-P.	004	1004	AGNIPURĀṆA in der Bibl. ind.	exact	1
+AIT.ĀR.	005	1005	AITAREYĀRAṆYAKA in der Bibl. ind. In der Regel citirt nach Seite und Zeile (KERN und ROTH).	normalized	1
+AIT.BR.	006	1006	AITAREYABRĀHMAṆA, Ausg. von HAUG.	normalized	1
+AIT.UP.	007	1007	AITAREYOPANIṢAD in der Bibl. ind.	normalized	1
+AK.	008	1008	AMARAKOŚA, Ausg. von LOISELEUR DESLONGCHAMPS.	exact	1
+ĀCĀRĀDARŚA	009	1009	[unknown literary source]	exact	1
+AMṚT.UP.	010	1010	AMṚTABINDŪPANIṢAD in der Bibl. ind. (GELDNER und ROTH).	normalized	1
+ĀNANDAG.	011	1011	ĀNANDAGIRI, Glossator zu ŚAṂKARĀCĀRYA'S Comm. zu BṚH. ĀR. UP. in der Bibl. ind. (KERN).	exact	1
+ANUKR. zu ṚV.	012	1012	ANUKRAMAṆIKĀ zu ṚV. im Comm. SĀYAṆA'S.	exact	1
+ĀPAST.	013	1013	ĀPASTAMBA'S DHARMASŪTRA, Ausg. von BÜHLER.	exact	1
+ĀPAST.ŚR.	014	1014	ĀPASTAMBA'S ŚRAUTASŪTRA, Hdschr. (GARME und ROTH).	normalized	1
+ĀRYABH.	015	1015	ĀRYABHAṬA Ausg. von KERN (KERN).	exact	1
+ĀRYAV.	016	1016	ĀRYAVIDYĀSUDHĀKARA, Bombay 1868 (KERN).	exact	1
+ĀRṢ.BR.	017	1017	ĀRṢEYABRĀHMAṆA, Ausg. von BURNELL.	normalized	1
+ĀRUṆ. UP.	018	1018	ĀRUṆEYOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).	exact	1
+ĀTMOPAN.	019	1019	ĀTMOPANIṢAD in der Bibl. ind. (GELDER und ROTH).	exact	1
+AV.	020	1020	ATHARVAVEDA, Ausg. von ROTH und WHITNEY (ROTH).	exact	1
+AV.JYOT.	021	1021	JYOTIṢA zum AV. , Hdschr. (ROTH).	normalized	1
+AV.PAIPP.	022	1022	AV. der PAIPPALĀDA-Schule, Hdschr. (ROTH).	normalized	1
+AV.PARIŚ.	023	1023	PARIŚIṢṬA zum AV. , Hdschr. (ROTH).	normalized	1
+AV.PRĀYAŚC.	024	1024	PRĀYAŚCITTA zum AV. , Hdschr. (ROTH).	normalized	1
+BĀDAR.	025	1025	BĀDARĀYAṆA'S BRAHMASŪTRA in der Bibl. ind.	exact	1
+BĀLAR.	027	1027	BĀLARĀMĀYAṆA, Benares 1869 (KERN).	exact	1
+Beitr. z. K. d. ig. Spr.	028	1028	Beiträge zur Kunde der indogermanischen Sprachen.	exact	1
+BENF. Chr.	029	1029	BENFEY'S Chrestomathie.	exact	1
+BHAG.	030	1030	BHAGAVADGITĀ, Ausg. von SCHLEGEL.	exact	1
+BHĀG.P.	031	1031	BHĀGAVATAPURĀṆA. Die 9 ersten Skandha nach BURNOUF's. Ausgabe, wenn nicht ausdrücklich. ed. Bomb. hinzugefügt wird; die letzten Skandha nach der ed. Bomb. In Klammern eingeschlossene Zahlen verweisen auf ed. Bomb.	normalized	1
+BHĀR.NĀṬYAŚ.	032	1032	BHĀRATĪYANĀṬYAŚĀSTRA am Schluss von DAŚAR. in der Bibl. ind.	normalized	1
+BHĀṢĀP.	033	1033	BHĀṢĀPARICCHEDA in der Bibl. ind.	exact	1
+BHAṬṬ.	034	1034	BHAṬṬIKĀVYA, Calcutta 1828.	exact	1
+BHĀVAPR.	035	1035	BHĀVAPRAKĀŚA, Calcutta 1875 und Hdschr. (ROTH).	exact	1
+BHAVIṢYOTT.P.	036	1036	BHAVIṢYOTTARAPURĀṆA nach Citaten in andern Werken.	normalized	2
+BHOJA-CAR.	037	1037	BHOJACARITRA, Madras 1862 (STENZLER).	exact	1
+BHOJA-PR.	038	1038	BHOJAPRABANDHA, Benares 1925(KERN).	exact	1
+Bibl.ind.	039	1039	Bibliotheca indica.	normalized	1
+BĪJAG.	040	1040	BĪJAGAṆITA, Calcutta 1846(KERN).	exact	1
+BRAHMABINDŪP.	041	1041	BRAHMABINDŪPANIṢAD in der Bibl. ind. (GELDER uns ROTH).	exact	1
+BRAHMA-P.	042	1042	BRAMAPURĀṆA nach Citaten in verschiedenen Werkes.	exact	1
+BRAHMAS.	043	1043	BĀDAR.	exact	1
+BRAHMOP.	044	1044	BRAHMOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).	exact	1
+BṚHADD.	045	1045	BṚHADDEVATĀ.	exact	1
+BṚH.ĀR.UP.	046	1046	BṚHADĀRAṆYAKOPANIṢAD in der Bibl. ind.	normalized	1
+BÜHLER, Rep.	047	1047	Detailed Report of a Tour in search of Sanskrit Mss. made. in Kāsmir, Rajputana, and Central India. By G. BÜHLER, Bombay 1877.	exact	1
+BÜHL.GUZ.	048	1048	Catalogue of S. Mss. fromm Guzerat etc. by G. BÜHLER. Bombay 1871-1873 (ROTH).	normalized	1
+BURN. Intr.	049	1049	BURNOUF, Introdution a l'historie du Buddhisme Indien.	exact	1
+ŚABDAC.	050	1050	ŚABDACANDRIKĀ, nach GOLDSTÜCKER.	exact	1
+ŚĀK.	051	1051	ŚĀKUNTALA, Ausg. von BÖHTLINGK, wenn nicht ausdrücklich PISCH. (PISCHEL) oder PRAMAC. (PREMACANDRA) hinzugefügt wird.	exact	2
+ŚĀṆḌ.	053	1053	The Aphorisms of SĀṆḌILYA in der Bibl. ind.	exact	1
+ŚĀNT.	057	1057	ŚĀNTANAVA'S PHIṬSŪTRA, AUSG. VON KIELHORN.	exact	1
+ŚAT.BR.	060	1060	ŚATAPATHABRĀHMAṆA, nach WEBER'S Index.	normalized	1
+Cat.NW.PR.	062	1062	A Catalogue of S. Mss. in private libarties of the North-Western Provinves. I. Benares 1874 (ROTH).	normalized	1
+ŚATR.	063	1063	ŚATRUṂJAYAMĀHĀTMYA, Ausg. von WEBER.	exact	1
+Chr.	065	1065	BÖHTLINGK'S Sanskrit-Chresthomathie, 2te Aufl.	exact	1
+ŚIŚ.	066	1066	ŚIŚUPĀLAVADHA, Calcutta 1815.	exact	1
+ŚIRA-UP.	067	1067	ŚIRAUPANIṢAD in der Bibl. ind. (GELDNER und ROTH).	exact	1
+COLEBR.Alg.	068	1068	COLEBROOKE, Algebra with Arithmetic and Mensuration u. s. w. London 1817.	normalized	1
+COLEBR.Misc.Ess.	069	1069	Miscellaneous Essays by H. T. COLEBROOKE. London. 1837.	normalized	1
+ŚRĪP.	070	1070	ŚRĪPATI.	exact	1
+ŚULBAS.	071	1071	ŚULBASŪTRA in der Zeitschirft The Pandit IX. X und New Series I (CAPELLER).	exact	1
+ŚVETĀŚV. UP.	072	1072	ŚVETĀŚVATAROPANIṢAD in der Bibl. ind.	exact	1
+DAŚAK.	073	1073	DAŚAKUMĀRA, Ausg. von BÜHLER (CAPELLER).	exact	1
+DAŚAR.	074	1074	DAŚARŪPA in der Bibl. ind.	exact	1
+DAIV.BR.	075	1075	DAIVATABRĀHMAṆA, Calcutta 1875 und Ausg. von BURNELL. Mangalore 1873 (ROTH).	normalized	1
+DEVATĀDHY.BRĀHM.	076	1076	DAIV. BR. <NF>	normalized	1
+DHAMMAP.	077	1077	DHAMMAPADA, Ausg. von FAUṢÖLL.	exact	1
+DHANV.	078	1078	DHANVANTARI'S Wörterbuch, Hdschr. (ROTH).	exact	1
+DHĀTUP.	079	1079	DHĀTUPĀṬHA, Ausg. von WESTERGAARD.	exact	1
+DHYĀNAB. UP.	080	1080	DHYĀNABINDŪPANIṢAD in der Bibl. ind. (GELDNER und ROTH).	exact	1
+DHŪRTAN.	081	1081	DHŪRTANĀṬAKA, Hdschr. (CAPELLER).	exact	1
+DHŪRTAS.	082	1082	DHŪRTASAMĀGAMA in LASSEN'S Anthologie.	exact	2
+DH.V.	083	1083	DHANAṂJAYAVIJAYA, Calcutta 1871 (CAPELLER).	normalized	1
+DIVYĀVAD.	084	1084	DIVYĀVADĀNA, Hdschr. (SCHIEFNER).	exact	1
+JĀBĀLOP.	085	1085	JĀBĀLOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).	exact	1
+JAIM.	086	1086	JAIMINI'S Mimāṃsādarśana in der Bibl. ind.	exact	1
+JAIM.BHĀR.	087	1087	JAIMINI'S BHĀRATA, nach Citaten in Ind. St. <NF>	normalized	1
+GAL.	088	1088	GALANOS's Wörterbuch, Abschrift von WEBER;vgl. Monatsbericht der Kön. Pr. Akad. der Wissensch. 1876, S. 801. fgg. (CAPELLER).	exact	1
+GAṆAR.	090	1090	GAṆARATNAMAHODADHI, nach der im Druck befindlichen Ausg. von EGGELING. Nur ein paar Mal gelegentlich citirt.	exact	1
+GAṆIT.	091	1091	GAṆITĀDHĀYA in BHĀSKARA'S SIDDHĀNTA ŚIROMAṆI, Benares 1866(KERN).	exact	1
+GAṆIT.ADHIM.	092	1092	GAṆITA, ADHIMĀSANIRṆAYA (KERN).	normalized	1
+GAṆIT.BHAGAṆ.	093	1093	GAṆITA, BHAGAṆĀDHYĀYA (KERN).	normalized	1
+GAṆIT.GRAH.	094	1094	GAṆITA, GRAHĀNAYADHĀYA (KERN).	normalized	1
+GAṆIT.PRATYABD.	095	1095	GAṆITA, PRATYABDAŚUDDI (KERN).	normalized	1
+GAṆIT.TRIPR.	096	1096	GAṆITA, TRIPRAŚANĀDHIKĀRA (KERN).	normalized	1
+GARBHOP.	097	1097	GARBHOPANIṢAD in Bibl. ind. (GELDNER und ROTH).	exact	1
+GAUḌAP.	098	1098	GAUḌAPĀDA, Commentator der SĀṂKHYAKĀRIKĀ.	exact	1
+GAUT.	099	1099	GAUTAMA'S DHARMAŚĀSTRA, Ausg. von STENZLER.	exact	1
+GĪT.	100	1100	GĪTAGOVINDA, Ausg. von LASSEN.	exact	1
+GOBH.	101	1101	GOBHILA'S GṚHYASŪTRA in der Bibl. ind. (ROTH).	exact	1
+GOLĀDHY.	102	1102	BHĀSKARA'S GOLĀDHYĀYA (KERN).	exact	1
+GOLD.	103	1103	GOLDSTÜCKER'S Wörterbuch	exact	1
+GOP.BR.	104	1104	GOPATHABRĀHMAṆA in der Bibl. ind. (ROTH).	normalized	1
+GOVINDĀN.	105	1105	GOVINDĀNANDA, Glossator zu ŚAṂKARĀCĀRYA'S Comm. zu BĀDAR. (KERN).	exact	1
+H.	106	1106	HEMACANDRA'S ABHIDHĀNACINTĀMAṆI, Ausg. von BÖHTLINGK und RIEU.	exact	1
+HALĀY.	107	1107	HALĀYUDHA'S Wörterbuch, Ausg. von AUFRECHT.	exact	1
+H.an.	108	1108	HEMACANDRA'S ANEKĀRTHASAṂGRAHA.	normalized	1
+HĀR.	109	1109	HĀRĀVALI.	exact	1
+HARISV.	110	1110	HarisvAmin	exact	1
+HARIV.	111	1111	HARIVAṂŚA. Mit einer Zahi die ältere Calc. Ausg. gemeint, drei Zahlen die neuere lithographirte.	exact	1
+HARṢAC.	112	1112	HARṢACARITA, Calcutta 1876 (KERN).	exact	1
+HĀSY.	113	1113	HĀSYĀRṆAVA, Bombay 1757 und Hdschr. (CAPELLER).	exact	2
+HAUG, Acc.	114	1114	HAUG, Ueber das Wesen und den Werth des vedischen Accents. München 1874.	exact	1
+HEMĀDRI	115	1115	HEMĀDRI'S CATURVARGACINTĀMAṆI in der Bibl. ind.	exact	1
+HEM.YOG.	116	1116	HEMACANDRA'S YOGAŚĀSTRA in Z. d. d. m. G. 28. Aus einem hdschr. Comm. hat WINISCH manche Berichtigung und Erklärung mir bereitwilligst zukommen lassen.	normalized	1
+HEM.Pr.Gr. ed. Bomb.	117	1117	HEMACANDRA's Prākrit-Grammatik, Bombay (STENZLER)	normalized	1
+HIḌ.	118	1118	HIḌIMBAVADHA, Ausg. von Bopp.	exact	1
+HIT.	119	1119	HITOPADEŚA, Ausg. von SCHLEGEL und LASSEN.	exact	1
+Ind.Antiq.	123	1123	Indian Antiquary (ROTH).	normalized	1
+Ind.St.	124	1124	Indische Studien von WEBER.	normalized	1
+YOGAS.	125	1125	YOGASŪTRA.	exact	1
+YOGAT.UP.	126	1126	YOGATATTVOPANIṢAD in der Bibl. ind. (GELDNER und ROTH)	normalized	1
+KĀŚ.	129	1129	KĀŚIKĀ VṚTTI in der Zeitschrift The PANDIT VII. fgg.	exact	1
+KĀD.	130	1130	KĀDAMBARĪ, Calcutta Saṃvat 1919 (KERN).	exact	2
+CAKR.	131	1131	CAKRADATTA, Commentator von CARAKA und SUŚRUTA, Hdschr. (ROTH).	exact	1
+KĀLAC.	132	1132	KĀLACAKRA, Hdschr. (SCHIEFNER).	exact	1
+KĀM.NĪTIS.	133	1133	KĀMANDAKĪYANĪTISĀRA in der Bibl. ind.	normalized	1
+KAṆ.	134	1134	KAṆĀDA'S VAIŚEṢIKADARŚANA in der Bibl. ind.	exact	1
+KĀṆḌ.	135	1135	KĀṆḌŪPĀKHYĀNA in LA.	exact	1
+CAṆḌAK.	136	1136	KṢEMĪŚVARA'S CAṆḌAKAUŚIKA (PISCHEL).	exact	1
+KAP.	137	1137	KAPILA'S SĀṂKHYAPRAVACANA. Einen vollständigen Index hat WINDISCH ZU Verfügung gestellt.	exact	1
+KARMAPR.	140	1140	KARMAPRADĪPA (STENZLER). Steht unter dem falschen Titel KĀTYĀYANASMṚTI im DHARMAŚĀSTRASAṂGRAHA, Vol. I, S 603-644.	exact	1
+KĀṬH.	141	1141	KĀṬHAKA (WEBER).	exact	2
+KATHĀS.	142	1142	KATHĀSARITSĀGARA, Ausg. von BROCKHAUS.	exact	1
+KĀTY.ŚR.	143	1143	KĀTYĀYANA'S ŚRAUTASŪTRA, nach WEBER'S Index.	normalized	1
+KĀTY. DH.	144	1144	KĀTYĀYANA'S DHARMAŚĀSTRA (STENZLER).	exact	1
+KĀTY. SNĀNAS.	145	1145	KĀTYĀYANA'S SNĀNASŪTRA (STENZLER).	exact	1
+KAUŚ.	146	1146	KAUŚIKA'S SŪTRA zum AV. , Hdschr. (ROTH und WEBER).	exact	1
+CAURAP.	147	1147	CAURAPAÑCĀŚIKĀ, Ausg. von BOHLEN.	exact	1
+KAUṢ. ĀR.	148	1148	KAUṢITAKĀRAṆYAKA (WEBER).	exact	1
+KAUṢ. UP.	149	1149	KAUṢITAKIBRĀHMAṆOPANIṢAD in der Bibl. ind.	exact	1
+KAUTUKAR.	150	1150	KAUTUKARATNĀKARA, Hdschr. (CAPELLER).	exact	1
+KĀVYAPR.	151	1151	KĀVYAPRAKĀŚA, Calcutta 1866. Nach Ullāsa und Sūtra citirt, wenn nicht S. (Seite) und Z. (Zeile) hinzungefügt werden.	exact	1
+KENOP.	152	1152	KENOPANIṢAD in der Bibl. ind.	exact	1
+CHANDOM.	153	1153	CHANDOMAÑJARI, herusg. von BROCKHAUS in Berichte über die Verhadlungen der Kön. Sächsischen Gesellschaft der Wissenschaftten zu Leipzig Phil. -hist. Kl. Bd. VI, 1854.	exact	1
+CHĀND. UP.	154	1154	CHĀNDOGYOPANIṢAD in der Bibl. ind.	exact	1
+KIR.	155	1155	KIRĀTĀRJUNIYA, Calcutta 1814.	exact	1
+KṚṢIS.	156	1156	PARĀŚARA'S KṚṢISAṂGRAHA, Calcutta 1862(ROTH).	exact	1
+KṢITĪŚ.	157	1157	KṢITĪŚAVAṂŚĀVALĪCARITA, Ausg. von PERTSCH.	exact	1
+KṢURIKOP.	158	1158	KṢURIKOPANIṢAD in der Bibl. ind.	exact	1
+KULL.	159	1159	KULLŪKA, Commentator des MANU.	exact	1
+KUMĀRAS.	160	1160	KUMĀRASAṂBHAVA, Ausg. von STENZLER.	exact	2
+KUMĀRASV.	161	1161	KUMĀRASVĀMIN, Commentator des PRATĀPAR. (PISCHEL).	exact	1
+KUSUM.	162	1162	KUSUMĀÑJALI, Ausg. von COWELL.	exact	1
+KUVALAY.	163	1163	KUVALAYĀNANDA. , nach zwei lithogr. Ausgg.	exact	1
+LA.	164	1164	LASSEN'S Anthologie 3te Ausg.	exact	1
+LAGHUK.	165	1165	LAGHUKAUMUDĪ, Ausg. von BALLANTYNE, Benares 1876(CAPELLER).	exact	1
+LALIT.	166	1166	LALITAVISTARAPURĀṆA in der Bibl. ind. (KERN).	exact	1
+LĀṬY.	167	1167	LĀṬYĀYANA'S ŚRAUTASŪTRA in der Bibl. ind.	exact	1
+LĪLĀV.	168	1168	BHĀSKARA'S LĪLĀVATĪ, Calcutta 1846 (KERN).	exact	1
+L. K.	169	1169	LAGHUK.	exact	1
+Lot. de la b. l.	170	1170	BURNOUF, Lotus de la bonne loi.	exact	1
+M.	171	1171	MĀNAVADHARMAŚĀSTRA.	exact	1
+MADANAV.	172	1172	MADANAPĀLA'S MADANAVINODA, Benares 1869 und Hdschr. (ROTH).	exact	1
+MĀDH. KĀLAN.	173	1173	MĀDHAVA'S KĀLANIRṆAYA (WEBER).	exact	1
+MAHĀBH.	174	1174	MAHĀBHĀṢYA, lith. in Benares.	exact	1
+MAHĀBH. (K.)	175	1175	KIELHORN'S Ausg. des MAHĀBHĀṢYA.	exact	1
+MAHĀVĪRAC.	176	1176	MAHĀVĪRACARITA, Ausg. von TRITHEN.	exact	1
+MAHĪDH.	177	1177	MAHĪDHARA, Commentator der VS.	exact	1
+MAITRYUP.	178	1178	MAITRYUPANIṢAD in der Bibl. ind. Die Accente, die wegen ihrer Fehlerhaftigkeit oft weggelassen oder durch (!) als verdächtig bezeichnet wurden, hat SCHRÖDER einer Hdschr. entnommen.	exact	1
+MAITR. S.	179	1179	MAITRĀYAṆI SAṂHITĀ, zur Herausgabe vorbereitet von L. SCHRÖDER. Da die accentuirten Hdschr. nicht gleich zu Anfang zur Hand waren, konnten einige Accente erst in den Nachträgen angegeben werden (SCHRÖDER).	exact	1
+MĀLATĪM.	180	1180	MĀLATĪMĀDHAVA, nach zwei Ausgaben, Calcutta 1830 und Bombay 1876.	exact	1
+MĀLAV.	181	1181	MĀLAVIKĀGNIMITRA, Ausg. von TULLIBERG.	exact	1
+MĀN. GṚHY.	183	1183	MĀNAVAGṚHYASŪTRA, nach einer Hdschr. in der Universitätsbibliothek zu Bombay (SCHRÖDER).	exact	1
+MĀN. K. S.	184	1184	MĀNAVAKALPASŪTRA, nach Citaten bei GOLD.	exact	1
+MANTRABR.	185	1185	MANTRABRĀHMAṆA, Calcutta 1872(ROTH).	exact	1
+MĀRK. P.	186	1186	MĀRKAṆḌEYAPURĀṆA in der Bibl. ind.	exact	1
+Mat. med.	187	1187	The Materia medica of the Hindus compiled from Sankr. medical works by UDOY CHAND DUTT Civil Medicinal officer. With a Glossary of Indian Plants by GE. KING. Superint. R. Bot. Garden Calc. and the author. Calcutta 1877.	exact	1
+MBH.	189	1189	MAHĀBHĀRATA, citirt nach Parvan, Adhyāya und Śloka der Bomb. Ausg. Die ältere Calcuttaer Ausg. mit zwei Zahlen wird nur dann angeführt, wenn sie eine abweichende Lesart bietet.	exact	2
+MED.	190	1190	MEDINIKOŚA.	exact	1
+MEGH.	192	1192	MEGHADŪTA, Ausg. von STENZLER.	exact	1
+MIT.	193	1193	MITĀKṢARĀ. Bei zwei Zahlen ist der VYAVAHĀRĀDHYĀYA, Calcutta 1829, gemeint, bei zwei Zahlen mit folgendem {%a%} oder {%b%} nebst Angabe der Zeile -- das vollständige Werk in 4to.	exact	1
+M. K. S.	194	1194	[unknown literary source]	exact	1
+MṚCCH.	195	1195	MṚCCHAKAṬIKA, Ausg. von STENZLER. Comm. zu MṚCCH. sind die Auszüge in den Anmerkungen zu meiner Uebersetzung dieses Schauspiels.	exact	1
+MUDRĀR.	196	1196	MUDRĀRĀKṢASA, nach zwei Ausgaben, Calcutta 1831 und 1926 (CAPELLER).	exact	1
+NĀGĀN.	197	1197	NĀGĀNANDA nach zwei Calcuttaer Ausgaben (CAPELLER)	exact	1
+NAIṢ.	198	1198	NAIṢADHACARITA.	exact	1
+NĀR.	199	1199	NĀRADA'S DHARMAŚĀSTRA (JOLLY).	exact	1
+NIGH. PR.	200	1200	NIGHAṆṬUPRAKĀŚA (ROTH).	exact	1
+NĪL.	201	1201	A rational Refutation of the Hindu Phisosphical Systems, by NEHEMIAH NĪLAKAṆṬHA ŚĀSTRĪ GORE. Translated etc. by RITZ-EDWARD HALL. Calcutta 1862.	exact	1
+NĪLAK.	203	1203	NĪLAKAṆṬHA, Commentator des MBH.	exact	1
+NĪLAR. UP.	204	1204	NĪLARUDROPANIṢAD in der Bibl. ind. (GELDNER und ROTH).	exact	1
+NIR.	205	1205	NIRUKTA, Ausg. von ROTH (ROTH).	exact	1
+NYĀYAS.	207	1207	GOTAMA'S NYĀYADARŚANA in der Bibl. ind. Die Ausg. Calcutta 1828 wird durch Beifügung von (1828) bezeichnet. (KERN).	exact	1
+NY. K.	208	1208	NYĀYAKOŚA or Dictionary of the technical Terms of the NYĀYA Philosophy, by BHIMĀCHĀRYA JHALAKIKAR. Bombay 1875.	exact	1
+NṚS. UP.	209	1209	NṚSIṂHATĀPANĪYOPANIṢAD, herausg. von WEBER in Ind. St. 9 und in der Bibl. ind.	exact	1
+P.	210	1210	PĀṆINI.	exact	1
+PARĀŚ.	214	1214	PARĀŚARA'S DHARMAŚĀSTRA (STENZLER).	exact	1
+PĀR. GṚHY.	215	1215	PĀRASKARA'S GṚHYASŪTRA, Ausg. von STENZLER.	exact	1
+PARIBH.	216	1216	PARIBHĀṢĀ in PARIBHĀṢENDUŚEKHARA, Ausg. von KIELHORN.	exact	1
+PAT. zu P.	217	1217	PATAÑJALI ZU PĀṆINI.	exact	1
+PIṆḌOP.	218	1218	PIṆḌOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).	exact	1
+PISCHEL, de Gr. pr.	219	1219	PISCHEL, de Grammaticis prācriticis. Vratislaviae 1874.	exact	1
+PRAB.	220	1220	PRABODHACANDRODAYA, Ausg. von BROCKHAUS.	exact	1
+PRAŚNOP.	221	1221	PRAŚNOPANIṢAD in der Bibl. ind.	exact	1
+PRĀYAŚCITTAT.	222	1222	PRĀYAŚCITTATATTVA (ROTH).	exact	1
+PRAYOGAR.	223	1223	NĀRĀYAṆABHAṬṬA'S PRAYOGARATNA (STENZLER).	exact	1
+PRASANNAR.	224	1224	JAYADEVA'S PRASANNARĀGHAVA (KERN).	exact	1
+PRATĀPAR.	225	1225	PRATĀPARUDRIYA.	exact	1
+PRIY.	226	1226	PRIYADARŚIKĀ, Calcutta 18?? (CAPELLER).	exact	1
+Procc. A. S. B.	227	1227	Proceedings of the Asiatic Society of Bengal.	exact	1
+PUṢPAS.	228	1228	PUṢPASŪTRA (WEBER).	exact	1
+R.	229	1229	RĀMĀYAṆA. Das 1ste und 2te Kāṇḍa nach der Ausg. von SCHLEGEL, das 3--6te nach der von GORRESIO, das 7te nach der Bomb. Ausg., wenn nicht ausdrücklich eine andere Ausgabe genannt ist. Eine eingeklammerte Zahl bezieht ist sich auf ed. Bomb.	exact	1
+RĀJAN.	230	1230	RĀJANIGHAṆṬU, Hdschr. (ROTH).	exact	2
+RĀJAT.	231	1231	RĀJATARAṂGIṆĪ. Die 6 ersten Bücher nach der Ausg. von TROYER. Die Beträge aus dem 7ten und 8ten Buche von KERN.	exact	1
+RAGH.	232	1232	RAGHUVAṂŚA, Ausg. von STENZLER, wenn nicht ed. Calc. hinzuge- fügt wird.	exact	1
+RATNAM.	233	1233	RATNAMĀLĀ. (ROTH).	exact	1
+ROXB.	234	1234	Flora indica or description of Indian Plants. By the late WILLIAM ROXBURGH. Serampore 1832 (ROTH).	exact	1
+ṚTUS.	235	1235	RṬUSAṂHĀRA, Ausg. von BOHLEN.	exact	1
+ṚV.	236	1236	ṚGVEDA (ROTH).	exact	1
+ṚV. PRĀT.	237	1237	PRĀTIŚĀKHYA zum ṚGVEDA.	exact	1
+SĀH. D.	239	1239	SĀHITYADARPAṆA in der Bibl. ind.	exact	1
+SĀY.	240	1240	SĀYAṆA.	exact	1
+SĀMAV. BR.	241	1241	SĀMAVIDHĀNABRĀHMAṆA, Ausg. von BURNELL.	exact	1
+SĀRAS.	246	1246	SĀRASUNDARĪ, ein Commentar zu AK.	exact	1
+SĀRĀV.	247	1247	SĀRĀVALI, citirt bei UTPALA ZU VARĀH. BṚH.	exact	1
+SARVAD.	248	1248	SARVADARŚANASAṂGRAHA in der Bibl. ind. (KERN).	exact	1
+SARVOPAN.	249	1249	SARVOPANIṢATSĀRA in der Bibl. ind. (GELDNER und ROTH).	exact	1
+SĀV.	250	1250	SĀVITRĪ, herausg. von Bopp.	exact	1
+ṢAḌV. BR.	251	1251	ṢAḌVIṂŚABRĀHMAṆA (WEBER).	exact	1
+SIDDH. ŚIR.	252	1252	SIDDHĀNTAŚIROMAṆI (KERN).	exact	1
+Spr.	253	1253	Indische Sprüche, herausg. von O. BÖHTLINGK. 2te Aufl. Von 7614 an in Melanges asiatiques, T. VIII, S. 217. fgg. Ebendaselbst S. 203. fgg. stehen die durch "zu Spr. " bezeichneten Varianten.	exact	1
+S. S. S.	254	1254	SAṂGITASĀRASAṂGRAHA, Calcutta 1932 (CAPELLER).	exact	1
+SUBHĀṢITAR.	255	1255	SUBHĀṢITARATNĀKARA, Bombay 1872.	exact	1
+SUŚR.	256	1256	SUŚRUTA (ROTRH).	exact	1
+SŪRYAD.	258	1258	SŪRYADEVAYAJVAN (KERN).	exact	1
+SŪRYAS.	259	1259	SŪRYASIDDHĀNTA in der Bibl. ind.	exact	1
+SV.	260	1260	SĀMAVEDA (ROTH).	exact	1
+SV. ĀR.	261	1261	ĀRAṆYAKA zum SV. (ROTH).	exact	1
+TAITT. ĀR.	262	1262	TAITTIRĪYĀRAṆYAKA in der Bibl. ind.	exact	1
+TAITT. UP.	263	1263	TAITTIRĪYOPANIṢAD in der Bibl. ind.	exact	1
+TĀṆḌYA-BR.	264	1264	TĀṆḌYABRĀHMAṆA in der Bibl. Im grossen Wörterbuch als PAÑCAV. BR. citirt.	exact	1
+TARKAS.	265	1265	TARKASAṂGRAHA, Allahabad 1849(ROTH).	exact	1
+TATTVAS.	266	1266	TATTVASAMĀSA, Mirzapore 1850(ROTH).	exact	1
+TBR.	267	1267	TAITTIRĪYA BRĀHMAṆA (ROTH).	exact	1
+TRIK.	268	1268	TRIKĀṆḌAŚEṢA.	exact	1
+TS.	269	1269	TAITTIRĪYASAṂHITĀ (ROTH und WEBER).	exact	1
+TS. PRĀT.	270	1270	PRĀTIŚĀKHYA zur TS. , Ausg. von WHITNEY.	exact	1
+UJJVAL.	271	1271	UJJVALADATTA, Commentator der UṆĀDISŪTRA.	exact	1
+UṆĀDIS.	272	1272	UṆĀDISŪTRA, herausg. von AUFRECHT.	exact	1
+UTTARAR.	273	1273	UTTARARĀMACARITRA, nach zwei Ausgaben, Calcutta 1831 und 1862.	exact	1
+VĀGBH.	274	1274	VĀGBHAṬA'S ĀYURVEDADARŚANA (ROTH).	exact	2
+VAJRAS.	275	1275	VAJRASŪCI, Ausg. von WEBER.	exact	1
+VAIDYABH.	276	1276	VAIDYABHĀṢYA (ROTH).	exact	1
+VAITĀN.	277	1277	VAITĀNASŪTRA, Ausg, von GARBE.	exact	1
+VĀYU-P.	278	1278	VĀYUPURĀṆA, nach Citaten in andern Werken.	exact	1
+VĀLAKH.	279	1279	VĀLAKHILYA, die zwischen ṚV. 8, 84 und 49 eingeschobenen Lieder (ROTH).	exact	1
+VĀMANA	280	1280	VĀMANA'S KĀVYĀLAṂKĀRAVṚTTI, Ausg. von CAPELLER.	exact	1
+VARĀH.BṚH.	282	1282	VARĀHAMIHIRA'S BṚHAJJĀTAKA (KERN).	normalized	1
+VARĀH.BṚH.S.	283	1283	VARĀHAMIHIRA'S BṚHATSAṂHITĀ (KERN).	normalized	1
+VARĀH.YOGAY.	284	1284	VARĀHAMIHIRA'S YOGAYĀTRĀ, herausg. von KERN in Ind. St. 10. 14 und 15.	normalized	1
+VARĀH.LAGH.	285	1285	VARĀHAMIHIRA'S LAGHUJĀTAKA. Die zwei ersten Adhjaja herausgegeben von WEBER in Ind. St. 2.	normalized	1
+Vārtt.	286	1286	Vārttika.	exact	1
+VĀS.	287	1287	VĀSANTIKĀ, Hdschr. (CAPELLER).	exact	1
+VĀSAV.	288	1288	VĀSAVADATTĀ in der Bibl. ind.	exact	1
+VEṆĪS.	289	1289	VEṆĪSAṂHĀRA, Ausg. von GRILL (CAPELLER).	exact	1
+Verz. d. B. H.	290	1290	WEBER, Verzeichniss der Berliner Handschriften.	exact	1
+Verz. d. Oxf. H.	291	1291	AUFRECHT, Verzeichniss der Oxforder Handschriften.	exact	1
+VET.	292	1292	VETĀLAPAÑCAVIṂŚATI in LA.	exact	1
+VIDDH.	293	1293	VIDDHAŚĀLABHAÑJIKĀKHYANĀṬIKĀ in der Zeitschrift PRATNAKAMRANANDINI(CAPELLER).	exact	1
+VIKR.	294	1294	VIKRAMORVAŚĪ, Ausg. von BOLLENSEN.	exact	1
+VIṢṆUS.	296	1296	VIṢṆUSŪTRA, zur Herausgabe vorbereitet von Y. JOLLY (JOLLY)	exact	1
+VP.	297	1297	VIṢṆUPURĀṆA ed. Bomb.	exact	1
+VP.²	298	1298	2te Auflage von WILSON's Uebersetzung des VIṢṆUPURĀṆA, herausgegeben von HALL.	exact	1
+VS. PRĀT.	300	1300	PRĀTIŚĀKHYA zu VS in Ind. St. 4.	exact	1
+WEBER, JYOT.	301	1301	WEBER, Ueber den Vedakalender, Namens JYOTIṢAM.	exact	1
+WEBER, KṚṢṆAJ.	302	1302	WEBER, Ueber die KṚṢṆAJANMĀṢṬAMĪ. Berlin 1868.	exact	1
+WEBER, Nax.	303	1303	WEBER, Die vedischen Nachrichten von den naxatra. Berlin 1860.	exact	1
+WILSON, Sel. W.	304	1304	Select Works of H. H. WILSON.	exact	1
+WISE	305	1305	Commentary on the Hindu System of Medicine, by T. A. WISE. Calcutta 1845.	exact	1
+Z. d. d. m. G.	306	1306	Zeitschrift der deutschen morgenlandischen Gesellschaft	exact	1
+ĀNANDAL.	308	2002	ĀNANDALAHARĪ in HAEBELIN's Anthologie.	exact	1
+BAUDH.	309	2003	BAUDHĀYANA, nach Citaten in andern Werken.	exact	2
+BRAHMAVAIV.P.	310	2004	BRAHMAVAIVARTAPURĀṆA.	normalized	1
+ŚĀNTIŚ.	312	2006	ŚĀNTIŚATAKA in HAEBERLIN'S Anthologie.	exact	1
+Cat. GUYAR.	313	2007	A Catalogue of Sanskrit Manuscripts contained in the private libraries of GUYARĀT, KĀṬHIĀVĀD, KATCHCHH, SINDH and KHĀDE'S. Compeld unter the superintendence of G. BÜHLER (ROTH).	exact	1
+ŚKDR.	316	2010	ŚABDAKALPADRUMA.	exact	1
+ŚRUT. (BR. )	318	2012	ŚRUTABODHA, Ausg. von BROCKHAUS.	normalized	1
+CUNNINGHAM, Arch. Surv.	319	2013	CUNNINGHAM, Archaeological Survey of India.	exact	1
+DAŚAK. (1925)	320	2014	DAŚAKUMĀRACARITA, Calcutta [unknown literary source]	exact	1
+DĀY.	321	2015	DĀYABHĀGA, Calcutta 1829.	exact	1
+DEŚĪN.	322	2016	HEMACANDRA'S DEŚĪNĀMĀLĀ, Hdschr. (PISCHEL).	exact	1
+DHŪRTAS.	323	1082	DHŪRTASAMĀGAMA in LASSEN'S Anthologie.	exact	2
+FÜHRER, BṚH.	324	2018	Darstellung der Lehre von den Schriften in BṚHASPATI'S DHARMAŚĀSTRA. Inauguraldissertation von ALOIS ANTON FÜHRER.	exact	1
+GAṆIT.BHAGRAH.	325	2019	GAṆITA, BHAGRAHAYUTYADHIKĀRA (KERN).	normalized	1
+GAṆIT.KAKṢ.	326	2020	GAṆITA, KAKṢĀDHYĀYA (KERN). [unknown literary source]	normalized	1
+GAṆIT.SPAṢṬ.	327	2021	GAṆITA, SPAṢṬĀDHIKĀRA (KERN).	normalized	1
+GĀR. UP.	328	2022	GĀRUḌOPANIṢAD in der Bibl. ind.	exact	1
+JAṬĀDH.	329	2023	JAṬĀDHARA im ŚKDR.	exact	1
+GOLĀDHY.BHUV.	330	2024	GOLĀDHYĀYA, BHUVANAKOŚA (KERN).	normalized	1
+GṚHYĀS.	331	2025	GṚHYĀSAṂGRAHA in der Bibl. ind.	exact	1
+HĀLA.	332	2026	HĀLA. Citirt nach der neuen noch im Druck befindlichen Ausgabe von WEBER (CAPELLER).	exact	1
+HANUM. UP.	334	2028	HANUMADUKTARĀMOPANIṢAD in der Bibl. ind. (GELDNER).	exact	1
+HARIV. LANGL.	335	2029	LANGLOIS' Uebersetzung des Harivaṃśa.	exact	1
+HĀSY.	336	1113	HĀSYĀRṆAVA, Bombay 1757 und Hdschr. (CAPELLER).	exact	2
+HEM.PAR.	337	2031	HEMACANDRA'S PARIŚIṢṬAPARVAN, Hdschr. (JACOBI).	normalized	1
+YOGAŚ.UP.	340	2034	YOGAŚIKHOPANIṢAD in der Bibl. ind. (GELDNER).	normalized	1
+CAITANY.	341	2035	CAITANYACANDRODAYA in der Bibl. ind. (PISCHEL).	exact	1
+KALPAS.	342	2036	KALPASŪTRA, herausg. von H. JACOBI (JACOBI und KERN).	exact	1
+CĀṆ.	343	2037	CĀṆAKYA in HAEBERLIN'S Anthologie.	exact	1
+KAP. (BALL. )	344	X160	[unknown literary source]	normalized	1
+KĀRAṆḌ.	345	2039	KĀRAṆḌAVYŪHA, Calcutta 1873(KERN).	exact	1
+KĀT.	346	2040	KĀTANTRA, heraugsgegeben von EGGELING.	exact	1
+KĀṬH.	347	1141	KĀṬHAKA (WEBER).	exact	2
+KĀṬH. GṚHY.	348	2042	KĀṬHAKAGṚHYASŪTRA, Hdschr. (JOLLY).	exact	1
+KAP. S.	349	2043	KAPIṢṬHALAKAṬHASAṂHITA, Hdschr. (v. SCHRÖDER).	exact	1
+CŪLIKOP.	350	2044	CŪLIKOPANIṢAD in der Bibl. ind. (GELDNER).	exact	1
+VARĀH.LAGHUJ.	351	2045	VARĀHAMIHIRA'S LAGHUJĀTAKA.	normalized	1
+MAGAVY.	352	2046	Ueber zwei Parteischriften zu Gunsten der MAGA, resp. ŚĀKADVIPIYA BRĀHMAṆA. Von A. WEBER.	exact	1
+MAHĀŚ.	353	2047	MAHĀŚĀNTI, Hdschr. (ROTH).	exact	1
+MĀN. ŚR.	355	2049	MĀNAVAŚRAUTASŪTRA, Hdschr. (v. SCHRÖDER).	exact	1
+MĀṆḌ. UP.	356	2050	MĀṆḌŪKYOPANIṢAD in der BIbl. ind.	exact	1
+MOLESW.	357	2051	A Dictionary, Marāṭhi and English, compiled by Y. T. MOLESWORTH, Bombay 1857.	exact	1
+Mon. d. B. A.	358	2052	Monatsberichte der Königlich Preussichen Akademie der Wissenschaften in Berlin.	exact	1
+NIGH.	360	2054	YĀSKA'S NIRUKTA sammt den NIGHAṆṬAVAS, herausgegeben und erläutert von RUDOLPH ROTH.	exact	1
+NIRṆAYAS.	361	2055	NIRṆAYASINDHU.	exact	1
+OPP. Cat.	362	2056	List of Sanskrit Manuscripts in Private libraries of southern India. Compiled, arranged and indexed by GUSTAV OPPERT.	normalized	1
+RĀJAV.	364	2058	RĀJAVALLABHA, nach Citaten ŚKDR.	exact	1
+SETUB.	365	2059	SETUBANDHA, herausgegeben von SIEGFRIED GOLDSCHMIDT.	exact	1
+TAL. BR.	366	2060	A legend from the TALAVAKĀRA or JAIMINĪYA BRĀHMAṆA of the SĀMAVEDA by A. C. BURNELL, Mangalore 1878.	exact	1
+TEJOB. UP.	367	2061	TEJOBINDŪPANIṢAD in der Bibl. ind. (GELDNER).	exact	1
+VĀSTUV.	368	2062	VIŚVAKARMA'S VĀSTUVIDYĀ, Hdschr (KERN).	exact	1
+VIVĀDAC.	370	2064	VIVĀDACINTĀMAṆI, Calcutta {#saMvat#} {#1234#} {#zAkE#} {#5678#} {#vaizakhE. #}	exact	1
+VIVEKAV.	371	2065	VIVEKAVILĀSA im Journal PRATNAKAMRANANDINI.	exact	1
+VOP.	372	2066	VOPADEVA'S MUGDHABODHA, herausgegeben und erklärt von O. BÖHTLINGK.	exact	1
+WEBER, Lit.	373	2067	Akademische Vorlesung über Indische Literaturgeschichte. Von ALBRECHT WEBER. Zweite vermehrte Auflage.	exact	1
+WILSON, Sel. Spec.	374	2068	WILSON, Select Specimens of the Theatre of the Hindus.	exact	1
+BHĀM.	376	3002	BHĀMATĪ in der Bibl. ind. (STENZLER).	exact	1
+BṚHANM.	377	3003	BṚHANMANU, nach Citaten in verschiedenen juristischen Büchern(JOLLY).	exact	1
+BṚHASP.	378	3004	BṚHASPATI, nach Citaten in verschiedenen jurischen Büchern (JOLLY).	exact	1
+Cat. ALLAR.	379	3005	A Catalogue of Sanscrit Manuscripts in Oudh (ROTH).	exact	1
+Cat. KIELH.	380	3006	Cat. C. PR.	exact	1
+ŚUKRAN.	382	3008	ŚUKRANĪTI in OPPERT, On the army organization of the Ancient Hindus S. 107 (WEBER).	exact	1
+DONNER, PIṆḌ.	384	3010	PIṆḌAPITṚYAJÑA, von Dr. O. DONNER. Berlin. 1870.	exact	1
+EITEL, Chin. B.	385	3011	Hand-Book for the student of Chinese Buddhism, by Rev. E. l. EITEL. London, 1870.	exact	1
+GOBH. ŚRĀDDHAK.	387	3013	GOBHILA'S ŚRĀDDHAKALPA in der Bibl. ind.	exact	1
+HAEB. Anth.	388	3014	HAEBERLIN'S Anthology, Calcutta 1847.	exact	1
+HILLEBR. N.	389	3015	[unknown literary source]	exact	1
+KĀD.	390	1130	KĀDAMBARĪ, Calcutta Saṃvat 1919 (KERN).	exact	2
+KAIVALYOP.	391	3017	KAIVALYOPANIṢAD in der Bibl. ind.	exact	1
+CAURAP. (A. )	395	X164	CAURAPAÑCĀŚIKĀ, ed. Ariel [Cologne Addition]	normalized	1
+KUHN'S Z.	396	3022	Zeitschrift für vergleichende Sprachforschung anf dem Gebiete der indogermanischen Sprachen.	exact	1
+KUMĀRAS.	397	1160	KUMĀRASAṂBHAVA, Ausg. von STENZLER.	exact	2
+LIA.	398	3024	LASSEN'S Indische Alterthunmskunde.	exact	1
+MBH.	399	1189	MAHĀBHĀRATA, citirt nach Parvan, Adhyāya und Śloka der Bomb. Ausg. Die ältere Calcuttaer Ausg. mit zwei Zahlen wird nur dann angeführt, wenn sie eine abweichende Lesart bietet.	exact	2
+MEDHĀT.	400	3026	MEDHĀTITHI, ein Scholiast des MANU (JOLLY).	exact	1
+MÜLLER, SL.	401	3027	A History of Ancient Sanskrit Literature. By MAX MÜLLER. 1859.	exact	1
+MUṆḌ. UP.	402	3028	MUṆḌAKOPANIṢAD in der Bibl. ind.	exact	1
+PR. P.	405	3031	PRACAṆḌAPĀṆḌAVA, EIN SCHAUSPIEL. HDSCHR. (CAPELLER).	exact	1
+RĀMAPŪRVAT. UP.	406	3032	RĀMAPŪRVATĀPANĪYOPANIṢAD in der Bibl. ind.	exact	1
+RASAR.	407	3033	RASAR. RASARATNĀKARA, Calcutta 1878 (ROTH).	exact	1
+RASENDRAC.	408	3034	RASENDRACINTĀMAṆI Calcutta 1878 (ROTH).	exact	1
+SOMAKARMAPR.	409	3035	SOMAKARMAPRADĪPA des RĀMA, Hdschr. (ROTH).	exact	1
+SUKHĀV.	410	3036	SUKHĀVATĪVYŪHA nach der nocht nich erschienenen Ausg. von F. MAX MÜLLER.	exact	1
+VAJRACCH.	411	3037	VAJRACCHEDIKĀ, herausgegeben von (F. MAX MÜLLER).	exact	1
+VET. (U. )	413	3039	VETĀLAPAÑCA VIṂŚATIKĀ, herausgegeben von HEINRICH UHLE.	normalized	1
+VYUTP.	414	3040	VYUTPATTI, ein Sanskrit-Tibetisches Wörterbuch aus dem TAÑJUR (SCHIEFNER).	exact	1
+VṚṢABH.	415	3041	VṚṢABHĀNUJA im 3ten und 4ten Bande des Pandit (CAPELLER).	exact	1
+WEBER, RĀMAT.	416	3042	WEBER'S Ausg. RĀMATĀPANĪYOPANIṢAD.	exact	1
+WIND. SANC.	417	3043	FRIDERICI HENR. HUG. WINDISHMANNI SANCARA sive de theologumenis Vedanticorum.	exact	1
+BHĀM. V.	418	3044	BHĀMINĪVILĀSA, Ausg. von ABELBERGAIGNER(CAPELLER. )	exact	1
+CANTOR.	420	4002	CANTOR, Geschichte der Mathematik (WINDISCH) .	exact	1
+GOVARDH.	423	4005	Govardhana's SAPTAŚATĪ (WEBER) .	exact	1
+KAṆṬHAŚR. UP.	424	4006	KAṆṬHAŚRUTYUPANIṢAD in der Bibl. ind.	exact	1
+RĀJAN.	428	1230	RĀJANIGHAṆṬU, Hdschr. (ROTH).	exact	2
+SADDH. P.	429	4011	SADDHARMAPUṆḌARĪKA (KERN) .	exact	1
+VĪRAM.	431	4013	VĪRAMITRODAYA, Khadirapura 1815(STENZLER) .	exact	1
+ASAHĀYA	437	5006	ASAHĀYA , ein Commentator des NĀRADA (JOLLY).	exact	1
+BAUDH.	438	2003	BAUDHĀYANA, nach Citaten in andern Werken.	exact	2
+Berl. Mon.	439	5008	Monatsbericht der Königlich Preussischen Akademie der Wissenschaften zu Berlin.	exact	1
+BHAVIṢYOTT.P.	443	1036	BHAVIṢYOTTARAPURĀṆA nach Citaten in andern Werken.	normalized	2
+BURNELL, T.	444	5013	Classified Index to the Sanskrit Mss. in the Palace of Tanjore. By A. C. BURNELL.	exact	1
+ŚĀŚVATA	445	Y011	[unknown literary source]	exact	1
+KATHĀRṆAVA	458	5027	KATHĀRṆAVA , Hdschr. (AUFRECHT).	exact	1
+KULĀRṆAVA	464	5033	KULĀRṆAVA, Hdschr. (AUFRECHT).	exact	1
+M. MÜLLER, Ren.	467	5036	The Renaissance of Sanskrit Literature in M. MüLLER'S India what can it teach us? S. 281. fgg. Auch die vorangehenden Abschnitte werden so citirt.	exact	1
+NĀRADA	468	5037	NĀRADA (a.) bezeichnet die ausführlichere Recension NĀRADA'S (JOLLY).	exact	1
+PADYĀVALĪ	470	5039	PADYĀVALĪ, Hdschr. (AUFRECHT).	exact	1
+SCHIEFNER, TĀRAN.	478	5047	TĀRĀNĀTHA'S Geschichte des Buddhismus in Indien, aus den Tibetschen übersetzt von ANTON SCHIEFNER.	exact	1
+UTTAMAC.	480	5049	Ueber das UTTAMACARITRAKATHĀNAKAM, die Geschichte vom prinzen Trefflichst in Sitzungsserichte der Kön der Kön. Pr. Akademie der Ww- zu Berlin 1884, No. XVII.	exact	1
+VASIṢṬHA	483	3038	VASIṢṬHA, nach der Ausg. von Benares (JOLLY).	exact	1
+VIKR. drāv.	484	5053	KĀLIDĀSA'S VIKRAMORVAŚĪYAM nach drāvidischen Handschriften, herausgegeben von RICHARD PISCHEL in. , Monatsbericht der Königlich Preussischen Akademie der Wissenschaften zu Berlin 1875, S. 609. fgg.	exact	1
+ZACH. Beitr.	485	5054	Beiträge zur indischen Lexicographie von THEODOR ZACHARIAE.	exact	1
+Z. f. d. K. d. M.	486	5055	Zeitschrift für die Kunde des Morgenlandes.	exact	1
+ŚĀK.	489	1051	ŚĀKUNTALA, Ausg. von BÖHTLINGK, wenn nicht ausdrücklich PISCH. (PISCHEL) oder PRAMAC. (PREMACANDRA) hinzugefügt wird.	exact	2
+VĀGBH.	502	1274	VĀGBHAṬA'S ĀYURVEDADARŚANA (ROTH).	exact	2
+WEBER	503	6017	Albrecht Weber	exact	1
+AINSLIE.		2001	AINSLIE, Materia indica. London 1826.	authority-only	1
+AIT.		Y001	[unknown literary source]	authority-only	1
+ALAṂKĀRAT.		5003	ALAṂKĀRATILAKA, Hdschr. (AUFRECHT).	authority-only	1
+ALAṂKĀRAV.		5004	ALAṂKĀRAVIMARŚINĪ von JAYARATHA, Deccan Coll. Hdschr. No. 230 (PISCHEL).	authority-only	1
+ALAṂKĀRAŚ.		6001	ALAṂKĀRAŚEKHARA, lith. Ausg. Benares 1923 (TH. AUFRECHT und R. PISCHEL).	authority-only	1
+ANARGHAR.		5005	ANARGHARĀGHAVA, Calcutta Śaka 1782 (AUFRECHT).	authority-only	1
+ANTYEṢṬIK.		X112	[unknown literary source]	authority-only	1
+ANUPADA		X259	[unknown literary source]	authority-only	1
+ANUPADAS.		X166	[unknown literary source]	authority-only	1
+APARĀRKA.		3001	APARĀRKA (JOLLY).	authority-only	1
+ARJ.		X277	[unknown literary source]	authority-only	1
+ATHARVAPADDH.		X197	[unknown literary source]	authority-only	1
+ATHARVAŚIKHOP.		X153	[unknown literary source]	authority-only	1
+AUFRECHT		X015	[unknown literary source]	authority-only	1
+AUPAMANYAVA		X137	[unknown literary source]	authority-only	1
+AV. (Hdschrr.)		1020a	ATHARVAVEDA, Manuscripts. [unknown literary source]	authority-only	1
+AV. ANUKR.		X193	[unknown literary source]	authority-only	1
+AV. JYOTIṢA.		X192	[unknown literary source]	authority-only	1
+AV. PADDH.		Y016	[unknown literary source]	authority-only	1
+AV. PAR.		X213	AV.PARIŚ. [unknown literary source]	authority-only	1
+AV. PRĀT.		X134	[unknown literary source]	authority-only	1
+AŚVAV.		X110	[unknown literary source]	authority-only	1
+B. A. I.		Y013	[unknown literary source]	authority-only	1
+B. A. J.		1026	Bombay Asiatic Journal (GELDNER).	authority-only	1
+BAUDH. GṚHY. PARIŚ.		X058	[unknown literary source]	authority-only	1
+BAUDHĀYANA		2003a	BAUDHĀYANA [unknown literary source]	authority-only	1
+BENFEY		X059	[unknown literary source]	authority-only	1
+BH.		X283	[unknown literary source]	authority-only	1
+BHADRAB.		5009	BHADRABĀHUCARITRA, herausgegeben von H. Y. JACOBI in Z. d. d. m. G. 38, 19. fgg. (JACOBI).	authority-only	1
+BHAR.		X038	[unknown literary source]	authority-only	1
+BHAR. NĀṬYAŚ.		X207	[unknown literary source]	authority-only	1
+BHARATA		X104	[unknown literary source]	authority-only	1
+BHARAṬAKA.		5010	BHARAṬAKADVĀTRIṂŚIKĀ, Hdschr. (AUFRECHT).	authority-only	1
+BHAVIṢYAP.		5011	BHAVIṢYAPURĀṆA Hdschr. (AUFRECHT).	authority-only	1
+BHĀG.		X109	[unknown literary source]	authority-only	1
+BHĀG. P. ed. BURN.		X056	[unknown literary source]	authority-only	1
+BHĀG. P. ed. Bomb.		X026	[unknown literary source]	authority-only	1
+BHĀG. ed. Bomb.		X282	[unknown literary source]	authority-only	1
+BHĀGURI		X142	[unknown literary source]	authority-only	1
+BHĀRADVĀJA		X085	[unknown literary source]	authority-only	1
+BHĀVAPR. (Hdschr.)		1035a	BHĀVAPRAKĀŚA,  Hdschr. (ROTH).	authority-only	1
+BHĀVAPR. Hdschr.		1035b	BHĀVAPRAKĀŚA,  Hdschr. (ROTH).	authority-only	1
+BLOOMFIELD		X242	[unknown literary source]	authority-only	1
+BRĀHMAṆ.		X125	[unknown literary source]	authority-only	1
+BRĀHMAṆA		X078	[unknown literary source]	authority-only	1
+BURNELL, VAṂŚABR.		X239	[unknown literary source]	authority-only	1
+BURNOUF		X063	Eugène Burnouf [unknown literary source]	authority-only	1
+Bl.		X242a	Bloomfield [unknown literary source]	authority-only	1
+Bomb.		1295d	Bombay  [unknown literary source]	authority-only	1
+Bomb. Ausg.		1295c	Bombay edition [unknown literary source]	authority-only	1
+Bomb. Ausgaben		1295a	Bombay editions [unknown literary source]	authority-only	1
+Bomb. Ausgg.		1295b	Bombay editions [unknown literary source]	authority-only	1
+Bull. de l'Ac. des Soc. de St. P.		X296	?[unknown literary source]	authority-only	1
+BÜHLER		X170	[unknown literary source]	authority-only	1
+BṚHASPATI		X081	[unknown literary source]	authority-only	1
+C. H. TAWNEY, Vol. I		Y012	[unknown literary source]	authority-only	1
+CAKR. zu SUŚR.		X033	[unknown literary source]	authority-only	1
+CAKRADATTA		X284	[unknown literary source]	authority-only	1
+CAMPAKA.		5026	Ueber das CAMPAKAŚREṢṬHIKATHĀNAKAM, die Geschichte vom Kaufmann CAMPAKA. Herausgegeben von A. WEBER in Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin. Yahrgang 1883. S. 567. fgg. 885. fgg. Vgl. Mélanges asiatiques tirés du Bulletin de l'Académie Impériale des Sciences de St. Pétersbourg. Tome IX, S. 75. fgg.	authority-only	1
+CANDRAGRAH.		X236	[unknown literary source]	authority-only	1
+CARAKA.		1139	CARAKASAṂHITĀ, Calcutta 1929 und 1877 und Hdschr. im Besitz von ROTH (KERN und ROTH).	authority-only	1
+CARAKA. (ed. Calc.)		X064a	[unknown literary source]	authority-only	1
+CARAKA. ed. Calc.		X064	[unknown literary source]	authority-only	1
+CAURAP. (ed. SOLF)		X164a	[unknown literary source]	authority-only	1
+CAṆḌIDĀSA		X014	[unknown literary source]	authority-only	1
+CHANDOGAPARIŚ.		X126	[unknown literary source]	authority-only	1
+CHANDOGOPARIŚ.		X135	[unknown literary source]	authority-only	1
+CHILDERS.		1064	CHILDERS' Pali-Wörterbuch.	authority-only	1
+COWELL		X274	[unknown literary source]	authority-only	1
+CSOMA		X232	[unknown literary source]	authority-only	1
+Calc.		X292a	Calcutta edition [unknown literary source]	authority-only	1
+Calc. Ausg.		X292	Calcutta edition [unknown literary source]	authority-only	1
+Cat. C. PR.		1061a	A Catalogue of S. Mss. existing in the central provinces. Ed. by F. KIELHORN. Nagpur 1874(ROTH).	authority-only	1
+Cat. C. Pr.		1061	A Catalogue of S. Mss. existing in the central provinces. Ed. by F. KIELHORN. Nagpur 1874(ROTH).	authority-only	1
+Cat. WILLMOT.		2008	A Catalogue of Sanskrit Mss. existing in the central provinces, prepared by order of E. WILLMOT Esq. (ROTH).	authority-only	1
+Catal. of Skt. Mss.		X293	Catalog of Sanskrit Manuscripts [unknown literary source]	authority-only	1
+DAMAYANTĪK.		X001	[unknown literary source]	authority-only	1
+DARPAD.		5019	DARPADALANA von KṢEMENDRA, Hdschr. (AUFRECHT).	authority-only	1
+DATTAKAŚ.		5020	DATTAKAŚIROMAṆI, Calcutta 1867 (JOLLY).	authority-only	1
+DAŚAK. (1883)		2014a	DAŚAKUMĀRACARITA, Calcutta [unknown literary source]	authority-only	1
+DAŚAK. (WILSON)		X072b	[unknown literary source]	authority-only	1
+DAŚAK. (ed. W.)		X072a	[unknown literary source]	authority-only	1
+DAŚAK. (ed. WILSON)		X072c	[unknown literary source]	authority-only	1
+DAŚAK. [1925]		2014b	DAŚAKUMĀRACARITA , Calcutta [unknown literary source]	authority-only	1
+DELBRÜCK		X096	[unknown literary source]	authority-only	1
+DEVALA.		3009	DEVALA nach Citaten in verschiedenen juristischen Schriften (JOLLY).	authority-only	1
+DHANURV.		X226	[unknown literary source]	authority-only	1
+DHŪRTAS. (ed. LASSEN)		X075a	[unknown literary source]	authority-only	1
+DHŪRTAS. ed. Calc.		X075	[unknown literary source]	authority-only	1
+DRAUP.		X119	[unknown literary source]	authority-only	1
+DRAVYAV.		X020	[unknown literary source]	authority-only	1
+DURGA		X139	[unknown literary source]	authority-only	1
+DURGA. zu NIR.		X086	[unknown literary source]	authority-only	1
+DURGĀDĀSA zu VOP.		X158	[unknown literary source]	authority-only	1
+DĀRILA		X073	[unknown literary source]	authority-only	1
+EGGELING		X250	Heinrich Julius Eggeling  [unknown literary source]	authority-only	1
+FOUCAUX		X155	FOUCAUX Philippe Édouard Foucaux [unknown literary source]	authority-only	1
+G. GORR.		X209	Gaspare Gorresio, translator of RĀMĀYAṆA [Cologne Addition]	authority-only	1
+GARBE		X105	Richard Garbe [unknown literary source]	authority-only	1
+GARGA		X163	[unknown literary source]	authority-only	1
+GAUT. BĀLAR.		1099a	[unknown literary source]	authority-only	1
+GAṆ. BHAGRAHAY.		X165	[unknown literary source]	authority-only	1
+GAṆIT. GRAHAY.		1094a	[unknown literary source]	authority-only	1
+GAṆIT. GRAHĀN.		X211	[unknown literary source]	authority-only	1
+GAṆIT. KAKṢĀDH.		X177	[unknown literary source]	authority-only	1
+GAṆIT. PARVASAṂBH.		X264	[unknown literary source]	authority-only	1
+GAṆITA, CANDRAGR.		5023	GAṆITA,CANDRAGRAHĀDHIKĀRA (KERN).	authority-only	1
+GAṆITA, GRAHACCH.		4003	GAṆITA,GRAHACCHĀYĀDHIKĀRA (KERN) .	authority-only	1
+GAṆITA, SŪRYAGR.		4004	GAṆITA,SŪRYAGRAHAṆĀDHIKĀRA (KERN) .	authority-only	1
+GELDNER		X080	Karl Friedrich Geldner [unknown literary source]	authority-only	1
+GILD, Bibl.		X234	[unknown literary source]	authority-only	1
+GOBH. (KNAUER)		3013a	[unknown literary source]	authority-only	1
+GOBH. (ed. KNAUER)		3013b	[unknown literary source]	authority-only	1
+GORR.		X023a	RĀMĀYAṆA, translation by Gaspare Gorresio. [Cologne Addition]	authority-only	1
+GRASSMANN		X225	[unknown literary source]	authority-only	1
+Gött. Nachr. 1876		X289	[unknown literary source] (jaJJa)	authority-only	1
+Gött. Nachr. 1880		Y004	[unknown literary source]	authority-only	1
+GṚHYĀS. (ed. BLOOMFIELD)		X241	[unknown literary source]	authority-only	1
+H. ś.		1108a	[unknown literary source]	authority-only	1
+HALL		X044	Fitzedward Hall [unknown literary source]	authority-only	1
+HARADATTA		X118	[unknown literary source]	authority-only	1
+HARṢAC. (1936)		X171b	[unknown literary source]	authority-only	1
+HARṢAC. (B.)		X217c	[unknown literary source]	authority-only	1
+HARṢAC. (Bomb.)		X217b	[unknown literary source]	authority-only	1
+HARṢAC. (ed. Bomb.)		X217a	[unknown literary source]	authority-only	1
+HARṢAC. (ed. K.)		X217d	[unknown literary source]	authority-only	1
+HARṢAC. (Śaka 1936)		X171	[unknown literary source]	authority-only	1
+HARṢAC. [ed. Bomb.]		X217e	[unknown literary source]	authority-only	1
+HARṢAC. [Śaka 1936]		X171a	[unknown literary source]	authority-only	1
+HARṢAC. ed. Bomb.		X217	[unknown literary source]	authority-only	1
+HAṂSOP.		2027	HAṂSOPANIṢAD in der Bibl. ind. (GELDNER).	authority-only	1
+HEDRI		X092	[unknown literary source]	authority-only	1
+HEM. Pr. Gr.		X046	[unknown literary source]	authority-only	1
+HEM. Pr. Gr. (ed. PISCHEL)		X067	[unknown literary source]	authority-only	1
+HEM. YOGAŚ.		X045	[unknown literary source]	authority-only	1
+HIOUEN-THSANG		X255	[unknown literary source]	authority-only	1
+HIRAṆYAKEŚIN		X152	[unknown literary source]	authority-only	1
+HIT. ed. JOHNS.		1120	HITOPADEŚA, Ausg. von JOHNSON, Lonon und Hertford 1847.	authority-only	1
+HODGSON, Ess.		X199	[unknown literary source]	authority-only	1
+HODGSON, Essays.		X200	[unknown literary source]	authority-only	1
+HULTZSCH		X100	Eugen Julius Theodor Hultzsch  [unknown literary source]	authority-only	1
+HĀRĪTA		X224	[unknown literary source]	authority-only	1
+Ind.		X204	[unknown literary source]	authority-only	1
+J. A. O. S.		1122	Journal of the American Oriental Society.	authority-only	1
+J. A. S.		2033a	? Journal of the Asiatic Society of Bengal. Part I. (History, Antiquities, &c. ). [unknown literary source]	authority-only	1
+J. A. S. Beng.		2033	Journal of the Asiatic Society of Bengal. Part I. (History, Antiquities, &c. ).	authority-only	1
+J. R. A. S.		1128	Journal of the Royal Asiatic Society (KERN).	authority-only	1
+JACOBI		X140	Hermann Jacobi [unknown literary source]	authority-only	1
+JACOBI, KALPAS. Intr.		X202	[unknown literary source]	authority-only	1
+JAIMINI		X182	[unknown literary source]	authority-only	1
+JOLLY		X150	Julius Jolly [unknown literary source]	authority-only	1
+JOLLY, Schuld.		1127	JOLLY, ueber das indische Schuldrecht, in Müchener Philos. Philol. Abh. 1877, S. 287. fgg.	authority-only	1
+JOLLY, Tagore Law Lectures		X230	[unknown literary source]	authority-only	1
+JYOT.		X258	[unknown literary source]	authority-only	1
+JĀTAKAM.		6005	JĀTAKAMĀLĀ, Hdschr. (H. KERN).	authority-only	1
+KAHĪRASV.		X243	[unknown literary source]	authority-only	1
+KAIY.		X102	[unknown literary source]	authority-only	1
+KAIYAṬA		X220	[unknown literary source]	authority-only	1
+KAIYY.		Y005	[unknown literary source]	authority-only	1
+KAMALĀKARA		X018	[unknown literary source]	authority-only	1
+KAP. (ed. Allah. 1852)		1137a	KAPILA'S SĀṂKHYAPRAVACANA. [unknown literary source]	authority-only	1
+KAUTUKAS.		X050	[unknown literary source]	authority-only	1
+KAṬHOP.		3018	KAṬHOP(ANIṢAD) in der Bibl. ind.	authority-only	1
+KERN		X039	Johan Hendrik Caspar Kern [unknown literary source]	authority-only	1
+KHILA.		X162	[unknown literary source]	authority-only	1
+KIELH. Rep. (1881)		X208	[unknown literary source]	authority-only	1
+KIELHORN		X169	Lorenz Franz Kielhorn [unknown literary source]	authority-only	1
+KLUGE		X285	Friedrich Kluge [unknown literary source]	authority-only	1
+KNAUER		X133	[unknown literary source]	authority-only	1
+KOS.		X288	KOSEGARTEN [unknown literary source]	authority-only	1
+KOSEG. Ausg.		X294	KOSEGARTEN edition of PAÑCATANTRA  [unknown literary source]	authority-only	1
+KUHN		3022a	[unknown literary source]	authority-only	1
+KUHN'S Beitrr.		X054	[unknown literary source]	authority-only	1
+KUMĀRAS. (1868)		1160a	[unknown literary source]	authority-only	1
+KUMĀRILA		X011	[unknown literary source]	authority-only	1
+KĀD. (1793)		X016b	[unknown literary source]	authority-only	1
+KĀD. (ed. Bomb.)		X016a	[unknown literary source]	authority-only	1
+KĀD. (Śaka 1793)		X016c	[unknown literary source]	authority-only	1
+KĀD. ed. Bomb.		X016	[unknown literary source]	authority-only	1
+KĀLIDĀSA		X069	[unknown literary source]	authority-only	1
+KĀTANTRA.		X124	[unknown literary source]	authority-only	1
+KĀTY.		5029	KĀTYĀYANA'S PARIBH (ĀṢĀS) IN 'Zwölf Hymnen des Rigveda, herausgegeben von ERNST WIDISCH'S. 169. fgg.	authority-only	1
+KĀTY. KARM.		5028	KĀTY(ĀYANA'S)KARMAPRADĪPA (STENZLER).	authority-only	1
+KĀTY. ŚR. PADDH.		X117	[unknown literary source]	authority-only	1
+KĀVYĀD.		X049	[unknown literary source]	authority-only	1
+KĀVYĀL.		5030	KĀVYĀLOKALOCANA, Hdschr. (AUFRECHT).	authority-only	1
+KĀŚYAPA		X095	[unknown literary source]	authority-only	1
+KĀŚĪKH.		5025	KĀŚĪKHAṆḌA, HDSCHR. (AUFRECHT).	authority-only	1
+KĀṆVA-REC.		X088	[unknown literary source]	authority-only	1
+KṢEM.		6008	KṢEMENDRA'S KAVIKAṆṬĀBHARAṆA, herausgegeben von Y. SCHÖNBERG in den Sitzungsberichten der Phil-hist. Klasse der Kais. Ak. d. Ww. in Wien, Bd. 106 (C. CAPELLER).	authority-only	1
+LALLA		X148	[unknown literary source]	authority-only	1
+LANMAN		X265	[unknown literary source]	authority-only	1
+LOKAPR.		4008	LOKAPRAKĀŚA (JOLLY)	authority-only	1
+M. (ed. JOLLY)		1171a	[unknown literary source]	authority-only	1
+M. MÜLLER'S Ausg. des ṚV.		X297	[unknown literary source]	authority-only	1
+M. MÜLLER.		X062	[unknown literary source]	authority-only	1
+MAD.		X151	[unknown literary source]	authority-only	1
+MADHUS.		X257	[unknown literary source]	authority-only	1
+MADHYAM.		Y006	[unknown literary source]	authority-only	1
+MAHĀBH. [K.]		1175a	KIELHORN'S Ausg. des MAHĀBHĀṢYA.	authority-only	1
+MAHĀN.		X087	[unknown literary source]	authority-only	1
+MAHĀVASTU		X186	[unknown literary source]	authority-only	1
+MAHĀVASTU (ed. SENART)		X185	[unknown literary source]	authority-only	1
+MALLIKĀMĀRUTA		X121	[unknown literary source]	authority-only	1
+MALLIN.		X008	[unknown literary source]	authority-only	1
+MANU		X041	[unknown literary source]	authority-only	1
+MATSYA-P.		5035a	MATSYAPURĀṆA, Poona-Ausg. (AUFRECHT).	authority-only	1
+MATSYAP.		5035	MATSYAPURĀṆA, Poona-Ausg. (AUFRECHT).	authority-only	1
+MATSYOP.		5035b	[unknown literary source]	authority-only	1
+MAŚ.		X280	[unknown literary source]	authority-only	1
+MAṆIMĀLĀ		X201	[unknown literary source]	authority-only	1
+MAṆITTHA		X206	MAṆITTHA Name of an astronomer [unknown literary source]	authority-only	1
+MBH. ed. Bomb.		X061	[unknown literary source]	authority-only	1
+MBH. ed. Calc.		X065	[unknown literary source]	authority-only	1
+MBH. ed. Vardh.		3025	MBH. ed. Vardh. ist die auf Kosten des Fürsten von Vardhamāna (Burdwan) gedruckte Ausg. des MAHĀBHĀRATA. Sie enthält nur die 12 ersten Parvan.	authority-only	1
+MBH. ed. Vardham.		X223	[unknown literary source]	authority-only	1
+MED. avy.		1191	AVYAYĀNEKĀRTHAVARGA am Ende des MEDINIKOŚA.	authority-only	1
+MUDRĀR. (1926)		1196a	[unknown literary source]	authority-only	1
+MUDRĀR. (a. A.)		1196b	[unknown literary source]	authority-only	1
+MUDRĀR. (n. A.)		1196c	[unknown literary source]	authority-only	1
+MUIR. ST.		X091	[unknown literary source]	authority-only	1
+Mel. asiat.		X180	[unknown literary source]	authority-only	1
+Monatsberichte d. Kön. Pr. Ak. d. Ww.		2052a	Monatsberichte der Königlich Preussichen Akademie der Wissenschaften in Berlin.	authority-only	1
+MĀDHAVĪYADHĀT.		X244	[unknown literary source]	authority-only	1
+MĀDHAVĪYADHĀTUVṚTTI		X108	[unknown literary source]	authority-only	1
+MĀHABH.		X235	[unknown literary source]	authority-only	1
+MĀLATĪM. (ed. Bomb.)		X157a	[unknown literary source]	authority-only	1
+MĀLATĪM. ed. Bomb.		X157	[unknown literary source]	authority-only	1
+MĀLAV. (ed. BOLL.)		X076a	MĀLAVIKĀGNIMITRA, ed. Bollensen [Cologne]	authority-only	1
+MĀLAV. ed. BOLL.		X076	MĀLAVIKĀGNIMITRA, ed. Bollensen [Cologne]	authority-only	1
+MĀLAV. ed. Bomb.		X076c	MĀLAVIKĀGNIMITRA, Bombay edition [Cologne ?]	authority-only	1
+MĀLAV. ed. Calc.		X076b	MĀLAVIKĀGNIMITRA, Calcutta edition [Cologne ?]	authority-only	1
+MĀNAVA		X268	[unknown literary source]	authority-only	1
+MĀṆḌ. ŚIKṢĀ.		1182	MĀṆḌŪKI ŚIKṢĀ(WEBER).	authority-only	1
+MĀṆḌAVYA		X254	[unknown literary source]	authority-only	1
+NAIGH.		X051	[unknown literary source]	authority-only	1
+NALOD.		X184	[unknown literary source]	authority-only	1
+NERIOSENGH		X168	[unknown literary source]	authority-only	1
+NIDĀNAS.		6009	NIDĀNASŪTRA (A. WEBER).	authority-only	1
+NIGH. PR. KAUŚ.		1200a	NIGHAṆṬUPRAKĀŚA (ROTH).	authority-only	1
+NIRGHAṆṬU		X231	[unknown literary source]	authority-only	1
+NYĀYAM.		1206	JAIMINIYANYĀYAMĀLĀVISTARA, Ausg. von GOLDSTÜCKER UND Cowell (KERN).	authority-only	1
+NYĀYAS. (1828)		1207a	GOTAMA'S NYĀYADARŚANA in der Bibl. ind. Die Ausg. Calcutta 1828 wird durch Beifügung von (1828) bezeichnet. (KERN).	authority-only	1
+NYĀYAS. (1829)		1207b	[unknown literary source]	authority-only	1
+NÖLDEKE		X222	Theodor Nöldeke [unknown literary source]	authority-only	1
+NĀDAB. UP.		2053	NĀDABINŪPANIṢAD in der Bibl. ind. (GELDNER).	authority-only	1
+NĀRADA (a.)		5037a	bezeichnet die ausführlichere Recension NĀRADA'S (JOLLY).	authority-only	1
+NĀRADA [a.]		5037b	bezeichnet die ausführlichere Recension NĀRADA'S (JOLLY).	authority-only	1
+NṚS. TĀP. UP.		X004	[unknown literary source]	authority-only	1
+NṚS. UP. (Bibl. ind.)		X276	[unknown literary source]	authority-only	1
+OLD. Buddha.		3029	Buddha. Sein Leben, seine Lehre, seine Gemeinde. Von HERMANN OLDENBERG. Berlin 1881.	authority-only	1
+OPP.		X132a	[unknown literary source]	authority-only	1
+OPPERT		X132	Gustav Solomon Oppert [unknown literary source]	authority-only	1
+P. W.		X270	[unknown literary source]	authority-only	1
+PADDH.		5038	PADDHATI zu MĀN (AVA) GṚHY (ASŪTRA), Hdschr. (v. BRADKE).	authority-only	1
+PADMA-P.		X227	[unknown literary source]	authority-only	1
+PADMAP.		X093	[unknown literary source]	authority-only	1
+PAIṬHĪNASI		X273	[unknown literary source]	authority-only	1
+PANDIT		X019	[unknown literary source]	authority-only	1
+PARAMAHAṂSOP.		X130	[unknown literary source]	authority-only	1
+PARAMĀRTHAS.		6010	PARAMĀRTHASĀRA (TH. AUFRECHT).	authority-only	1
+PARIBHĀṢENDUŚEKHARA		X210	[unknown literary source]	authority-only	1
+PARĀŚARA		X196	[unknown literary source]	authority-only	1
+PARĀŚARASMṚTI		X279	[unknown literary source]	authority-only	1
+PAT.		X052	Patañjali [unknown literary source]	authority-only	1
+PATAÑJALI		X094	[unknown literary source]	authority-only	1
+PAÑCAD.		1211	PAÑCADAṆḌACCHATTRABANDHA, herausg. von WEBER.	authority-only	1
+PAÑCAR.		1212	NĀRADA'S PAÑCARĀTRA in der Bibl. ind.	authority-only	1
+PAÑCAT.		1213	ohne nähere Angabe PAÑCATANTRA, vollständige Ausg. von KOSEGARTEN. Mit Beifügung von ed. Bomb. --die Ausg. von BÜHLER und KIELHORN.	authority-only	1
+PAÑCAT. ed. Bomb.		X021	[unknown literary source]	authority-only	1
+PAÑCAT. ed. KOSEG.		X183	[unknown literary source]	authority-only	1
+PAÑCAT. ed. orn.		2057	KOSEGARTEN, PAÑCATANTRA sive quinque partitum de moribus exponens. Pars secunda, textum sanscritum, ornatiorem tenens.	authority-only	1
+PAÑCĀŚIKĀ (ed. SOLF)		X240	[unknown literary source]	authority-only	1
+PETERSON		X156	Peter Peterson [unknown literary source]	authority-only	1
+PISCHEL		X212	Richard Pischel [unknown literary source]	authority-only	1
+PRAKRIYĀK.		5042	PRAKRIYĀKAUMUDĪ, Hdschr. (Aufrecht).	authority-only	1
+PRATIJÑĀS.		4009	PRATIJÑĀS(ŪTRA) berausg. von A. WEBER.	authority-only	1
+PRĀYAŚCITTAVIVEKA		X253	PRĀYAŚCITTAVIVEKA, Hdschr. (AUFRECHT). [unknown literary source]	authority-only	1
+PULASTYA		X176	[unknown literary source]	authority-only	1
+PUṢPADANTA		X129	[unknown literary source]	authority-only	1
+PĀRŚVAN.		5040	PĀRŚVANĀTHAKĀVYA, Hdschr. (AUFRECHT).	authority-only	1
+PĀṆINI		X191	[unknown literary source]	authority-only	1
+R. GORR.		X022	RĀMĀYAṆA, translation by Gaspare Gorresio. [Cologne Addition]	authority-only	1
+R. SCHL.		X024b	Rāmāyaṇa, Schlegel edition, 1829--1838 [Cologne addition]	authority-only	1
+R. ed. Bomb.		X024	Bombay ed. of Rāmāyaṇa, 1859-1864 [Cologne addition]	authority-only	1
+R. ed. GORR.		X023	RĀMĀYAṆA, translation by Gaspare Gorresio. [Cologne Addition]	authority-only	1
+R. ed. SCHL.		X024a	[unknown literary source]	authority-only	1
+RAGH. ed. Calc.		X074	[unknown literary source]	authority-only	1
+RICE, Bangalore		X181	[unknown literary source]	authority-only	1
+ROTH		X116	Heinrich Roth [unknown literary source]	authority-only	1
+ROTH, Zur Lit.		X116a	[unknown literary source]	authority-only	1
+ROXBURGH, Flora ind.		1234a	Flora indica or description of Indian Plants. By the late WILLIAM ROXBURGH. Serampore 1832 (ROTH).	authority-only	1
+RUDOLF MEYER		X159	[unknown literary source]	authority-only	1
+RUDRAYĀMALA		X113	[unknown literary source]	authority-only	1
+RUDRAṬA, KĀVYĀLAṂKĀRA		X278	[unknown literary source]	authority-only	1
+RUDRAṬĀLAṂKĀRAṬ.		6011	RUDRAṬĀLAṂKĀRAṬIPPAṆAKA, auch RUDRAṬAKĀVYĀLAṂKĀRAṬ. genannt (R. PISCHEL. )	authority-only	1
+RĀJAN. (Hdschr.)		1230a	RĀJANIGHAṆṬU, Hdschr. (ROTH).	authority-only	1
+RĀJAT. ed. Calc.		X066	[unknown literary source]	authority-only	1
+RĀJENDR. Not.		5042.1	Notices of Sanskrit Mss. by RĀJENDRALĀLA MITRA.	authority-only	1
+RĀM. RĀS.		X128	[unknown literary source]	authority-only	1
+RĀMADĀSA		X195	[unknown literary source]	authority-only	1
+RĀYAM.		X272	[unknown literary source]	authority-only	1
+SADUKTIK.		5044	SADUKTIKARṆĀMṚTA von ŚRĪDHARADĀSA, Hdschr. (AUFRECHT).	authority-only	1
+SARASVATĪK.		5046	SARASVATĪKAṆṬHĀBHARAṆA, Hdschr. (AUFRECHT).	authority-only	1
+SATYA		X036	[unknown literary source]	authority-only	1
+SAṂHITOPAN.		1242	SAṂHITOPANIṢAD, Ausg. von BURNELL.	authority-only	1
+SAṂNY. UP.		1244	SAṂNYĀSOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).	authority-only	1
+SAṂSK. K.		1245	ANANTADEVA'S SAṂSKĀRAKAUSTUBHA, obl. fol.	authority-only	1
+SCHLEGEL		Y007	Friedrich Schlegel [unknown literary source]	authority-only	1
+SCHRÖDER		X010	[unknown literary source]	authority-only	1
+SCHÖNBERG, KṢ.		X175	[unknown literary source]	authority-only	1
+SCHÖNBERG, KṢEM.		X174	[unknown literary source]	authority-only	1
+SIDDH. K.		X035	[unknown literary source]	authority-only	1
+SIDDH. K. (neue Ausg.)		X144a	[unknown literary source]	authority-only	1
+SIDDH. K. ed. TĀR.		X012	[unknown literary source]	authority-only	1
+SIDDH. K. ed. TĀRĀN.		X144	[unknown literary source]	authority-only	1
+SMṚTIM.		X083	[unknown literary source]	authority-only	1
+SPEYER		X179	Jacob Samuel Speyer [unknown literary source]	authority-only	1
+ST. JULIEN		X218	[unknown literary source]	authority-only	1
+STENZLER		X057	Adolf Friedrich Stenzler [unknown literary source]	authority-only	1
+SUBHĀṢITARATNABH.		6014	SUBHĀṢITARATNABHĀṆḌĀGĀRA (TH. AUFRECHT).	authority-only	1
+SUBHĀṢITARATNABH. PRAK.		X143	[unknown literary source]	authority-only	1
+SUBHĀṢITĀV.		5048	SUBHĀṢITĀVALI von VALLABHADEVA, Hdschr. (AUFRECHT).	authority-only	1
+SUD.		X123	[unknown literary source]	authority-only	1
+SUPARṆ.		1257	SUPARṆĀDHYA, herausg. von ELIMAR GRUBE in Ind. St. 14.	authority-only	1
+SV. (Calc. Ausg.)		1260a	SĀMAVEDA [unknown literary source)	authority-only	1
+Sitzungsberichte d. K. Pr. Ak. d. Ww.		X290	[unknown literary source]	authority-only	1
+Sitzungsberichte der Phil-hist. Kl. der Wiener Ak.		X298	?[unknown literary source]	authority-only	1
+Sitzungsberichte der Wiener Ak.		X295	[unknown literary source]	authority-only	1
+Sitzungsberichte der phil-hist. Kl. der Wiener Ak.		X299	?[unknown literary source]	authority-only	1
+Sitzungsberr. d. K. Pr. Ak. d. Ww.		X290a	[unknown literary source]	authority-only	1
+Str.		Y014	[unknown literary source]	authority-only	1
+SĀDHANAM.		X246	[unknown literary source]	authority-only	1
+SĀH. D. (1828)		1239a	[unknown literary source]	authority-only	1
+SĀMAVIDH. BR.		X281	[unknown literary source]	authority-only	1
+SĀMĀNYAN.		X178	[unknown literary source]	authority-only	1
+SĀY. zu AIT. BR.		1006a	Aitareyabrāhmaṇa, ed. Aufrecht, 1879, Sāyaṇa commentary [Cologne]	authority-only	1
+SĀṂKHYAK.		1243	SĀṂKHYAKĀRIKĀ, Ausg. von WILSON.	authority-only	1
+SĀṂKHYAPR.		1243a	[unknown literary source]	authority-only	1
+Sāg.		X262	[unknown literary source]	authority-only	1
+TAITT. PRĀT.		X077	[unknown literary source]	authority-only	1
+TANTRAS.		X040	? TANTRASĀRA [unknown literary source]	authority-only	1
+TANTRASĀRA		X263	[unknown literary source]	authority-only	1
+TATTVAK.		6015	TATTVAKAUMUDĪ (H. Kern).	authority-only	1
+TAWNEY		X097	Charles Henry Tawney [unknown literary source]	authority-only	1
+TRIVIKRAMA		X238	[unknown literary source]	authority-only	1
+TS. (ed. WEBER)		1269a	TAITTIRĪYASAṂHITĀ (WEBER).	authority-only	1
+TĀṆḌYA-BR. Hdschrr.		1264a	[unknown literary source]	authority-only	1
+UPALEKHA		X079	[unknown literary source]	authority-only	1
+UPAVANAVINODA		X216	[unknown literary source]	authority-only	1
+UTPALA		X002	a lexicographer [unknown literary source]	authority-only	1
+UTPALINĪ		X249	[unknown literary source]	authority-only	1
+UTTARAR. (1862)		1273a	[unknown literary source]	authority-only	1
+UTTARARĀMAC.		1273b	UTTARARĀMACARITRA, nach zwei Ausgaben, Calcutta 1831 und 1862.	authority-only	1
+UVAṬA		X154	Name of a commentator on the Ṛgveda-prātiśākhya [unknown literary source]	authority-only	1
+VAIDYAKA		X034	a physician [unknown literary source]	authority-only	1
+VALL.		X214	[unknown literary source]	authority-only	1
+VARARUCI		X266	[unknown literary source]	authority-only	1
+VARDHAMĀNAC.		X031	[unknown literary source]	authority-only	1
+VARIṢṬHA		X233	[unknown literary source]	authority-only	1
+VARĀH.		X248	[unknown literary source]	authority-only	1
+VAṂŚABR.		1281	VAṂŚABRĀHMAṆA, Ausg. von BURNELL (ROTH).	authority-only	1
+VEDĀNTASĀRA (1829)		X161	[unknown literary source]	authority-only	1
+VIJAYAGAṆĪ		X261	(? MW short 'i') [unknown literary source]	authority-only	1
+VIJÑ.		X198	[unknown literary source]	authority-only	1
+VIJÑĀNEŚVARA		X122	[unknown literary source]	authority-only	1
+VIKR. ed. BOLL.		X188	[unknown literary source]	authority-only	1
+VIKR. ed. PISCH.		X187	[unknown literary source]	authority-only	1
+VIKR. ed. PISCHEL		5053a	VIKR.drāv. [unknown literary source]	authority-only	1
+VIKRAMĀṄKAC.		1295	VIKRAMĀṄKADEVACARITA, Ausg. von BÜHLER.	authority-only	1
+VIVEK.		X149	[unknown literary source]	authority-only	1
+VIŚVA.		2063	VIŚVAKOŚA (PISCHEL).	authority-only	1
+VIŚVAPR.		X269	[unknown literary source]	authority-only	1
+VIṢṆU		X055	[unknown literary source]	authority-only	1
+VIṢṆUCANDRA		X205	[unknown literary source]	authority-only	1
+VIṬṬHALA		X245	[unknown literary source]	authority-only	1
+VRATARĀJA		X107	[unknown literary source]	authority-only	1
+VS.		1299	VĀJASANEYISAṂHITĀ (ROTH und WEBER).	authority-only	1
+VYĀSA		X037	[unknown literary source]	authority-only	1
+Vardh.		X007b	[unknown literary source]	authority-only	1
+Verz. d. Cambr. H.		X247	[unknown literary source]	authority-only	1
+Verz. d. Pet. H.		X219	[unknown literary source]	authority-only	1
+VĀGBHAṬA		X267	[unknown literary source]	authority-only	1
+VĀSIṢṬHA		X194	[unknown literary source]	authority-only	1
+VĀḌI.		X260	[unknown literary source]	authority-only	1
+VĪRAMITROD.		X190	[unknown literary source]	authority-only	1
+VĪRAMITRODAYA		X287	[unknown literary source]	authority-only	1
+VṚTTARATNĀKARA		X101	[unknown literary source]	authority-only	1
+WASSILYEW		X256	[unknown literary source]	authority-only	1
+WASSILYEW, Der Buddh.		X203	[unknown literary source]	authority-only	1
+WEBER, RĀMAT. UP.		X042	[unknown literary source]	authority-only	1
+WHITNEY		X013	William Dwight Whitney [unknown literary source]	authority-only	1
+WHITNEY, Gr.		X251	[unknown literary source]	authority-only	1
+WHITNEY, Ind.		X082	[unknown literary source]	authority-only	1
+WHITNEY, Roots		X251a	[unknown literary source]	authority-only	1
+WILSON		X071	Horace Hayman Wilson [unknown literary source]	authority-only	1
+WILSON, SĀṂKHYAK.		X070	[unknown literary source]	authority-only	1
+WRIGHT, Hist. of. Nep.		X090	[unknown literary source]	authority-only	1
+YANTRĀDHY.		X271	[unknown literary source]	authority-only	1
+YAVANEŚVARA		X099	[unknown literary source]	authority-only	1
+YAŚNA.		X138	[unknown literary source]	authority-only	1
+YOGAY.		X048	[unknown literary source]	authority-only	1
+YĀJÑ.		1121	YĀJÑAVALKYA's Gesetzbuch, Ausg. von STENZLER.	authority-only	1
+YĀSKA		X215	[unknown literary source]	authority-only	1
+ZACH.		X030	[unknown literary source]	authority-only	1
+ZACHARIAE		X030a	Theodore Zachariae [unknown literary source]	authority-only	1
+ZIMMER		X029	Heinrich Zimmer [unknown literary source]	authority-only	1
+ZIMMER, Altind. Leben		X043	[unknown literary source]	authority-only	1
+ed. Boll.		X007c	Bollensen edition [unknown literary source]	authority-only	1
+ed. Bomb.		X007	Bombay edition [unknown literary source]	authority-only	1
+ed. Calc.		X007a	Calcutta edition [unknown literary source]	authority-only	1
+ed. M.		1237b	PRĀTIŚĀKHYA zum ṚGVEDA. [unknown literary source]	authority-only	1
+ed. Vardh.		3025a	MBH. ed. Vardh. ist die auf Kosten des Fürsten von Vardhamāna (Burdwan) gedruckte Ausg. des MAHĀBHĀRATA. Sie enthält nur die 12 ersten Parvan.	authority-only	1
+ĀJAN.		Y008	[unknown literary source]	authority-only	1
+ĀNANDAGIRI		X146	[unknown literary source]	authority-only	1
+ĀPAST. GAUT.		X027	[unknown literary source]	authority-only	1
+ĀPAST. GṚHY.		X028	[unknown literary source]	authority-only	1
+ĀŚV. GṚHY. (Bibl. ind.)		1002a	[unknown literary source]	authority-only	1
+ĪŚOP.		X106	[unknown literary source]	authority-only	1
+ŚAT. BR. (KĀṆVA-Rec.)		1060a	ŚATAPATHABRĀHMAṆA ?	authority-only	1
+ŚAṂK.		1052	ŚAṂKARĀCĀRYA als Commentator verchiedener UPANIṢAD.	authority-only	1
+ŚAṂK. VIJ.		4001	ŚAṂKARAVIJAYA in der Bibl. ind.	authority-only	1
+ŚAṂK. zu BĀDAR.		X032	[unknown literary source]	authority-only	1
+ŚAṂKARA		X147	[unknown literary source]	authority-only	1
+ŚIKṢĀ		X127	[unknown literary source]	authority-only	1
+ŚIVA-P.		5017	ŚIVA-PURĀṆA (SK. , dschr. No. 126 in verzeichnis der Oxforder Handschriften (AUFRECHT).	authority-only	1
+ŚKDR. Hdschr.		2010a	ŚABDAKALPADRUMA manuscript [unknown literary source]	authority-only	1
+ŚR.		Y009	[unknown literary source]	authority-only	1
+ŚRUT.		3007	ŚRUTABODHA in der Zeitschrift für die Kunde des Morgenlandes, Bd. IV.	authority-only	1
+ŚRUT. (ed. EWALD)		2012a	Heinrich Ewald [unknown literary source]	authority-only	1
+ŚRĪPATI		Y010	[unknown literary source]	authority-only	1
+ŚUKAS.		6004	ŚUKASAṂDEŚA in Journal of the Royal Asiatic Society of Great Britain & Ireland, Bd. XVI.	authority-only	1
+ŚĀK. (CH.)		X111a	CHEZY'S Ausgabe des ŚĀKUNTALA (GILD. Bibl. 187) [Cologne Addition]	authority-only	1
+ŚĀK. (Kāśm.)		X237b	[unknown literary source]	authority-only	1
+ŚĀK. (PISCH.)		X089a	[unknown literary source]	authority-only	1
+ŚĀK. CH.		X111	CHEZY'S Ausgabe des ŚĀKUNTALA (GILD. Bibl. 187) [Cologne Addition]	authority-only	1
+ŚĀK. PISCH.		X089	[unknown literary source]	authority-only	1
+ŚĀK. ed. PISCH.		X189	[unknown literary source]	authority-only	1
+ŚĀK. ed. PREMAC.		X237	[unknown literary source]	authority-only	1
+ŚĀK. zu BĀDAR.		X237a	[unknown literary source]	authority-only	1
+ŚĀKTĀN.		5015	ŚĀKTĀNANDATARAṂGIṆI Hdschr. (AUFRECHT).	authority-only	1
+ŚĀRṄG. PADDH.		1058	ŚĀRṄGADHARA'S PADDHATI, Hdschr. im Asiatischen Museum der Kais. Ak. d. Ww. in St. petersbug.	authority-only	1
+ŚĀRṄG. S.		1059a	[unknown literary source]	authority-only	1
+ŚĀRṄG. SAṂH.		1059	ŚĀRṄGADHARA'S SAṂHITĀ, Bombay 1853 (ROTH).	authority-only	1
+ŚĀṄKH.		X006	[unknown literary source]	authority-only	1
+ŚĀṄKH. BR.		1054	ŚĀṄKHĀYANA'S BRĀHMAṆA (WEBER).	authority-only	1
+ŚĀṄKH. GṚHY.		1056	ŚĀṄKHĀYANA'S GṚHYASŪTRA, herausg. von OLDENBERG in Ind. St. 15.	authority-only	1
+ŚĀṄKH. ĀR.		X003	[unknown literary source]	authority-only	1
+ŚĀṄKH. ŚR.		1055	ŚĀṄKHĀYANA'S ŚRAUTASŪTRA (WEBER).	authority-only	1
+ŚĪLĀṄKA		2009	ŚĪLĀṄKA'S Commentar zum ĀCĀRĀṄGASŪTRA, Calcutta 1878 (JACOBI).	authority-only	1
+ŚŪDRADH.		X017	[unknown literary source]	authority-only	1
+ŚŪLAPĀṆĪ		X252	[unknown literary source]	authority-only	1
+ṚGVIDHĀNA		X141	[unknown literary source]	authority-only	1
+ṚKT.		5043	ṚKTANTRA, herausgegeben von BURNELL (STENZLER).	authority-only	1
+ṚV. PRĀT. (ed. M.)		1237a	PRĀTIŚĀKHYA zum ṚGVEDA.	authority-only	1
+ṚV. ed. M.		X145	[unknown literary source]	authority-only	1
+ṚṢIMAṆḌALASTOTRA		X005	[unknown literary source]	authority-only	1
+ṢAḌGURUŚIṢYA		X228	N. of a Commentator on Kātyāyana's Ṛg-veda-sarvânukramaṇī (who lived in the 12th century, A.D.) [unknown literary source]	authority-only	1
