@@ -73,12 +73,13 @@ def read_pwbib1(path):
 
 
 def read_mergebibnew_stubs(path):
-    """Unresolved stubs (volume 0) as (ascii_code, num)."""
+    """Unresolved stubs (volume 0 and title '?') as (ascii_code, num)."""
     stubs = []
     with codecs.open(path, 'r', 'utf-8') as f:
         for line in f:
             fields = line.rstrip('\r\n').split(':', 4)
-            if len(fields) >= 5 and fields[3].strip() == '0':
+            if len(fields) >= 5 and fields[3].strip() == '0' \
+                    and fields[4].strip() == '?':
                 stubs.append((fields[0].strip(), fields[2].strip()))
     return stubs
 
