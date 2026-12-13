@@ -16,6 +16,18 @@ permissions:
   contents: read
 
 jobs:
+  smoke-tests:
+    name: Smoke tests (prefaces export)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: pip install pytest
+      - name: Run smoke suite (tests/, port of PWG H5799)
+        run: python -m pytest tests/ -v
+
   lint-python:
     name: Lint Python scripts
     runs-on: ubuntu-latest

@@ -10,6 +10,9 @@ ready for a dated entry.
 
 ## [Unreleased]
 
+### Added
+- Preface smoke suite ported from PWG ([`tests/`](https://github.com/sanskrit-lexicon/PWK/tree/main/tests), H5799 pattern): locks the 5-page × DE/EN/RU front-matter contract, the combined [`pwpref_all.{de,en,ru}.md`](https://github.com/sanskrit-lexicon/PWK/tree/main/prefaces) completeness (TOC, section headings, scan-source notes) and exact build reproducibility; new CI job `smoke-tests`. Fixed [`prefaces/build_combined.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/prefaces/build_combined.py) so it reads the YAML block when a dated header precedes it (the 05-09-2026 header pass had silently broken regeneration) and keeps the per-file header/byline out of the combined body.
+
 ## [1.0.1] - 2026-08-30
 ### Added
 - Front-matter OCR methods note and cite path: [`prefaces/METHODS.md`](https://github.com/sanskrit-lexicon/PWK/blob/main/prefaces/METHODS.md) (scan source, engines A/B, translation policy, BibTeX); root [`CITATION.cff`](https://github.com/sanskrit-lexicon/PWK/blob/main/CITATION.cff) expanded with OCR identifiers and dual-cite message (H1558).
