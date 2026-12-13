@@ -29,7 +29,7 @@ NR2S.TA7P.UP (3)
 R2SHIMAN2D2ALASTOTRA (1)
 C2A7N5KH (92)
 ed.Bomb (54)  Not sure how to handle.
-MALLIN (7)
+MALLIN (7) — MALLINĀTHA, ein Kommentator des Kālidāsa.
 Nachträge (1)
 SCHRÖDER (2)
 ; C2A7N5KH (92) duplicate
@@ -84,10 +84,10 @@ VAIDJAKA (1)
 SIDDH.K (15)
 SATJA (6)
 VJA7SA (3)
-BHAR (1) Same as BHARATA ?
+BHAR (1) Same as BHARATA ? — BHARATA. Ein Autor über Schauspielkunst; Handschrift.
 KERN (13) 
-TANTRAS (3)
-MANU (1)
+TANTRAS (3) — TANTRASĀRA. Nach Anführungen im ŚKD.
+MANU (1) — MANU.
 WEBER,RA7MAT.Up (1)  Variant for 'WEBER,RA7MAT'
 ZIMMER,Altind.Leben (1)
 ; removed HALL,VP (1) Variant for VP.^2 == 2te Auflage von WILSON's Uebersetzung des VISHN2UPURA7N2A, herausgegeben von HALL.
@@ -99,7 +99,7 @@ JOGAJ (1)  Possibly yogayAjYavalkya
 KA7VJA7D (27) Possibly kAvyAdarSa
 KAUTUKAS (25) Possibly kOtukasarvasva
 NAIGH (21) Possibly nEGaRwuka
-PAT (3) pataYjali
+PAT (3) pataYjali — PATAÑJALI, Verfasser des Mahābhāṣya (in Böhtlingks Pāṇini); 2. s. Yogasūtra.
 KUHN (1) Author. 
 KUHN'S.Beitr (1)  Another work by Kuhn?
 VISHN2U (1) headword sahADyAyin.  May be a print error and not a reference.
@@ -134,10 +134,10 @@ TAITT.PRA7T (5)
 BRA7HMAN2A (5) May be a generic reference to brAhmaRas 
 ; MW on next: उप-लेख [p= 206] : m. " subordinate writing ",
 ;  N. of a grammatical work connected with the प्राति-शाख्यs.
-UPALEKHA (1) 
+UPALEKHA (1)  — UPALEKHA. Ed. W. Pertsch, Berlin, 1854.
 GELDNER (5)  Author
 ; GAUT.A7PAST (approx. 25)  per discussion in issue, this separated as two refs.
-BR2HASPATI (1) Probably variant for BR2HASP.  == BR2HASPATI of pwbib0
+BR2HASPATI (1) Probably variant for BR2HASP.  == BR2HASPATI of pwbib0 — BṚHASPATI, Verfasser eines Gesetzbuches nach Anführungen in der Mitākṣarā.
 ;
 ;  PWK/issues/57  Jan 18, 2016
 ;
@@ -146,7 +146,7 @@ SMR2TIM (1)
 D.P (1)
 BHA7RADVA7G4A (3)
 DURGA.zu.NIR (4) kutsI , parihiMsA, spfhayitar (one other
-MAHA7N (1)
+MAHA7N (1) — MAHĀNĀṬAKA. Ed. K. Kṛṣṇa Bahadur, Calcutta, 1840.
 KA7N2VA-REC (2) vahas, vArzma
 ; GOBH.Einl (1)  Einl = Introduction. No need for this as a resource
 C2A7K.PISCH (1)
@@ -162,21 +162,21 @@ C.H.TAWNEY (1) saMpada
 JAVANEC2VARA (4) hw = devapurohita , mahendradevI , BuvanapraRetar, su (pra)
 HULTZSCH (2) hw = satvant, sTUlalakza.  Ref wikipedia
 VR2TTARATNA7KARA (1) hw = rAmaSarman
-KAIJ (4) hw = AtmapaYcama, devayAtu, nArkuwa, nfkuwI. 
+KAIJ (4) hw = AtmapaYcama, devayAtu, nArkuwa, nfkuwI.  — KAIYATA, ein Kommentator zum Mahābhāṣya.
 MED.g4 (1) hw = CurikA   
-BHARATA (3) hw = sarpaSiras, mUrCana, mUrC
+BHARATA (3) hw = sarpaSiras, mUrCana, mUrC — BHARATA. Ein Autor über Schauspielkunst; Handschrift.
 GARBE (37)  e.g. vyaNga. Most (all?) ¯GARBE <zu> ¯RA7G4AN
 I7C2OP (2) hw = AtmAvAsya, gA
 VRATARA7G4A (4) hw = Sivapavitraka, sahfzwakam, haritAlikAvrata, harimanTa
 MA7DHAVI7JADHA7TUVR2TTI (1) hw=SilI
-BHA7G (1) hw = ftaMBara
+BHA7G (1) hw = ftaMBara — BHAGAVADGĪTĀ. Ed. A. Schlegel, Bonn, 1846.
 AC2VAV (1) hw = hasta
 C2A7K.CH (2) hw = DanurgrAha, sadfzwivikzepam
 ANTJESHT2IK (1) hw = heruka
 RUDRAJA7MALA (1) hw = amara
 COLEBR.MISC.Ess (1) hw = rAqa
 ; KA7C2JAPA (1) hw = SabdAy duplicate
-RA7JENDR.Not (1) hw = raGumaRi
+RA7JENDR.Not (1) hw = raGumaRi — NOTICES.
 ROTH (3) hw = Satarca, smftimahArRava, varuRaSezas
 KA7TJ.C2R.PADDH (1) hw = sajjIkzAra
 HARADATTA (2) hw = tiryagvAta, vAgvada
@@ -185,7 +185,7 @@ Sch (151)  e.g. anadas, anantarita, anAgAmuka etc.
 MALLIKA7MA7RUTA (1) hw = hiRq
 VIG4N4A7NEC2VARA (6) hw = svastika , saMpramApaRa, saMcAraRa, sAvaka, srAva, sTApaka
 SUD (1)? hw = homadarvI
-KA7TANTRA (1) hw = SradDA
+KA7TANTRA (1) hw = SradDA — KĀTANTRA. Ed. J. Eggeling, Calcutta, 1874.
 BRA7HMAN2 (2) hw = paramika, vatsabanDA
 K4HANDOGAPARIC2 (1) hw = nam (p. 3180-2, top)
 C2IKSHA7 (5) hw = ASrayasTAna, kareRu, Sirogata, saMkUjita, SiraHsTita
@@ -195,9 +195,9 @@ PARAMAHAM5SOP (1) hw = vfttihan
 AV.PADDH (1) hw=heruka
 ; I am treating 'MED.dh.number' as the reference MED, is dh an abbreviation?
 ;   hw = anyavat, aBiDeya
-OPPERT (1) hw = suBadrAharaRa
+OPPERT (1) hw = suBadrAharaRa — OPPERT.
 KNAUER (2) hw = viPARwa, SrIrBakza
-AV.PRA7T (21+) hw = anucca, OkAra, aYj, and others
+AV.PRA7T (21+) hw = anucca, OkAra, aYj, and others — ATHARVAVEDA. Ed. R. Roth und D. Whitney, Berlin, 1855.
 K4HANDOGOPARIC2 (1) hw = nam  (3180-2)
 R.ed.SCHL (2) hw = aBiruta, varzarAtra
 AUPAMANJAVA (1) hw = yaTAprayogam
@@ -210,11 +210,11 @@ BHA7GURI (1) hw = SilI
 SUBHA7SHITARATNABH.PRAK (1) hw = sAhajika
 SIDDH.K.ed.TA7RA7N (1) hw = pratyAyana  TA7RA7N prob = TA7RA7NA7THA mentioned twice in pwbib titles
 R2V.ed.M (1) hw = iq
-A7NANDAGIRI (1) hw = BUmikA.  Alias (full-form) of abbrv. A7NANDAG
+A7NANDAGIRI (1) hw = BUmikA.  Alias (full-form) of abbrv. A7NANDAG — ĀNANDAGIRI, Ein Kommentator der Bṛhadāraṇyaka-Upaniṣad.
 C2AM5KARA (1) hw = paYcakleSaBeda
 LALLA (2) hw = kzitinandana, stamberama
 VIVEK (1) hw = vizamaya  (same as VIVEKAV ?)
-JOLLY (4) hw = SilAPalaka, sad, spfSa, svabrAhmaRyA  (Author)
+JOLLY (4) hw = SilAPalaka, sad, spfSa, svabrAhmaRyA  (Author) — INDISCHES SCHULDRECHT. Von J. Jolly, Münchner philosophische Abhandlungen, 1877, S. 528ff.
 MAD (1) hw = arkapuzpI
 HIRAN2JAKEC2IN (1) hw = sezwi
 ; in hw = SambawI, MAHA7BH.Bd.2,S.10. Assume 'Bd' is abbreviation ?
@@ -230,7 +230,7 @@ MA7LATI7M.ed.Bomb  (13+) hw =praguRa, preNKol, kAmpilyaka, etc.
 DURGA7DA7SA.zu.VOP (1) sTURa
 RUDOLF_MEYER (1) fgviDAna  (Note use of 'underscore' as a space substitute, similar to use of ellipsis elsewhere)
 KAP.(BALL.) (1) hw = pratyaBijYAyamAnatva
-VEDA7NTASA7RA (1) vyAvivftsu
+VEDA7NTASA7RA (1) vyAvivftsu — VEDĀNTASĀRA. 1. Ed. Calcutta, 1829; 2. Ed. J. R. Ballantyne, Allahabad, 1850.
 KHILA (1) nityapuzwa
 GARGA (5) suvfdDa , apradIpa, jyoti, saMDi, sunanda
 K4AURAP.(A.) (14) nakzatreSa, etc.  Same as 'K4AURAP' ? 
@@ -238,7 +238,7 @@ GAN2.BHAGRAHAJ (1) sAyaka  (same as GAN2IT.BHAGRAH ?)
 ANUPADAS (4) hw = atIrTa, vAla, halezA, hiraRyakfzRala
 C2A7K.(PISCH) (1) ekarasa
 NERIOSENGH (2) laYcA, vipratAraka
-KIELHORN (2) vaqQ, SambawI
+KIELHORN (2) vaqQ, SambawI — KIELHORN.
 ; C2A7K.PISCH (2) duHKaBAgin, svEra  (no doubt same as C2A7K.(PISCH) duplicate
 BÜHLER (4) vAgguda, paropavAsa, vAgvada , pad
 HARSHAK4.(C2aka_1936) (1) yazwigrAma
@@ -262,9 +262,9 @@ VIKR.ed.PISCH (1) apakzalopa
 VIKR.ed.BOLL (1) apakzalopa
 C2A7K.ed.PISCH (3) aBisaMDi, locanAYcala, vAdanamAruta
 VI7RAMITROD (1) SalAkira
-PA7N2INI (1) vEkarRa
+PA7N2INI (1) vEkarRa — PĀṆINI. Ed. O. Böhtlingk, Bonn, 1840.
 AV.G4JOTISHA (1) vijaya
-AV.ANUKR (1) yudDopakaraRa
+AV.ANUKR (1) yudDopakaraRa — ATHARVAVEDA, Anukramaṇikā (10 Paṭala). Ed. R. Roth und D. Whitney, Berlin, 1855.
 VA7SISHT2HA (1) vArdDuzi
 RA7MADA7SA (1) cumbaka
 ; ROTH (1) hvar duplicate
@@ -282,7 +282,7 @@ WASSILIEW,der.Buddh (1) saMvfti (WASSILIEW,der.Buddh.S.321.fgg.)
 Ind (2) jIvAditya, trividyA  (Perhaps = Ind.St or Ind.Str ?)
 VISHN2UK4ANDRA (1) kusuta
 MAN2ITTHA (1) Buj
-BHAR.NA7T2JAC2 (1) upasTAyika
+BHAR.NA7T2JAC2 (1) upasTAyika — BHĀRATĪYANĀṬYAŚĀSTRA. In Halls Daśarūpa am Ende.
 KIELH.Rep.(1881) (1) paryuzaRAdaSaSatakavftti (How related to KIELHORN,Rep ?)
 G.GORR (1) sTUla
 PARIBHA7SHENDUC2EKHARA (1) sAmba
@@ -294,7 +294,7 @@ JA7SKA (2) viSvakadrAkarza, SirimbiWa
 UPAVANAVINODA (1) Sarkarila
 HARSHAK4.ed.Bomb (3) vAlaka , SESunAri , vAtika
 ST.JULIEN (1) sAtavAha
-Verz.d.Pet.H (1) vizRupaYjara
+Verz.d.Pet.H (1) vizRupaYjara — ST. PETERSBURG.
 KAIJAT2A (1) dezwavya
 RA7GA (1) kuqAyikA
 NÖLDEKE (1) sPara
@@ -333,15 +333,15 @@ WHITNEY,Gr (2) gamizRu , jAtya
 C2U7LAPA7N2I7 (1) saMjYapana
 PRA7JAC2K4ITTAVIVEKA (1) saMjYapana (prob. = PRA7JAC2K4ITTAV of pwbib)
 MA7N2D2AVJA (2) timi, lawaha
-HIOUEN-THSANG (1) SrutaviMSatikowi
+HIOUEN-THSANG (1) SrutaviMSatikowi — HIOUEN THSANG. Histoire de la vie de Hiouen Thsang et de ses voyages.
 WASSILJEW (1) SrAvaka
 MADHUS (1) ArAdupakAraka
-G4JOT (1) kAlAnupUrva
+G4JOT (1) kAlAnupUrva — JYOTIṢAM. Über den Vedakalender namens Jyotiṣam. Von A. Weber, Berlin, 1862.
 ANUPADA (1) ArcABin
 VA7D2I (1) hfdaya
 VIG4AJAGAN2I7 (1) vAstava
 Sa7g (1) vart ? Not sure a resource, since not capitalized in print.
-TANTRASA7RA (1) SAktika
+TANTRASA7RA (1) SAktika — TANTRASĀRA. Nach Anführungen im ŚKD.
 GAN2IT.PARVASAM5BH (1) viyant
 LANMAN (1) svan
 VARARUK4I (1) lAhala
@@ -350,16 +350,16 @@ MA7NAVA (1) upabila
 VIC2VAPR (1) BAHkUwa
 P.W (1) yajus
 JANTRA7DHJ (1) pravAtavya
-RA7JAM (1) mUrRa
+RA7JAM (1) mUrRa — RĀYAMUKUṬA, ein Kommentator des Amarakośa, nach Anführungen im ŚKD.
 PAIT2HI7NASI (1) sarvaloha
 COWELL (2) vAyubIja , vAribIja
 PV.PRA7T (1) Bakti   (print error for AV.PRA7T ?)
 NR2S.UP.(Bibl.ind.) (1) Opala
 ; VA7GBHAT2A (1) harAvAsa duplicate
-ARG4 (3) graB , vaSaMkara, Sliz
+ARG4 (3) graB , vaSaMkara, Sliz — ARJUNASAMĀGAMA. Liber sine titulo. Ed. F. Bopp, Berlin, 1829.
 RUDRAT2A,KA7VJA7LAM5KA7RA (1) saMdazwaka
 PARA7C2ARASMR2TI (1) SivagaNgA
-MAC2 (1) aByArohaRIya
+MAC2 (1) aByArohaRIya — MAŚAKA KALPASŪTRA. Ohne weiteres im PW.
 SA7MAVIDH.BR (1) avaleKana
 ; TANTRASA7RA (1) hAkinI duplicate
 ; PWK/issues/59
