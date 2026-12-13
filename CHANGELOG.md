@@ -12,6 +12,7 @@ ready for a dated entry.
 
 ### Added
 - Preface smoke suite ported from PWG ([`tests/`](https://github.com/sanskrit-lexicon/PWK/tree/main/tests), H5799 pattern): locks the 5-page × DE/EN/RU front-matter contract, the combined [`pwpref_all.{de,en,ru}.md`](https://github.com/sanskrit-lexicon/PWK/tree/main/prefaces) completeness (TOC, section headings, scan-source notes) and exact build reproducibility; new CI job `smoke-tests`. Fixed [`prefaces/build_combined.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/prefaces/build_combined.py) so it reads the YAML block when a dated header precedes it (the 05-09-2026 header pass had silently broken regeneration) and keeps the per-file header/byline out of the combined body.
+- [`docs/PW_SCAN_SOURCES_QUALITY.md`](https://github.com/sanskrit-lexicon/PWK/blob/main/docs/PW_SCAN_SOURCES_QUALITY.md): scan-source inventory for PW front matter (Cologne vol. 1 only; IA uoft vols. 1–7; Google vol. 1; DLI Theil 1; Meyer body only) with a same-page OCR quality measurement (*Vorwort*, Tesseract 5.5.3 `deu`): IA uoft 10.3 % WER after grayscale + background division, Google 13.1 %, DLI 16.4 %, Cologne 17.3 %. Recommendation for R4: IA uoft is the only all-volume source and measures best.
 
 ## [1.0.1] - 2026-08-30
 ### Added
