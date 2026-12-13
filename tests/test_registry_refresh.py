@@ -97,6 +97,9 @@ def test_committed_proposal_snapshot():
     lines = PROPOSAL.read_text(encoding="utf-8").splitlines()
     assert lines[0].startswith("# authority_id\t")
     rows = [l.split("\t") for l in lines[1:]]
-    assert len(rows) == 289  # [unknown] rows, registry snapshot 13-12-2026
+    # Post-csl-pywork#120 snapshot (13-12-2026): the 5 verbatim-ready rows
+    # were filled in the registry, leaving 284 [unknown] rows and an
+    # empty verbatim-ready set (only the 4 flagged print rows remain).
+    assert len(rows) == 284
     ready = {r[0] for r in rows if r[2].startswith("print-") and not r[5]}
-    assert ready == {"3015", "X160", "X235", "X194", "Y011"}
+    assert ready == set()

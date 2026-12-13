@@ -87,7 +87,6 @@ X092	HEDRI	stub-link		mergebibnew stub HEDRI num 595
 X046	HEM. Pr. Gr.	stub-link		mergebibnew stub HEM.PR.GR num 549	
 X067	HEM. Pr. Gr. (ed. PISCHEL)	none			
 X045	HEM. YOGAŚ.	none			
-3015	HILLEBR. N.	print-exact	HILLEBRANDT'S altindisches Neu- und Vollmondsopfer.	pwbib1 num 389	
 X255	HIOUEN-THSANG	jachertz		jachertz exact stub HIOUEN-THSANG head Hiouen Thsang: 1. Histoire de la vie de Hiouen Thsang et de ses voyages	
 X152	HIRAṆYAKEŚIN	none			
 X199	HODGSON, Ess.	stub-link		mergebibnew stub HODGSON,ESS num 702	
@@ -103,7 +102,6 @@ X102	KAIY.	none
 X220	KAIYAṬA	none			
 Y005	KAIYY.	none			
 X018	KAMALĀKARA	stub-link		mergebibnew stub KAMALAKARA num 521	
-X160	KAP. (BALL.)	print-folded	The Aphorisms of the Sankhya Philosophy, of KAPILA, Allahabad 1852.	pwbib1 num 344 (code KAP. (BALL. ))	
 X050	KAUTUKAS.	stub-link		mergebibnew stub KAUTUKAS num 553	
 X162	KHILA.	stub-link		mergebibnew stub KHILA num 665	
 X208	KIELH. Rep. (1881)	none			
@@ -150,7 +148,6 @@ X091	MUIR. ST.	stub-link		mergebibnew stub MUIR.ST num 594
 X180	Mel. asiat.	stub-link		mergebibnew stub MEL.ASIAT num 683	
 X244	MĀDHAVĪYADHĀT.	none			
 X108	MĀDHAVĪYADHĀTUVṚTTI	none			
-X235	MĀHABH.	print-folded	MAHĀBHĀṢYA, lith. in Benares.	pwbib1 num 174 (code MAHĀBH.)	
 X157a	MĀLATĪM. (ed. Bomb.)	none			
 X157	MĀLATĪM. ed. Bomb.	stub-link		mergebibnew stub MALATIM.ED.BOMB num 660	
 X268	MĀNAVA	stub-link		mergebibnew stub MANAVA num 771	
@@ -241,7 +238,6 @@ X007b	Vardh.	none
 X247	Verz. d. Cambr. H.	stub-link		mergebibnew stub VERZ.D.CAMBR.H num 750	
 X219	Verz. d. Pet. H.	jachertz		jachertz xref stub VERZ.D.PET.H head St. Petersburg: 	
 X267	VĀGBHAṬA	stub-link		mergebibnew stub VAGBHATA num 770	
-X194	VĀSIṢṬHA	print-folded	VASIṢṬHA nach der Ausgabe von FüHRER, Bombay 1883.	pwbib1 num 483 (code VASIṢṬHA)	
 X260	VĀḌI.	stub-link		mergebibnew stub VADI num 763	
 X190	VĪRAMITROD.	jachertz		jachertz prefix stub VIRAMITROD head Vi1ramitrodaya: Ed. Calcutta, 1815.  PW, pw	
 X287	VĪRAMITRODAYA	none			
@@ -280,7 +276,6 @@ X237	ŚĀK. ed. PREMAC.	none
 X237a	ŚĀK. zu BĀDAR.	none			
 X237b	ŚĀK. (Kāśm.)	none			
 1059a	ŚĀRṄG. S.	none			
-Y011	ŚĀŚVATA	print-exact	ŚĀŚVATA'S ANEKĀRTHASAMUCCAYA, herausgegeben von THEODOR ZACHARIAE.	pwbib1 num 445	
 X006	ŚĀṄKH.	none			
 X003	ŚĀṄKH. ĀR.	none			
 X017	ŚŪDRADH.	none			

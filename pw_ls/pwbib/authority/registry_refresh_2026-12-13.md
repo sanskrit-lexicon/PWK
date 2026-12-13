@@ -65,4 +65,15 @@ After csl-pywork#120 merges, re-run both builders: `[unknown]` rows drop
 289 → 284 and the verbatim-ready set empties — the check that the refresh
 actually landed.
 
+## Post-merge rerun (13-12-2026, GTD ZGJ)
+
+csl-pywork#120 merged as `5bf6b8d`. Both builders were rerun against the
+refreshed registry (snapshot extracted from csl-pywork `origin/main`):
+
+- `[unknown]` rows **289 → 284**; verbatim-ready **0** (the only print-tier
+  rows left are the 4 flagged ones above).
+- Crosswalk joined-with-real-expansion **383 → 386**; stubs with a real
+  authority expansion **38 → 39** (`KAP.(BALL.)` now resolves).
+- Sidecars regenerated; the diff is limited to the five filled rows.
+
 _Dr. Mārcis Gasūns_
