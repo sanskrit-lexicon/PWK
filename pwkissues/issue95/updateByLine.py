@@ -24,14 +24,43 @@
 """
 #
 from __future__ import print_function
-import re,sys
 import codecs
-sys.stdout.reconfigure(encoding='utf-8') 
+import io
+import re
+import sys
+sys.stdout.reconfigure(encoding='utf-8')
+
+_OLD_RE = re.compile(r'^([0-9]+) old (.*)$')
+_NEW_RE = re.compile(r'^([0-9]+) (new|ins|del) (.*)$')
+# codecs.StreamReader (the old reader) splits lines on every
+# str.splitlines boundary, while builtin open(newline='') splits only
+# on \r, \n and \r\n. Files containing one of these exotic boundaries
+# take the original codecs path; all other files take the fast path.
+# (The canonical pw.txt contains none of them: LF only.)
+_EXOTIC_BOUNDARIES = '\v\f\x1c\x1d\x1e\x85\u2028\u2029'
+
+def read_lines(path):
+ # Line texts with the same boundaries and trailing-\r\n stripping
+ # as the original codecs-based reader.
+ with open(path, encoding='utf-8', newline='') as f:
+  text = f.read()
+ if any(c in text for c in _EXOTIC_BOUNDARIES):
+  with codecs.open(path, encoding='utf-8', mode='r') as f:
+   return [line.rstrip('\n\r') for line in f]
+ if '\r' not in text:
+  if not text:
+   return []
+  lines = text.split('\n')
+  if text.endswith('\n'):
+   lines.pop()
+  return lines
+ return [line.rstrip('\n\r') for line in io.StringIO(text, newline='')]
+
 class Change(object):
  def __init__(self,n,oldline,newline):
   self.n = n
-  m = re.search(r'^([0-9]+) old (.*)$',oldline)
-  m1 = re.search(r'^([0-9]+) (new|ins|del) (.*)$',newline)
+  m = _OLD_RE.search(oldline)
+  m1 = _NEW_RE.search(newline)
   if (not m) or (not m1):
    print('Change error(1) @ line %s:' % n)
    out= 'oldline=%s' % oldline
@@ -41,7 +70,6 @@ class Change(object):
    exit(1)
   self.chgcode = m1.group(2)
   nold = m.group(1)
-  m = re.search(r'^([0-9]+) old (.*)$',oldline)
   oldtext = m.group(2)
   nnew = m1.group(1)
   newtext = m1.group(3)
@@ -53,24 +81,15 @@ class Change(object):
    out= 'newline=%s' % newline
    print(out.encode('utf-8'))
    exit(1)   
-  if (not m) or (not m1):
-   print('Change error(2) @ line %s:' % n)
-   out= 'oldline=%s' % oldline
-   print(out.encode('utf-8'))
-   out= 'newline=%s' % newline
-   print(out.encode('utf-8'))
-   exit(1)
   self.lnumstr = nold # same as nnew
   self.oldtext = oldtext
   self.newtext = newtext
 
 def init_changein(changein ):
  changes = [] # ret
- f = codecs.open(changein,encoding='utf-8',mode='r')
  n = 0
  sep='XXXX'
- for line in f:
-  line = line.rstrip('\r\n')
+ for line in read_lines(changein):
   if line.startswith(';'):  # skip comment line
    continue
   n = n + 1
@@ -80,7 +99,6 @@ def init_changein(changein ):
    newline = line
    chgrec = Change(n-1,oldline,newline)
    changes.append(chgrec)
- f.close()
  if (n % 2) != 0:
   print("ERROR init_changein: Expected EVEN number of lines in",changein)
   exit(1)
@@ -89,15 +107,18 @@ def update(filein,changein,fileout):
  # determine change structure from changein file
  changes = init_changein(changein)
  # initialize input records
- with codecs.open(filein,encoding='utf-8',mode='r') as f:
-  # recs is a list of lines, to accomodate 'ins' and 'del'
-  recs = [[line.rstrip('\n\r')] for line in f]
-  print(len(recs),"lines read from",filein)
+ recs = [[line] for line in read_lines(filein)]
+ print(len(recs),"lines read from",filein)
  # process change records
  # counter for each type ('new','ins','del') of change record
  counter = {}
  for change in changes:
   lnum = int(change.lnumstr)
+  # line numbers start at 1: refuse 0/negatives, else recs[-1] silently
+  # edits the LAST line and exits 0 (H8842)
+  if lnum < 1:
+   print("lnum error: ",change.lnumstr)
+   exit(1)
   irec = lnum - 1 # since lnum assumed to start at 1
   try:
    oldrec = recs[irec]
@@ -123,9 +144,7 @@ def update(filein,changein,fileout):
    exit(1)
   code = change.chgcode
   # update counter
-  if code not in counter:
-   counter[code] = 0
-  counter[code] = counter[code] + 1
+  counter[code] = counter.get(code, 0) + 1
   if code == 'new':  
    # a simple change. Make this to the last in list of oldrecs
    oldrec.pop()  # remove last record
@@ -140,14 +159,11 @@ def update(filein,changein,fileout):
    oldrec.pop()  # remove last record
    recs[irec] = oldrec
  # write all records to fileout
- fout = codecs.open(fileout,'w','utf-8')
- nout = 0
- for rec in recs:
-  # rec is a list of strings, possibly empty
-  for text in rec:
-   fout.write("%s\n" % text)
-   nout = nout + 1
- fout.close()
+ # rec is a list of strings, possibly empty
+ nout = sum(len(rec) for rec in recs)
+ with open(fileout,'w',encoding='utf-8',newline='') as fout:
+  if nout:
+   fout.write('\n'.join(text for rec in recs for text in rec) + '\n')
  # write summary of changes performed
  print(nout,"records written to",fileout)
  print("%s change transactions from %s" % (len(changes),changein))
@@ -161,4 +177,3 @@ if __name__=="__main__":
  changein = sys.argv[2]
  fileout = sys.argv[3]
  update(filein,changein,fileout)
-
