@@ -3,8 +3,16 @@
    Dec 4, 2015
 Usage: python crefmatch.py pwbib1.txt ../pw_dhaval/abbrvwork/abbrvoutput/sortedcrefs.txt crefmatch.txt
   Dec 22, 2015.  Take into account pwbib_new.txt
+  (The 5-argument form, per redo.sh, adds pwbib_new.txt pwbib_unused.txt.)
+  Python 3 port 15-12-2026 (H9046, E038 wave 2): print() calls,
+  xrange -> range, iteritems() -> items(), stdout reconfigured to utf-8
+  so print() emits the same bytes the py2 print statements wrote via
+  .encode('utf-8').  Semantics otherwise unchanged.
 """
 import codecs,sys,re
+# H9046 py3 port: py2 wrote utf-8 bytes to stdout via .encode('utf-8');
+# force utf-8 stdout so print(str) produces those bytes.
+sys.stdout.reconfigure(encoding='utf-8')
 
 class Pwbib1(object):
  def __init__(self,line):
@@ -91,20 +99,20 @@ def adjust_bibrecs(bibrecs):
  # Check that unused_found == pwbib_unusedkeys.
  if len(unused_found) != len(pwbib_unusedkeys):
   unused_notfound = [x for x in pwbib_unusedkeys if (x not in unused_found)]
-  print "These putative elements of pwbib_unusedkeys were not found:"
-  print unused_notfound
+  print("These putative elements of pwbib_unusedkeys were not found:")
+  print(unused_notfound)
  else:
-  print "All of pwbib_unusedkeys are accounted for"
+  print("All of pwbib_unusedkeys are accounted for")
 
  # write removed to stdout
- print "adjust_bibrecs:",len(removed),"known unused records removed from pwbib for purposes of matching"
- for i in xrange(0,len(removed)):
+ print("adjust_bibrecs:",len(removed),"known unused records removed from pwbib for purposes of matching")
+ for i in range(0,len(removed)):
   rec = removed[i]
   out = "Case %02d: %s : %s" % (i+1,rec.abbrv,rec.titleunicode)
-  print out.encode('utf-8')
- print "END OF REMOVALS"
- print '-'*80
- print
+  print(out)
+ print("END OF REMOVALS")
+ print('-'*80)
+ print()
  
  return recs
 
@@ -125,17 +133,17 @@ def adjust_crefrecs(crefrecs,pwbibnewrecs):
    recs.append(rec) # keep
    keepcount = keepcount + int(rec.count)
  # write removed to stdout
- print "adjust_crefrecs:",len(removed),"records with known NEW abbreviations removed from crefrecs for purposes of matching"
- for i in xrange(0,len(removed)):
+ print("adjust_crefrecs:",len(removed),"records with known NEW abbreviations removed from crefrecs for purposes of matching")
+ for i in range(0,len(removed)):
   rec = removed[i]
   out = "Case %02d: %s" % (i+1,rec.line)
-  print out.encode('utf-8')
- print "END OF REMOVALS from crefrecs"
- print '-'*80
- print remcount," = instance count of cref records removed from cref re pwbib"
- print keepcount," = instance count of cref records retained"
- print (remcount + keepcount)," = Total instance count "
- print
+  print(out)
+ print("END OF REMOVALS from crefrecs")
+ print('-'*80)
+ print(remcount," = instance count of cref records removed from cref re pwbib")
+ print(keepcount," = instance count of cref records retained")
+ print(remcount + keepcount," = Total instance count ")
+ print()
 
  return recs
 ##=
@@ -159,7 +167,7 @@ class Pwbibnew(object):
   self.line=line
   m = re.search(r'^(.+?) ',line)
   if not m:
-   print "Pwbibnew ERROR",line.encode('utf-8')
+   print("Pwbibnew ERROR",line)
    exit(1)
   self.abbrv = m.group(1)
 
@@ -177,7 +185,7 @@ def init_pwbib_new(filein):
   # check for duplicates
   abbrv = rec.abbrv
   if abbrv in abbrvs:
-   print n,abbrv,abbrvs[abbrv],"duplicate in",filein
+   print(n,abbrv,abbrvs[abbrv],"duplicate in",filein)
   else:
    abbrvs[abbrv]=n
  f.close()
@@ -204,23 +212,23 @@ def pwbib_abbrv_all(bibrecs,pwbibnewrecs,fileout):
    allabbrv[abbrvadj] = 'new'
   
  f = codecs.open(fileout,"w","utf-8")
- for k,v in allabbrv.iteritems():
+ for k,v in allabbrv.items():
   f.write('%s\n' % k)
  f.close()
- print len(allabbrv),"records written to",fileout
+ print(len(allabbrv),"records written to",fileout)
 
 def init_pwbib_unused(filein):
  with codecs.open(filein,"r","utf-8") as f:
   recs = [x.rstrip() for x in f if (not x.startswith(';'))]
- print len(recs),"Records from",filein
+ print(len(recs),"Records from",filein)
  if set(recs) != set(prev_pwbib_unusedkeys):
-  print len(prev_pwbib_unusedkeys)," keys from prev_pwbib_unusedkeys"
+  print(len(prev_pwbib_unusedkeys)," keys from prev_pwbib_unusedkeys")
   srecs = sorted(recs)
   prevrecs = sorted(prev_pwbib_unusedkeys)
   import difflib
   o = difflib.HtmlDiff()
   html =o.make_file(srecs,prevrecs)
-  print html.encode('utf-8')
+  print(html)
   exit(1)
  return recs
 
@@ -232,27 +240,27 @@ if __name__ == "__main__":
  fileunused = sys.argv[5] #pwbib_unused.txt
  pwbibnewrecs = init_pwbib_new(filenew)
  pwbib_unusedkeys = init_pwbib_unused(fileunused) # pwbib_unusedkeys is global
- print len(pwbibnewrecs),"new resources read from",filenew
+ print(len(pwbibnewrecs),"new resources read from",filenew)
 
  bibrecs = init_pwbib1(filebib)
  pwbib_abbrv_all(bibrecs,pwbibnewrecs,"pwbib_abbrv_all.txt")
  crefrecs = init_cref(filecref)
- print len(bibrecs),"records from",filebib
- print len(crefrecs),"records from",filecref
+ print(len(bibrecs),"records from",filebib)
+ print(len(crefrecs),"records from",filecref)
  crefrecs = adjust_crefrecs(crefrecs,pwbibnewrecs)
- print len(crefrecs),"records kept from",filecref,"after adjustment from",filenew
+ print(len(crefrecs),"records kept from",filecref,"after adjustment from",filenew)
 
  # dictionary on abbrv for crefrecs
  crefdict = {}
  for crefrec in crefrecs:
   key = crefrec.abbrv
   if key in crefdict:
-   print "cref duplicate abbrv:",key
+   print("cref duplicate abbrv:",key)
   else:
    crefdict[key]=crefrec
  # 
  bibrecs=adjust_bibrecs(bibrecs)
- print len(bibrecs),"After adjustment for unused records from",filebib
+ print(len(bibrecs),"After adjustment for unused records from",filebib)
 
  # dictionary on abbrv for bibrecs
  bibdict = {}
@@ -262,11 +270,11 @@ if __name__ == "__main__":
   if key in bibdict:
    old = bibdict[key].seqnum
    new = bibrec.seqnum
-   print "bib duplicate abbrv:",key,old,new
+   print("bib duplicate abbrv:",key,old,new)
    bibrec.duplicate = True
   else:
    bibdict[key]=bibrec
- print len(bibdict.keys()),"pwbib records, after removing duplicates"
+ print(len(bibdict.keys()),"pwbib records, after removing duplicates")
  # Cull out entries which are in pwbib1.txt but are absent in sortedcrefs.txt
  bibminuscref = codecs.open('bibminuscref.txt','w','utf-8')
  # for each bibrec
@@ -292,10 +300,10 @@ if __name__ == "__main__":
    crefbibintersect.write(key+"\n")
 
  nmatches = len([x for x in bibrecs if (x.cref != None)])
- print nmatches,"matching abbreviations"
+ print(nmatches,"matching abbreviations")
  numcrefs = sum([int(x.count) for x in crefrecs])
- print numcrefs,"total abbreviation instances from crefs"
+ print(numcrefs,"total abbreviation instances from crefs")
  numcrefsmatch = sum([int(x.cref.count) for x in bibrecs if (x.cref != None)])
- print numcrefsmatch,"of these accounted for by matching abbreviations"
+ print(numcrefsmatch,"of these accounted for by matching abbreviations")
 
  #
