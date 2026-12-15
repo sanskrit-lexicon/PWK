@@ -8,8 +8,14 @@
     Writes all fields to output, as tab-delimited text file. (See writerecs for
     details of fields written)
     Starts with as_roman.xml as per pw_dhaval
+    Python 3 port 15-12-2026 (H9046, E038 wave 2): print() calls + utf-8
+    stdout.  NOTE: py3 EXECUTION is still blocked by the py2-only local
+    imports pwbib_parse0 and transcoder (print statements); this file
+    itself parses under py3 (see tests/test_pwbib_pipeline.py).
 """
 import codecs,sys,re
+# H9046 py3 port: force utf-8 stdout, matching the py2 .encode('utf-8') prints.
+sys.stdout.reconfigure(encoding='utf-8')
 import pwbib_parse0
 import transcoder
 transcoder.transcoder_set_dir('.');
@@ -24,11 +30,11 @@ def convertrecs(recs,tranin,tranout):
    rec.titleunicode = transcoder.transcoder_processString(rec.title,tranin,tranout)
    m = re.search(r'[a-zA-Z][1-9]',rec.abbrvunicode + " " + rec.titleunicode )
    if m:
-    print "TRANSCODER WARNING: ",m.group(0).encode('utf-8')
+    print("TRANSCODER WARNING: ",m.group(0))
    # Undo some transcodings
    rec.titleunicode = re.sub(r'YOLLY','JOLLY',rec.titleunicode)  # JOLLY is an author
   except:
-   print "convertrecs problem",n,rec.line.encode('utf-8')
+   print("convertrecs problem",n,rec.line)
    #exit(1)
 
 def writerecs(recs,fileout):
@@ -55,7 +61,7 @@ def writerecs(recs,fileout):
 if __name__ == "__main__":
  filein = sys.argv[1]
  recs = pwbib_parse0.parse(filein)
- print len(recs),"parsed from",filein
+ print(len(recs),"parsed from",filein)
  #rec = recs[0]
  #print "dbg:",rec.line,rec.checked,rec.abbrv
  #exit(1)
