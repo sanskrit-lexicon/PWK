@@ -5,8 +5,16 @@
     Aug 8, 2016.  Introduced raw_title attribute.
     When type is '==', raw_title and title are the same.
     When type is 'xx', title is an amalgam of abbrv and raw_title
+    Python 3 port 15-12-2026 (H9051, E038 wave 2 follow-on): print()
+    calls; stdout reconfigured to utf-8 so print() emits the same bytes
+    the py2 .encode('utf-8') prints wrote.  Semantics otherwise unchanged;
+    stdout is byte-identical to the 2016 py2 pwbib_parse0_log.txt
+    (locked by tests/test_pwbib_pipeline.py).
 """
 import codecs,sys,re
+# H9051 py3 port: py2 wrote utf-8 bytes to stdout via .encode('utf-8');
+# force utf-8 stdout so print(str) produces those bytes.
+sys.stdout.reconfigure(encoding='utf-8')
 
 def title_adjust_xx(a,t):
  """ a is the abbreviation and t is the raw title.  Construct
@@ -57,7 +65,7 @@ class Pwbib(object):
      self.volume = m.group(4)
      self.title = title_adjust_xx(self.abbrv,self.raw_title)
     else:
-     print "ERROR parsing",n,line.encode('utf-8')
+     print("ERROR parsing",n,line)
      exit(1)
   except:
    pass
@@ -76,21 +84,27 @@ def parse(filein):
    continue
   rec = Pwbib(line,n)
   if not rec.ok:
-   print "Format problem with line",n
-   print line.encode('utf-8')
+   print("Format problem with line",n)
+   print(line)
    continue
   recs.append(rec)
   if dbg:
    if rec.type == 'xx':
-    a = rec.abbrv.encode('utf-8')
-    t = rec.title.encode('utf-8')
-    rt = rec.raw_title.encode('utf-8')
-    print "Adjust title in line\n",n,"abrv=",a," , raw title=",rt,"\nadj title=",t,"\n"
+    a = rec.abbrv
+    t = rec.title
+    rt = rec.raw_title
+    # py2 wrote: print "Adjust title in line\n",n,"abrv=",a," , raw title=",rt,
+    #   "\nadj title=",t,"\n"  -- one space between items, NONE after the
+    # "\n"-ending first literal (py2 print softspace), and the final "\n"
+    # item followed by the statement's own newline (the blank line between
+    # records).  Built as one string so py3 reproduces those bytes exactly.
+    print("Adjust title in line\n" + str(n) + " abrv= " + a +
+          "  , raw title= " + rt + " \nadj title= " + t + " \n")
  f.close()
  return recs
 
 if __name__ == "__main__":
  filein = sys.argv[1]
  recs = parse(filein)
- print len(recs),"parsed from",filein
+ print(len(recs),"parsed from",filein)
 
