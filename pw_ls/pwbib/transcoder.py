@@ -4,6 +4,14 @@
 """ Python version of transcoder. 
     Uses built-in library xml.etree.ElementTree,
     rather than lxml.
+    Python 3 port 15-12-2026 (H9051, E038 wave 2 follow-on): print() calls,
+    xrange -> range, unichr -> chr.  Mechanical only -- the as_roman.xml
+    driven FSM is untouched; py3 output is byte-identical to the 2016 py2
+    pwbib1.txt (locked by tests/test_pwbib_pipeline.py).  NOTE the one
+    non-mechanical-looking equivalence: the vowel_signs literals are
+    actual code points in py3 (py2 read the same '\\u094d'-style source
+    text as 6 characters and converted it in to_unicode) --
+    vowel_signs_unicode holds the same 14 code points in both.
 """ 
 
 __program_name__ = 'transcoder.py'
@@ -52,9 +60,9 @@ def transcoder_fsm(sfrom,to) :
  
  filein = transcoder_dir + '/' + fromto + ".xml"
  if (not os.path.exists(filein)) :
-  print "file does not exist = " + filein
+  print("file does not exist = " + filein)
   return
-  print "file exists = " + filein
+  print("file exists = " + filein)
  tree = ET.parse(filein)
  xml = tree.getroot()
  attributes = xml.attrib
@@ -168,7 +176,7 @@ def transcoder_fsm(sfrom,to) :
   fdbg = codecs.open(filedbg,"w","utf-8")
   fdbg.write("fsmentries=...\n")
   keys = ['starts','in','regex','out','next','inraw','outraw']
-  for i in xrange(0,len(fsmentries)):
+  for i in range(0,len(fsmentries)):
    fsmentry = fsmentries[i]
    s = []
    #for key in fsmentry:
@@ -214,7 +222,7 @@ def to_unicode(x):
     z1 = z[:4]
     z2 = z[4:]
    zint= int(z1,16)
-   zuni = unichr(zint)
+   zuni = chr(zint)
    ans += zuni
    ans += z2
   return ans
@@ -339,7 +347,7 @@ def transcoder_processString_match(line,n,m,fsmentry) :
    for vowel_sign1 in vowel_signs_unicode:
     vowel_sign1_len = len(vowel_sign1)
     found=True
-    for j in xrange(0,vowel_sign1_len):
+    for j in range(0,vowel_sign1_len):
      k = n1 + j
      if k >= m:
       found=False
