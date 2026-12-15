@@ -1,0 +1,3 @@
+; comment line (skipped by init_pwbib_new)
+NEW1 (1) — synthetic new literary source
+NEW2 (2) — another new source, absent from crefs
