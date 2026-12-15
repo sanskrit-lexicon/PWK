@@ -1,790 +1,503 @@
-A7C2V.C2R	1001	ĀŚVALĀYANA's ŚRAUTSŪTRA in der Bibl. ind. 
-A7C2V.GR2HJ	1002	ĀŚVALĀYANA'S GṚHYASŪTRA; Ausg. von STENZLER. 
-A7C2V.GR2HJ.PARIC2	1003	PARIŚIṢṬA ZU ĀŚV. GṚHY. in der Bibl. ind. 
-AGNI-P	1004	AGNIPURĀṆA in der Bibl. ind. 
-AIT.A7R	1005	AITAREYĀRAṆYAKA in der Bibl. ind. In der Regel citirt nach Seite und Zeile (KERN und ROTH). 
-AIT.BR	1006	AITAREYABRĀHMAṆA, Ausg. von HAUG. 
-AIT.UP	1007	AITAREYOPANIṢAD in der Bibl. ind. 
-AK	1008	AMARAKOŚA, Ausg. von LOISELEUR DESLONGCHAMPS. 
-A7K4A7RA7DARC2A	1009	, Benares 1921 (STENZLER). 
-AMR2T.UP	1010	AMṚTABINDŪPANIṢAD in der Bibl. ind. (GELDNER und ROTH). 
-A7NANDAG	1011	ĀNANDAGIRI, Glossator zu ŚAM̃KARĀCĀRYA'S Comm. zu BṚH. ĀR Up. in der Bibi. ind. (KERN). 
-ANUKR.zuR2V	1012	ANUKRAMAṆIKĀ zu ṚV. im Comm. SĀYAṆA'S. 
-A7PAST	1013	ĀPASTAMBA'S DHARMASŪTRA, Ausg. von BÜHLER. 
-A7PAST.C2R	1014	ĀPASTMBA'S ŚRAUTASŪTRA, Hdschr. (GARME und ROTH). 
-A7RJABH	1015	ĀRYABHAṬA Ausg. von KERN (KERN). 
-A7RJAV	1016	ĀRYAVIDYĀSUDHĀKARA, Bombay 1868 (KERN). 
-A7RSH.BR	1017	ĀRṢEYABRĀHMAṆA, Ausg. von BURNELL. 
-A7RUN2.UP	1018	ĀRUṆEYOPANIṢAD in der Bibl. ind. (GELDNER und ROTH). 
-A7TMOPAN	1019	ĀTMOPANIṢAD in der Bibl. ind. (GELDER und ROTH). 
-AV	1020	ATHARVAVEDA, Ausg. von ROTH und WHITNEY (ROTH). 
-AV.G4JOT	1021	JYOTIṢA zum AV. , Hdschr. (ROTH). 
-AV.PAIPP	1022	AV. der PAIPPALĀDA-Schule, Hdschr. (ROTH). 
-AV.PARIC2	1023	PARIŚIṢṬA zum AV. , Hdschr. (ROTH). 
-AV.PRA7JAC2K4	1024	PRĀYAŚCITTA zum AV. , Hdschr. (ROTH). 
-BA7DAR	1025	BĀDARĀYAṆA'S BRAHMASŪTRA in der Bibl. ind. 
-B.A.J	1026	Bombay Asiatic Yournal (GELDNER). 
-BA7LAR	1027	BĀLARĀMĀYAṆA, Benares 1869 (KERN). 
-Beitr.z.K.d.ig.Spr	1028	Beiträge zur Kunde der indogermanischen Sprachen. 
-BENF.Chr	1029	BENFEY'S Chrestomathie. 
-BHAG	1030	BHAGAVADGITĀ, Ausg. von SCHLEGEL. 
-BHA7G.P	1031	BHĀGAVATAPURĀṆA. Die 9 ersten Skandha nach BURNOUF's. Ausgabe, wenn nicht ausdrücklich. ed. Bomb. hinzugefügt wird; die letzten Skandha nach der ed. Bomb. In Klammern eingeschlossene Zahlen verweisen auf ed. Bomb. 
-BHA7R.NA7T2JAC2	1032	BHĀRATĪYANĀṬYAŚĀSTRA am Schluss von DAŚAR. In der Bi?? in. 
-BHA7SHA7P	1033	BHĀṢĀPARICCHEDA in der Bibl. ind. 
-BHAT2T2	1034	BHAṬṬIKĀVYA, Calcutta 1828. 
-BHA7VAPR	1035	BHĀVAPRAKĀŚA, Calcutta 1875 und Hdschr. (ROTH). 
-BHAVISHJOTT.P	1036	BHAVIṢYOTTARAPURĀṆA nach Citaten in andern Werken. 
-BHOG4A-K4AR	1037	BHOJACARITRA, Madras 1862 (STENZLER). 
-BHOG4A-PR	1038	BHOJAPRABANDHA, Benares 1925(KERN). 
-Bibl.ind	1039	Bibliotheca indica. 
-BI7G4AG	1040	BĪJAGAṆITA, Calcutta 1846(KERN). 
-BRAHMABINDU7P	1041	BRAHMABINDŪPANIṢAD in der Bibl. ind. (GELDER uns ROTH). 
-BRAHMA-P	1042	BRAMAPURĀṆA nach Citaten in verschiedenen Werkes. 
-BRAHMAS	1043	BĀDAR. 
-BRAHMOP	1044	BRAHMOPANIṢAD in der Bibl. ind. (GELDNER und ROTH). 
-BR2HADD	1045	BṚHADDEVATĀ. 
-BR2H.A7R.UP	1046	BṚHADĀRAṆYAKOPANIṢAD in der Bibl. ind. 
-BÜHLER,Rep	1047	Detailed Report of a Tour in search of Sanskrit Mss. made. in Kāsmir, Rajputana, and Central India. By G. BÜHLER, Bombay 1877. 
-BÜHL.GUZ	1048	Catalogue of S. Mss. fromm Guzerat etc. by G. BÜHLER. Bombay 1871-1873 (ROTH). 
-BURN.Intr	1049	BURNOUF, Introdution a l'historie du Buddhisme Indien. 
-C2ABDAK4	1050	ŚABDACNDRIKĀ, nach GOLDSTÜCKER. 
-C2A7K	1051	ŚĀKUNTALA, Ausg. von BÖHTLINGK, wenn nicht ausdrücklich PISCH. (PISCHEL) oder PRAMAC. (PREMACANDRA) hinzugefügt wird. 
-C2AM5K	1052	ŚAM̃KARĀCĀRYA als Commentator verchiedener UPANIṢAD. 
-C2A7N2D2	1053	The Aphorisms of SĀṆḌILYA in der Bibl. ind. 
-C2A7N5KH.BR	1054	ŚĀÑKHĀYANA'S BRĀHMAṆA (WEBER). 
-C2A7N5KH.C2R	1055	ŚĀÑKHĀYANA'S ŚRAUTASŪTRA (WEBER). 
-C2A7N5KH.GR2HJ	1056	ŚĀÑKHĀYANA'S GṚHYASŪTRA, herausg. von OLDENBERG in Ind. St. 15. 
-C2A7NT	1057	ŚĀNTANAVA'S PHIṬSŪTRA, AUSG. VON KIELHORN. 
-C2A7RN5G.PADDH	1058	ŚĀRÑGADHARA'S PADDHATI, Hdschr. im Asiatischen Museum der Kais. Ak. d. Ww. in St. petersbug. 
-C2A7RN5G.SAM5H	1059	ŚĀRÑGADHARA'S SAM̃HITĀ, Bombay 1853 (ROTH). 
-C2AT.BR	1060	ŚATAPATHABRĀHMAṆA, nach WEBER'S Index. 
-Cat.C.PR	1061	A Catalogue of S. Mss. existing in the central provinces. Ed. by F. KIELHORN. Nagpur 1874(ROTH). 
-Cat.NW.PR	1062	A Catalogue of S. Mss. in private libarties of the North-Western Provinves. I. Benares 1874 (ROTH). 
-C2ATR	1063	ŚATRUM̃JAYAMĀHĀTMYA, Ausg. von WEBER. 
-CHILDERS	1064	CHILDERS' Pali-Wörterbuch. 
-Chr	1065	BÖHTLINGK'S Sanskrit-Chresthomathie, 2te Aufl. 
-C2IC2	1066	ŚIŚUPĀLAVADHA, Calcutta 1815. 
-C2IRA-UP	1067	ŚIRAUPANIṢAD in der Bibl. ind. (GELDNER und ROTH). 
-COLEBR.Alg	1068	COLEBROOKE, Algebra with Arithmetic and Mensuration u. s. w. London 1817. 
-COLEBR.Misc.Ess	1069	Miscellaneous Essays by H. T. COLEBROOKE. London. 1837. 
-C2RI7P	1070	ŚRĪPATI. 
-C2ULBAS	1071	ŚULBASŪTRA in der Zeitschirft The Pandit IX. X und New Series I (CAPPELLER). 
-C2VETA7C2V.UP	1072	ŚVETĀŚVATAROPANIṢAD in der Bibl. ind. 
-DAC2AK	1073	DAŚAKUMĀRA, Ausg. von BÜHLER (CAPPELLER). 
-DAC2AR	1074	DAŚARŪPA in der Bibl. ind. 
-DAIV.BR	1075	DAIVATABRĀHMAṆA, Calcutta 1875 und Ausg. von BURNELL. Mangalore 1873 (ROTH). 
-DEVATA7DHJ.BRA7HM	1076	DAIV. BR. <NF> 
-DHAMMAP	1077	DHAMMAPADA, Ausg. von FAUṢÖLL. 
-DHANV	1078	DHANVANTARI'S Wörterbuch, Hdschr. (ROTH). 
-DHA7TUP	1079	DHĀTUPĀṬHA, Ausg. von WESTERGAARD. 
-DHJA7NAB.UP	1080	DHYĀNABINDŪPANIṢAD in der Bibl. ind. (GELDNER und ROTH). 
-DHU7RTAN	1081	DHŪRTANĀTAKA, Hdschr. (CAPPELLER). 
-DHU7RTAS	1082	DHŪRTASAMĀGAMA in LASSEN'S Anthologie. 
-DH.V	1083	DHANAM̃JAYAVIJAYA, Calcutta 1871 (CAPPELLER). 
-DIVJA7VAD	1084	DIVYĀVADĀNA, Hdschr. (SCHIEFNER). 
-G4A7BA7LOP	1085	JĀBĀLOPANIṢAD in der Bibl. ind. (GELDNER und ROTH). 
-G4AIM	1086	JAIMINI'S Mimām̃sādarśana in der Bibl. ind. 
-G4AIM.BHA7R	1087	JAIMINI'S BHĀRATA, nach Citaten in Ind. St. <NF> 
-GAL	1088	GALANO's Wörterbuch, Abschrift von WEBER;vgl. Monatsbericht der Kön. Pr. Akad. der Wissensch. 1876, S. 801. fgg. (CAPPELLER). 
-gan2a	1089	gaṇa im Gaṇapātha zu P. 
-GAN2AR	1090	GAṆARATNAMAHODADHI, nach der im Druck befindlichen Ausg. von EGGELING. Nur ein paar Mal gelegentlich citirt. 
-GAN2IT	1091	GAṆITĀDHĀYA in BHĀSKARA'S SIDDHĀNTA ŚIROMAṆI, Benares 1866(KERN). 
-GAN2IT.ADHIM	1092	GAṆITA, ADHIMĀSANIRṆAYA (KERN). 
-GAN2IT.BHAGAN2	1093	GAṆITA, BHAGAṆĀDHYĀYA (KERN). 
-GAN2IT.GRAH	1094	GAṆITA, GRAHĀNAYADHĀYA (KERN). 
-GAN2IT.PRATJABD	1095	GAṆITA, PRATYABDAŚUDDI (KERN). 
-GAN2IT.TRIPR	1096	GAṆITA, TRIPRAŚANĀDHIKĀRA (KERN). 
-GARBHOP	1097	GARBHOPANIṢAD in Bibl. ind. (GELDNER und ROTH). 
-GAUD2AP	1098	GAUḌAPĀDA, Commentator der SĀM̃KHYAKĀRIKĀ. 
-GAUT	1099	GAUTAMA'S DHARMAŚĀSTRA, Ausg. von STENZLER. 
-GI7T	1100	GĪTAGOVINDA, Ausg. von LASSEN. 
-GOBH	1101	GOBHILA'S GṚYASŪTRA in der Bibl. ind. (ROTH). 
-GOLA7DHJ	1102	BHĀSKARA'S GOLĀDHYĀYA (KERN). 
-GOLD	1103	GOLDSTÜCKER'S Wörterbuch 
-GOP.BR	1104	GOPATHABRĀHMAṆA in der Bibl. ind. (ROTH). 
-GOVINDA7N	1105	GOVINDĀNANDA, Glossator zu ŚAM̃KARĀCĀRYA'S Comm. zu BĀDAR. (KERN). 
-H	1106	HEMACANDRA'S ABHIDHĀNACINTĀMAṆI, Ausg. von BÖHTLINGK und RIEU. 
-HALA7J	1107	HALĀYUDHA'S Wörterbuch, Ausg. von AUFRECHT. 
-H.an	1108	HEMACANDRA'S ANEKĀRTHASAM̃GRAHA. 
-HA7R	1109	HĀRĀVALI. 
-HARISV	1110	HARISVĀMIN. 
-HARIV	1111	HARIVAM̃ŚA. Mit einer Zahi die ältere Calc. Ausg. gemeint, drei Zahlen die neuere lithographirte. 
-HARSHAK4	1112	HARṢACARITA, Calcutta 1876 (KERN). 
-HA7SJ	1113	HĀSYĀRṆAVA, Bombay 1757 und Hdschr. (CAPPELLER). 
-HAUG,Acc	1114	HAUG, Ueber das Wesen und den Werth des vedischen Accents. München 1874. 
-HEMA7DRI	1115	HEMĀDRI'S CATURVARGACINTĀMAṆI in der Bibl. ind. 
-HEM.JOG	1116	HEMACANDRA'S YOGAŚĀSTRA in Z. d. d. m. G/. 28. Aus einem hdschr. Comm. hat WINISCH manche Berichtigung und Erklärung mir bereitwilligst zukommen lassen. 
-HEM.Pr.Gr.ed.Bomb	1117	HEMACANDRA's Prākrit-Grammatik, Bombay (STENZLER) 
-HID2	1118	HIḌIMBAVADHA, Ausg. von Bopp. 
-HIT	1119	HITOPADEŚA, Ausg. von SCHLEGEL und LASSEN. 
-HIT.ed.JOHNS	1120	HITOPADEŚA, Ausg. von YOHNSON, Lonon und Hertford 1847. 
-JA7G4N4	1121	YĀJŃAVALKYA's Gesetzbuch, Ausg. von STENZLER. 
-J.A.O.S	1122	Yournal of the American Oriental Society. 
-Ind.Antiq	1123	Indian Antiquary (ROTH). 
-Ind.St	1124	Indische Studien von WEBER. 
-JOGAS	1125	YOGASŪTRA. 
-JOGAT.UP	1126	YOGATATTVOPANIṢAD in der Bibl. ind. (GELDNER und ROTH) 
-JOLLY,Schuld	1127	JOLLY, ueber das indische Schuldrecht, in Müchener Philos. Philol. Abh. 1877, S. 287. fgg. 
-J.R.A.S	1128	Yournal of the Royal Asiatic Society (KERN). 
-KA7C2	1129	KĀŚIKĀ VṚTTI in der Zeitschrift The PANDIT VII. fgg. 
-KA7D	1130	KĀDAMBARI, Calcutta Sam̃vat 1919 (KERN). 
-K4AKR	1131	CAKRADATTA, Commentator von CARAKA und SUŚRUTA, Hdschr. (ROTH). 
-KA7LAK4	1132	KĀLACAKRA, Hdschr. (SCHIEFNER). 
-KA7M.NI7TIS	1133	KĀMANDAKĪYANĪTISĀRA in der Bibl. ind. 
-KAN2	1134	KAṆĀDA'S VAIŚEṢIKADARŚANA in der Bibl. ind. 
-KA7N2D2	1135	KĀṆḌŪPĀKHYĀNA in LA. 
-K4AN2D2AK	1136	KṢEMIŚVARA'S CAṆḌAKAUŚIKA (PISCHEL). 
-KAP	1137	KAPILA'S SĀM̃KHYAPRAVACANA. Einen vollständigen Index hat WINDISCH ZU Verfügung gestellt. 
-KA7RIKA7	1138	Kārikā. 
-K4ARAKA	1139	CARAKASAM̃HITĀ, Calcutta 1929 und 1877 und Hdschr. im Besitz von ROTH (KERN und ROTH). 
-KARMAPR	1140	KARMAPRADĪPA (STENZLER). Steht unter dem falschen Titel KĀTYĀYANASMṚTI im DHARMAŚĀSTRASAM̃GRAHA, Vol. I, S 603-644. 
-KA7T2H	1141	KĀṬHAKA (WEBER). 
-KATHA7S	1142	KATHĀSARITSĀGARA, Ausg. von BROCKHAUS. 
-KA7TJ.C2R	1143	KĀTYĀYANA'S ŚRAUTSŪTRA, nach WEBER'S Index. 
-KA7TJ.DH	1144	KĀTYĀYANA'S DHARMAŚĀSTRA (STENZILER). 
-KA7TJ.SNA7NAS	1145	KĀTYĀYANA'S SNĀNASŪTRA (STENZLER). 
-KAUC2	1146	KAUŚIKA'S SŪTRA zum AV. , Hdschr. (ROTH und WEBER). 
-K4AURAP	1147	CAURAPAŃCĀŚIKĀ, Ausg. von BOHLEN. 
-KAUSH.A7R	1148	KAUṢITAKĀRAṆYAKA (WEBER). 
-KAUSH.UP	1149	KAUṢITAKIBRĀHMAṆOPANIṢAD in der Bibl. ind. 
-KAUTUKAR	1150	KAUTUKARATNĀKARA, Hdschr. (CAPPELLER). 
-KA7VJAPR	1151	KĀVYAPRAKĀŚA, Calcutta 1866. Nach Ullāsa und Sūtra citirt, wenn nicht S. (Seite) und Z. (Zeile) hinzungefügt werden. 
-KENOP	1152	KENOPANIṢAD in der Bibl. ind. 
-K4HANDOM	1153	CHANDOMANJARI, herusg. von BROCKHAUS in Berichte über die Verhadlungen der Kön. Sächsischen Gesellschaft der Wissenschaftten zu Leipzig Phil. -hist. Kl. Bd. VI, 1854. 
-K4HA7ND.UP	1154	CHĀNDOGYOPANIṢAD in der Bibl. ind. 
-KIR	1155	KIRĀTĀRJUNIYA, Calcutta 1814. 
-KR2SHIS	1156	PARĀŚARA'S KṚṢISAM̃GRAHA, Calcutta 1862(ROTH). 
-KSHITI7C2	1157	KṢITĪŚAVAM̃ŚĀVALĪCARITA, Ausg. von PERTSCH. 
-KSHURIKOP	1158	KṢURIKOPANIṢAD in der Bibl. ind. 
-KULL	1159	KULLŪKA, Commentator des MANU. 
-KUMA7RAS	1160	KUMĀRASAM̃BHAVA, Ausg. von STENZLER. 
-KUMA7RASV	1161	KUMĀRASVĀMIN, Commentator des PRATĀPAR. (PISCHEL). 
-KUSUM	1162	KUSUMĀŃJALI, Ausg. von COWELL. 
-KUVALAJ	1163	KUVALAYĀNANDA. , nach zwei lithogr. Ausgg. 
-LA	1164	LASSEN'S Anthologie 3te Ausg. 
-LAGHUK	1165	LAGHUKAUMUDĪ, Ausg. von BALLANTYNE, Benares 1876(CAPPELLER). 
-LALIT	1166	LALITAVISTARAPURĀṆA in der Bibl. ind. (KERN). 
-LA7T2J	1167	LĀṬYĀYANA'S ŚRAUTASŪTRA in der Bibl. ind. 
-LI7LA7V	1168	BHĀSKARA'S LĪLĀVATĪ, Calcutta 1846(KERN). 
-L.K	1169	LAGHUK. 
-Lot.delab.l	1170	BURNOUF, Lotus de la bonne loi. 
-M	1171	MĀNAVADHARMAŚĀSTRA. 
-MADANAV	1172	MADANAPĀLA'S MADANAVINODA, Benares 1869 und Hdschr. (ROTH). 
-MA7DH.KA7LAN	1173	MĀDHAVA'S KĀLANIRṆAYA (WEBER). 
-MAHA7BH	1174	MAHĀBHĀṢYA, lith. in Benares. 
-MAHA7BH.(K.)	1175	KIELHORN'S Ausg. des MAHĀBHĀṢYA. 
-MAHA7VI7RAK4	1176	MAHĀVĪRACARITA, Ausg. von TRITHEN. 
-MAHI7DH	1177	MAHĪDHARA, Commentator der VS. 
-MAITRJUP	1178	MAITRYUPANIṢAD in der Bibl. ind. Die Accente, die wegen ihrer Fehlerhaftigkeit oft weggelassen oder durch (!) als verdächtig bezeichnet wurden, hat SCHRÖDER einer Hdschr. entnommen. 
-MAITR.S	1179	MAITRĀYAṆI SAM̃HITĀ, zur Herausgabe vorbereitet von L. SCHRÖDER. Da die accentuirten Hdschr. nicht gleich zu Anfang zur Hand waren, konnten einige Accente erst in den Nachträgen angegeben werden (SCHRÖDER). 
-MA7LATI7M	1180	MĀLATĪMĀDHAVA, nach zwei Ausgaben, Calcutta 1830 und Bombay 1876. 
-MA7LAV	1181	MĀLAVIKĀGNIMITRA, Ausg. von TULLIBERG. 
-MA7N2D2.C2IKSHA7	1182	MĀṆḌŪKI ŚIKṢĀ(WEBER). 
-MA7N.GR2HJ	1183	MĀNAVAGṚHYASŪTRA, nach einer Hdschr. in der Universitätsbibliothek zu Bombay (SCHRÖDER). 
-MA7N.K.S	1184	MĀNAVAKALPASŪTRA, nach Citaten bei GOLD. 
-MANTRABR	1185	MANTRABRĀHMAṆA, Calcutta 1872(ROTH). 
-MA7RK.P	1186	MĀRKAṆḌEYAPURĀṆA in der Bibl. ind. 
-Mat.med	1187	The Materia medica of the Hindus compiled from Sankr. medical works by UDOY CHAND DUTT Civil Medicinal officer. With a Glossary of Indian Plants by GE. KING. Superint. R. Bot. Garden Calc. and the author. Calcutta 1877. 
-MAYR,Ind.Erb	1188	Das indische Erbrecht von AUREL MAYR, Wien 1873. 
-MBH	1189	MAHĀBHĀRATA, citirt nach Parvan, Adhjāja und Śloka der Bomb. Ausg. Die ältere Calcuttaer Ausg. mit zwei Zahlen wird nur dann angeführt, wenn sie eine abweichende Lesart bietet. 
-MED	1190	MEDINIKOŚA. 
-MED.avj	1191	AVYAYĀNEKĀRTHAVARGA am Ende des MEDINIKOŚA. 
-MEGH	1192	MEGHADŪTA, Ausg. von STENZLER. 
-MIT	1193	MITĀKṢARĀ. Bei zwei Zahlen ist der VYAVAHĀRĀDHYĀYA, Calcutta 1829, gemeint, bei zwei Zahlen mit folgendem {%a%}oder{%b%} nebst Angabe der Zeile -- das vollständige Werk in 4to. 
-M.K.S	1194	MĀN. K. S. 
-MR2K4K4H	1195	MṚCCHAKAṬIKA, Ausg. von STENZLER. Comm. zu MṚCCH. sind die Auszüge in den Anmerkungen zu meiner Uebersetzung dieses Schauspiels. 
-MUDRA7R	1196	MUDRĀRĀKṢASA, nach zwei Ausgaben, Calcutta 1831 und 1926 (CAPPELLER). 
-NA7GA7N	1197	NĀGĀNANDA nach zwei Calcuttaer Ausgaben (CAPPELLER) 
-NAISH	1198	NAIṢADHACARITA. 
-NA7R	1199	NĀRADA'S DHARMAŚĀSTRA (JOLLY). 
-NIGH.PR	1200	NIGHAṆṬUPRAKĀŚA (ROTH). 
-NI7L	1201	A rational Refutation of the Hindu Phisosphical Systems, by NEHEMIAH NILAKAṆṬHA SA'STRI GORE. Translated etc. by RITZ-EDWARD HALL. Calcutta 1862. 
-NI7LAK.miteinerZahl	1202	NĪL. 
-NI7LAK	1203	NĪLAKAṆṬHA, Commentator des MBH. 
-NI7LAR.UP	1204	NĪLARUDROPANIṢAD in der Bibl. ind. (GELDNER und ROTH). 
-NIR	1205	NIRUKTA, Ausg. von ROTH (ROTH). 
-NJA7JAM	1206	JAIMINIYANYĀYAMĀLĀVISTARA, Ausg. von GOLDSTÜCKER UND Cowell (KERN). 
-NJA7JAS	1207	GAUTAMA'S NYĀYADARŚANA in der Bibl. ind. Die Ausg. Calcutta 1828 wird durch Beifügung von (1828) bezeichnet. (KERN). 
-NJ.K	1208	NYĀYAKOSA or Dictionary of the technical Terms of the NYĀYA Philosphy, by BHIMĀCHĀRYA YHALAKIKAR. Bombay 1875. 
-NR2S.UP	1209	NṚSIM̃HATĀPANIYOPANIṢAD, herausg. von WEBER in Ind. St. 9 und in der Bibl. ind. 
-P	1210	PĀṆINI. 
-PAN4K4AD	1211	PAŃCADAṆḌACCHATTRABANDHA, herausg. von WEBER. 
-PAN4K4AR	1212	NĀRADA'S PAŃCARĀTRA in der Bibl. ind. 
-PAN4K4AT	1213	 ohne nähere Angabe PAŃCATANTRA, vollständige Ausg. von KOSEGARTEN. Mit Beifügung von ed. Bomb. --die Ausg. von BÜHLER und KIELHORN. 
-PARA7C2	1214	PARĀŚARA'S DHARMAŚĀSTRA (STENZLER). 
-PA7R.GR2HJ	1215	PĀRASKARA'S GṚHYASŪTRA, Ausg. von STENZLER. 
-PARIBH	1216	PARIBHĀṢĀ in PARIBHĀṢENDUŚEKHARA, Ausg. von KIELHORN. 
-PAT.zuP	1217	PATAŃJALI ZU PĀṆINI. 
-PIN2D2OP	1218	PIṆḌOPANIṢAD in der Bibl. ind. (GELDNER und ROTH). 
-PISCHEL,deGr.pr	1219	PISCHEL, de Grammaticis prācriticis. Vratislaviae 1874. 
-PRAB	1220	PRABODHACANDRODAYA, Ausg. von BROCKHAUS. 
-PRAC2NOP	1221	PRAŚNOPANIṢAD in der Bibl. ind. 
-PRA7JAC2K4ITTAT	1222	PRĀYAŚCITTATATTVA (ROTH). 
-PRAJOGAR	1223	NĀRĀYAṆABHAṬṬA'S PRAYOGARATNA (STENZLER). 
-PRASANNAR	1224	JAYADEVA'S PRASANNARĀGHAVA (KERN). 
-PRATA7PAR	1225	PRATĀPARUDRIYA. 
-PRIJ	1226	PRIYADARŚIKĀ, Calcutta 18?? (CAPPELLER). 
-Procc.A.S.B	1227	Proceedings of the Asiatic Society of Bengal. 
-PUSHPAS	1228	PUṢPASŪTRA (WEBER). 
-R	1229	RĀMĀYANA. Das 1ste und 2te Kāṇḍa nach der Ausg. von SCHLEGEL, das 3--6te nach der von GORRESIO, das 7te nach der Bomb. Ausg., wenn nicht ausdrücklich eine andere Ausgabe genannt ist. Eine eingeklammerte Zahl bezieht ist sich auf ed. Bomb. 
-RA7G4AN	1230	RĀJANIGHAṆṬU, Hdschr. (ROTH). 
-RA7G4AT	1231	RĀJATARAM̃GIṆĪ. Die 6 ersten Bücher nach der Ausg. von TROYER. Die Beträge aus dem 7ten und 8ten Buche von KERN. 
-RAGH	1232	RAGHUVAM̃ŚA, Ausg. von STENZLER, wenn nicht ed. Calc. hinzuge- fügt wird. 
-RATNAM	1233	RATNAMĀLĀ. (ROTH). 
-ROXB	1234	Flora indica or description of Indian Plants. By the late WILLIAM ROXBURGH. Serampore 1832 (ROTH). 
-R2TUS	1235	RṬUSAM̃HĀRA, Ausg. von BOHLEN. 
-R2V	1236	ṚGVEDA (ROTH). 
-R2V.PRA7T	1237	PRĀTIŚĀKHYA zum ṚGVEDA. 
-SADDH.P.4	1238	das 4te Kapitel des SADDHARMAPUṆḌARĪKA, lithographirt in Parabole de l'Enfant egare. Par. PH. ED. FOUCAUX. Paris. 1854. 
-SA7H.D	1239	SĀHITYADARPAṆA in der Bibl. ind. 
-SA7J	1240	SĀYAṆA. 
-SA7MAV.BR	1241	SĀMAVIDHĀNABRĀHMAṆA, Ausg. von BURNELL. 
-SAM5HITOPAN	1242	SAM̃HITOPANIṢAD, Ausg. von BURNELL. 
-SA7M5KHJAK	1243	SĀM̃KHYAKĀRIKĀ, Ausg. von WILSON. 
-SAM5NJ.UP	1244	SAM̃NYĀSOPANIṢAD in der Bibl. ind. (GELDNER und ROTH). 
-SAM5SK.K	1245	ANANTADEVA'S SAM̃SKĀRAKAUSTUBHA, obl. fol. 
-SA7RAS	1246	SĀRASUNDARĪ, ein Commentar zu AK. 
-SA7RA7V	1247	SĀRĀVALI, citirt bei UTPALA ZU VARĀH. BṚH. 
-SARVAD	1248	SARVADARŚANASAM̃GRAHA in der Bibl. ind. (KERN). 
-SARVOPAN	1249	SARVOPANIṢATSĀRA in der Bibl. ind. (GELDNER und ROTH). 
-SA7V	1250	SĀVITRI, herausg. von Bopp. 
-SHAD2V.BR	1251	ṢAḌVIM̃ŚABRĀHMAṆA (WEBER). 
-SIDDH.C2IR	1252	SIDDHĀNTAŚIROMAṆI (KERN). 
-Spr	1253	Indische Sprüche, herausg. von O. BÖHTLINGK. 2te Aufl. Von 7614 an in Melanges asiatiques, T. VIII, S. 217. fgg. Ebendaselbst S. 203. fgg. stehen die durch "zu Spr. " bezeichneten Varianten. 
-S.S.S	1254	SAM̃GITASĀRASAM̃GRAHA, Calcutta 1932 (CAPPELLER). 
-SUBHA7SHITAR	1255	SUBHĀṢITARATNĀKARA, Bombay 1872. 
-SUC2R	1256	SUŚRUTA (ROTRH). 
-SUPARN2	1257	SUPARṆĀDHYA, herausg. von ELIMAR GRUBE in Ind. St. 14. 
-SU7RJAD	1258	SŪRYADEVAYAJVAN (KERN). 
-SU7RJAS	1259	SŪRYASDDHĀNTA in der Bibl. ind. 
-SV	1260	SĀMAVEDA (ROTH). 
-SV.A7R	1261	ĀRAṆYAKA zum SV. (ROTH). 
-TAITT.A7R	1262	TAITTIRIYĀRAṆYAKA in der Bibl. ind. 
-TAITT.UP	1263	TAITTIRIYOPANIṢAD in der Bibl. ind. 
-TA7N2D2JA-BR	1264	TĀṆḌYABRĀHMANA in der Bibl. Im grossen Wörterbuch als PAŃCAV. BR. citirt. 
-TARKAS	1265	TARKASAM̃GRAHA, Allahabad 1849(ROTH). 
-TATTVAS	1266	TATTVASAMĀSA, Mirzapore 1850(ROTH). 
-TBR	1267	TAITTIRIYA BRĀHMAṆA (ROTH). 
-TRIK	1268	TRIKĀṆḌAŚEṢA. 
-TS	1269	TAITTIRYASAM̃HITĀ (ROTH und WEBER). 
-TS.PRA7T	1270	PRĀTIŚĀKHYA zur TS. , Ausg. von WHITNEY. 
-UG4G4VAL	1271	UJJVALADATTA, Commentator der UṆĀDISŪTRA. 
-UN2A7DIS	1272	UṆĀDISŪTRA, herausg. von AUFRECHT. 
-UTTARAR	1273	UTTARARĀMACRITA, nach zwei Ausgaben, Calcutta 1831 und 1862. 
-VA7GBH	1274	VĀGBHAṬA'S ĀYURVEDADARŚANA (ROTH). 
-VAG4RAS	1275	VAJRASŪCI, Ausg. von WEBER. 
-VAIDJABH	1276	VAIDYABHĀṢYA (ROTH). 
-VAITA7N	1277	VAITĀNASŪTRA, Ausg, von GARBE. 
-VA7JU-P	1278	VĀYUPURĀṆA, nach Citaten in andern Werken. 
-VA7LAKH	1279	VĀLAKHILYA, die zwischen ṚV. 8, 84 und 49 eingeschobenen Lieder (ROTH). 
-VA7MANA	1280	VĀMANA'S KĀVYĀLAM̃KĀRAVṚTTI, Ausg. von CAPPELLER. 
-VAM5C2ABR	1281	VAM̃ŚABRĀHMAṆA, Ausg. von BURNELL (ROTH). 
-VARA7H.BR2H	1282	VARĀHAMIHIRA'S BṚHAJJĀTAKA (KERN). 
-VARA7H.BR2H.S	1283	VARĀHAMIHIRA'S BṚHATSAM̃HITĀ (KERN). 
-VARA7H.JOGAJ	1284	VARĀHAMIHIRA'S YOGAYĀTRĀ, herausg. von KERN in Ind. St. 10. 14 und 15. 
-VARA7H.LAGH	1285	VARĀHAMIHIRA'S LAGHUJĀTAKA. Die zwei ersten Adhjaja herausgegeben von WEBER in Ind. St. 2. 
-Va7rtt	1286	Vārttika. 
-VA7S	1287	VĀSANTIKĀ, Hdschr. (CAPPELLER). 
-VA7SAV	1288	VĀSAVADATTĀ in der Bibl. ind. 
-VEN2I7S	1289	VEṆĪSAM̃HĀRA, Ausg. von GRILL (CAPPELLER). 
-Verz.d.B.H	1290	WEBER, Verzeichniss der Berliner Handschriften. 
-Verz.d.Oxf.H	1291	AUFRECHT, Verzeichniss der Oxforder Handschriften. 
-VET	1292	VETĀLAPAŃCAVIM̃ŚATI in LA. 
-VIDDH	1293	VIDDHAŚĀLABHAŃJIKĀKHYANĀṬIKĀ in der Zeitschrift PRATNAKAMRANANDINI(CAPPELLER). 
-VIKR	1294	VIKRAMORVAŚI, Ausg. von BOLLENSEN. 
-VIKRAMA7N5KAK4	1295	VIKRAMĀÑKADEVACARITA, Ausg. von BÜHLER. 
-VISHN2US	1296	VIṢṆUSŪTRA, zur Herausgabe vorbereitet von Y. JOLLY (JOLLY) 
-VP	1297	VIṢṆUPURĀṆA ed. Bomb. 
-VP.²	1298	2te Auflage von WILSON's Uebersetzung des VIṢṆUPURĀṆA, herausgegeben von HALL. 
-VS	1299	VĀJASANEYISAM̃HITĀ (ROTH und WEBER). 
-VS.PRA7T	1300	PRĀTIŚĀKHYA zu VS in Ind. St. 4. 
-WEBER,G4JOT	1301	WEBER, Ueber den Vedakalender, Namens JYOTIṢAM. 
-WEBER,KR2SHN2AG4	1302	WEBER, Ueber die KṚṢṆJANMĀṢṬAMĪ. Berlin 1868. 
-WEBER,Nax	1303	WEBER, Die vedischen Nachrichten von den naxatra. Berlin 1860. 
-WILSON,Sel.W	1304	Select Works of H. H. WILSON. 
-WISE	1305	Commentary on the Hindu System of Medicine, by T. A. WISE. Calcutta 1845. 
-Z.d.d.m.G	1306	Zeitschrift der deutschen morgenlandischen Gesellschaft 
-AINSLIE	2001	AINSLIE, Materi indica. London 1826. 
-A7NANDAL	2002	ĀNANDALAHARI in HAEBELIN's Anthologie. 
-BAUDH	2003	BAUDHĀYANA, nach Citaten in andern Werken. 
-BRAHMAVAIV.P	2004	BRAHMAVAIVARTAPURĀṆA. 
-BÜHLER,Rep.1872-73	2005	BÜHLER, Report on Sanskrit Mss. 1872--73. 
-C2A7NTIC2	2006	ŚĀNTIŚATAKA in HAEBERLIN'S Anthologie. 
-Cat.GUJAR	2007	A Catalogue of Sanskrit Manuscripts contained in the private libraries of GUYARĀT, KĀṬHIĀVĀD, KATCHCHH, SINDH and KHĀDE'S. Compeld unter the superintendence of G. BÜHLER (ROTH). 
-Cat.WILLMOT	2008	A Catalogue of Sanskrit Mss. existing in the central provinces, prepared by order of E. WILLMOT Esq. (ROTH). 
-C2I7LA7N5KA	2009	ŚĪLĀÑKA'S Commentar zum ĀCĀRĀÑGASŪTRA, Calcutta 1878 (YACOBI). 
-C2KDR	2010	ŚABDAKALPADRUMA. 
-C2OBH	2011	ŚOBHANAMUNI'S ŚOBHANASTUTAYAS in Z. d. d. m. G. 32, 509. fgg. (YACOBI). 
-C2RUT.(BR.)	2012	ŚRUTABODHA, Ausg. von BROCKHAUS. 
-CUNNINGHAM,Arch.Surv	2013	CUNNINGHAM, Archaeological Survey of India. 
-DAC2AK.(1925)	2014	DAŚAKUMĀRACARITA, Calcutta 1234 {#saMvatsarE#} (CAPPELLER). 
-DA7J	2015	DĀYABHĀGA, Calcutta 1829. 
-DEC2I7N	2016	HEMACNDRA'S DEŚINĀMĀLĀ, Hdschr. (PISCHEL). 
-DHU7RTAS	2017	DHŪRTAS. wird von nun an nach der lithographirten Ausgabe von CAPPELLER citirt. 
-FÜHRER,BR2H	2018	Darstellung der Lehre von den Schriften in BṚHASPATI'S DHARMAŚĀSTRA. Inauguraldissertation von ALOIS ANTON FÜBER. 
-GAN2IT.BHAGRAH	2019	GAṆNITI, BHAGRAHAYUTYADHIKĀRA (KERN). 
-GAN2IT.KAKSH	2020	GAṆITA, KAKṢĀDHYĀYA (KERN). 
-GAN2IT.SPASHT2	2021	GAṆITA, SPAṢṬĀDHIKĀRA (KERN). 
-GA7R.UP	2022	GĀRUḌOPANIṢAD in der Bibl. ind. 
-G4AT2A7DH	2023	JAṬĀDHARA im ŚKDR. 
-GOLA7DHJ.BHUV	2024	GOLĀDHYĀYA, BHUVANAKOŚA (KERN). 
-GR2HJA7S	2025	GṚHYĀSAM̃GRAHA in der Bibl. ind. 
-HA7LA	2026	HĀLA. Citirt nach der neuen noch im Druck befindlichen Ausgabe von WEBER (CAPPELLER). 
-HAM5SOP	2027	HAM̃SOPANIṢAD in der Bibl. ind. (GELDNER). 
-HANUM.UP	2028	HANUMADUKTARĀMOPANIṢAD in der Bibl. ind. (GELDNER). 
-HARIV.LANGL	2029	LANGLOIS' Uebersetzung des Harivam̃śa. 
-HA7SJ	2030	HĀSY. wird von nun an nach der lithograph. Ausgabe von CAPPELLER citirt. 
-HEM.PAR	2031	HEMACANDRA'S PARIŚIṢṬAPARVAN, Hdschr. (YACOBI). 
-Ind.Str	2032	WEBER, Indische Streifen. 
-J.A.S.Beng	2033	Yournal of the Asiatic Society of Bengal. Part I. (History, Antiquities, &c. ). 
-JOGAC2.UP	2034	YOGAŚIKHOPANIṢAD in der Bibl. ind. (GELDNER). 
-K4AITANJ	2035	CAITANY. == CAITANYACANDRODAYA in der Bibl. ind. (PISCUEL). 
-KALPAS	2036	KALPASŪTRA, herausg. von H. YACOBI (YACOBI und KERN). 
-K4A7N2	2037	CĀṆAKYA in HAEBERLIN'S Anthologie. 
-KAP	2038	The Aphorisms of the Sankhya Philosophy, of KAPILA, Allahabad 1852. 
-KA7RAN2D2	2039	KĀRAṆḌAVYŪHA, Calcutta 1873(KERN). 
-KA7T	2040	KĀTANTRA, heraugsgegeben von EGGELING. 
-KA7T2H	2041	KĀṬHAKA Hdschr. (v. SCHRÖDER und WEBER). 
-KA7T2H.GR2HJ	2042	KĀṬHAKAGṚHYASŪTRA, Hdschr. (JOLLY). 
-KAP.S	2043	KAPIṢṬHALAKAṬHASAM̃HITA, Hdschr. (V. SCHRÖDER). 
-K4U7LIKOP	2044	CŪLIKOPANIṢAD in der Bibl. ind. (GELDNER). 
-VARA7H.LAGHUG4	2045	VARĀHAMIHIRA'S LAGHUJĀTAKA. 
-MAGAVJ	2046	Ueber zwei Parteischriften zu Gunsten der MAGA, resp. ŚĀKADVIPIYA BRĀHMANA. Von A. WEBER. 
-MAHA7C2	2047	MAHĀŚĀNTI, Hdschr. (ROTH). 
-MAITR.PADDH	2048	PADDHATI ZU MAITR. S. , Hdschr. (V. SCHRÖDER). 
-MA7N.C2R	2049	MĀNAVAŚRAUTASŪTRA, Hdschr. (V. SCHRÖDER). 
-MA7N2D2.UP	2050	MĀṆḌŪKYOPANIṢAD in der BIbl. ind. 
-MOLESW	2051	A Dictionary, Marāṭhi and English, compiled by Y. T. MOLESWORTH, Bombay 1857. 
-Mon.d.B.A	2052	Monatsberichte der Königlich Preussichen Akademie der Wissenschaften in Berlin. 
-NA7DAR.UP	2053	NĀDABINŪPANIṢAD in der Bibl. ind. (GELDNER). 
-NIGH	2054	YĀSKA'S NIRUKTA sammt den NIGHAṆṬAVAS, herausgegeben und erläutert von RUDOLPH ROTH. 
-NIRN2AJAS	2055	NIRṆAYASINDHU. 
-OPP.CAT	2056	List of Sanskrit Manuscripts in Private libraries of southern India. Compiled, arranged and indexed by GUSTAV OPPERT. 
-PAN4K4AT.ed.orn	2057	KOSEGARTEN, PANITSCHATANTRUM sive quinque partitum de moribus exponens. Pars secunda, textum sanscritum, ornatiorem tenens. 
-RA7G4AV	2058	RĀJAVALLABHA, nach Citaten ŚKDR. 
-SETUB	2059	SETUBANDHA, herausgegeben von SIEGFRIED GOLDSCHMIDT. 
-TAL.BR	2060	A legend from the TALAVAKĀRA or YAIMINIYA BRĀHMAṆA of the SĀMAVEDA by A. C. BURNELL, Mangalore 1878. 
-TEG4OB.UP	2061	TEJOBINDŪPANIṢAD in der Bibl. ind. (GELDNER). 
-VA7STUV	2062	VIŚVAKARMA'S VĀSTUVIDYĀ, Hdschr (KERN). 
-VIC2VA	2063	VIŚVAKOŚA (PISCHER). 
-VIVA7DAK4	2064	VIVĀDACINTĀMAṆI, Calcutta {#saMvat#} {#1234#} {#zAkE#} {#5678#} {#vaizakhE. #} 
-VIVEKAV	2065	VIVEKAVILĀSA im Yournal PRATNAKAMRANANDINI. 
-VOP	2066	VOPADEVA'S MUGDHABODHA, herausgegeben und erklärt von O. BÖHTLINGK. 
-WEBER,Lit	2067	Akademische Vorlesung über Indische Literaturgeschichte. Von ALBRECHT WEBER. Zweite vermehrte Auflage. 
-WILSON,Sel.Spec	2068	WILSON, Select Specimens of the Theatre of the Hindus. 
-APARA7RKA	3001	APARĀRKA (JOLLY). 
-BHA7M	3002	BHĀMATĪ in der Bibl. ind. (STENZLER). 
-BR2HANM	3003	BṚHANMANU, nach Citaten in verschiedenen juristischen Büchern(JOLLY). 
-BR2HASP	3004	BṚHASPATI, nach Citaten in verschiedenen jurischen Büchern (JOLLY). 
-Cat.ALLAR	3005	A Catalogue of Sanscrit Manuscripts in Oudh (ROTH). 
-Cat.KIELH	3006	Cat. C. PR. 
-C2RUT	3007	ŚRUTABODHA in der Zeitschrift für die Kunde des Morgenlandes, Bd. IV. 
-C2UKRAN	3008	ŚUKRANĪTI in OPPERT, On the army organization of the Ancient Hindus S. 107 (WEBER). 
-DEVALA	3009	DEVALA nach Citaten in verschiedenen juristischen Schriften (JOLLY). 
-DONNER,PIN2D2	3010	PIṆḌAPITṚYAYNA, von Dr. O. DONNER. Berlin. 1870. 
-EITEL,Chin.B	3011	Hand-Book for the student of Chinese Buddhism, by Rev. E. l. EITEL. London, 1870. 
-GAN2ITA,MADHJA7M(A7DHJA7JA)	3012	GAṆITA,MADHYĀM(ĀDHYĀYA)KERN. 
-GOBH.C2RA7DDHAK	3013	GOBHILA'S ŚRĀDDHAKALPA in der Bibl. ind. 
-HAEB.Anth	3014	HAEBERLIN'S Anthology, Calcutta 1847. 
-HILLEBR.N	3015	HILLEBRANDT'S altindisches Neu- und Vollmondsopfer. 
-KA7D	3016	KĀD. Die eingeklammerten Zahlen verweisen auf die Calc. Ausg. 1872. 
-KAIVALJOP	3017	KAIVALYOPANIṢAD in der Bibl. ind. 
-KAT2HOP	3018	KAṬHOP(ANIṢAD) in der Bibl. ind. 
-KA7TJ(A7JANA)	3019	KĀTY(ĀYANA) nach Citaten in verschiedenen juristischen Werken(JOLLY). 
-KA7TJ.C2RA7DDHAK	3020	KĀTYĀYANA'S ŚRĀDDHAKALPASŪTRA (STENZLER). 
-K4AURAP	3021	CAURAPAŃCĀŚAT, herausgegeben von M. ARIEL im Yornal aistique, 4me serie, Bd. XI, S. 469. fgg. (CAPPELLER). 
-KUHN'S.Z	3022	Zeitschrift für vergleichende Sprachforschung anf dem Gebiete der indogermanischen Sprachen. 
-KUMA7RAS	3023	KUMĀRAS. 8. FGG. finde man im 1ten Bande Pandit und besonders herausgegeben von TĀRĀNĀTHA TARKAVĀCHASPATI, Calcutta 1868. 
-LIA	3024	LASSEN'S Indische Alterthunmskunde. 
-MBH.ed.Vardh	3025	MBH. ed. Vardh. ist die auf Kosten des Fürsten von Vardhamāna (Burdwan) gedruckte Ausg. des MAHABHĀRATA. Sie enthält nur die 12 ersten Parvan. 
-MEDHA7T	3026	MEDHĀTITHI, ein Scholiast des MANU (JOLLY). 
-MÜLLER,SL	3027	A History of Ancient Sanskrit Literature. By MAX MÜLLER. 1859. 
-MUN2D2.UP	3028	MUṆḌAKOPANIṢAD in der Bibl. ind. 
-OLD.Buddha	3029	OLD. Buddha-Buddha. Sein Leben, seine Lehre, seine Gemeinde. Von HERMANN OLDENBERG. Berlin 1881. 
-PRAG4A7PATI	3030	PRAJĀPATI , nach Citaten in verschiendenen juristischen Werken (JOLLY). 
-PR.P	3031	PRACAṆḌAPĀṆḌAVA, EIN SCHAUSPIEL. HDSCHR. (CAPPELLER). 
-RA7MAPU7RVAT.UP	3032	RĀMAPŪRVATĀPANIYOPANIṢAD in der Bibl. ind. 
-RASAR	3033	RASAR. RASARATNĀKARA, Calcutta 1878 (ROTH). 
-RASENDRAK4	3034	RASENDRACINTĀMAṆI Calcutta 1878 (ROTH). 
-SOMAKARMAPR	3035	SOMAKARMAPRADĪPA des RĀMA, Hdschr. (ROTH). 
-SUKHA7V	3036	SUVAPNACNTĀṆI (PISCHEL). 
-VAG4RAK4K4H	3037	VAJRACCHEDIKĀ, herausgegeben von (F. MAX MÜLLER). 
-VASISHT2HA	3038	VASIṢṬHA, nach der Ausg. von Benares (JOLLY). 
-VET.(U.)	3039	VETĀLAPAŃCA VIM̃ŚATIKĀ, herausgegeben von HEINRICH UHLE. 
-VJUTP	3040	VYUPATTI, ein Sanskrit-Tibetisches Wörterbuch aus dem TAŃJUR (SCHIEFNER). 
-VR2SHABH	3041	VṚṢADĀNUJA im 3ten und 4ten Bande des Pandit (CAPPELLER). 
-WEBER,RA7MAT	3042	WEBER'S Ausg. RĀMATĀPANIYOPANIṢAD. 
-WIND.SANC	3043	FRIDERICI HENR. HUG. WINDIṢMANNI SANCARA sive de theologumenis Vedanticorum. 
-BHA7M.V	3044	BHĀMINIVILĀSA, Ausg. von ABELBERGAIGNER(CAPPELLER. ) 
-C2AM5K.VIG4	4001	ŚAM̃KARAVIJAYA in der Bibl. ind. 
-CANTOR	4002	CANTOR, Geschichte der Mathematik (WINDISCH) . 
-GAN2ITA,GRAHAK4K4H	4003	GAṆITA,GRAHACCHĀYĀDHIKĀRA (KERN) . 
-GAN2ITA,SU7RJAGR	4004	GAṆITA,SŪRYAGRAHAṆĀDHIKĀRA (KERN) . 
-GOVARDH	4005	Govardhana's SAPTAŚATĪ (WEBER) . 
-KAN2T2HAC2R.UP	4006	KAṆṬHAŚRUTYUPANIṢAD in der Bibl. ind. 
-KIELHORN,Rep	4007	Report on the search for Sanskrit Mss. in the Bombay Presidency, during the year 1880-81. by F. KIELHORN(ROTH) . 
-LOKAPR	4008	LOKAPRAKĀŚA (JOLLY) . 
-PRATIG4N4A7S	4009	PRATIJŃĀS(ŪTRA) berausg. von A. WEBER. 
-RA7G4AN	4010	RĀJAN. 13 nach der Ausg. von R. GARBE. 
-SADDH.P	4011	SADDHARMAPUṆḌARĪKA (KERN) . 
-SVAPNAK4(INTA7MAN2I)	4012	SVAPNAC(INTĀMAṆI)PISCHEL . 
-VI7RAM	4013	VĪRAMITRODAYA, Khadirapura 1815(STENZLER) . 
-ALAM5KA7RAR	5001	ALAM̃KĀRARATNĀKARA des ŚOBHĀKARA, Deccan. Coll. Hdschr. No. 227 (PISCHER). 
-ALAM5KA7RAS	5002	ALAM̃KĀRASARVASVA von RUYYAKA, Deccan Coll. Hdschr. No. 231 (PISCHER). 
-ALAM5KA7RAT	5003	ALAM̃KĀRATILAKA, Hdschr. (AUFRECHT). 
-ALAM5KA7RAV	5004	ALAM̃KĀRAVIMARŚINĪ von JAYARATHA, Deccan Coll. Hdschr. No. 230 (PISCHER). 
-ANARGHAR	5005	ANARGHARĀGHAVA, Calcutta Śaka 1782 (AUFRECHT). 
-ASAHA7JA	5006	ASAHĀYA , ein Commentator des NĀRADA (JOLLY). 
-BAUDH	5007	BAUDH. (mit Angaben der Abschnitte) nach Mittheilungen von BÜHLER. 
-Berl.Mon	5008	Monatsbericht der Königlich Preussischen Akademie der Wissenschaften zu Berlin. 
-BHADRAB	5009	BHADRABĀHUCARITRA, herausgegeben von H. Y. YACOBI in Z. d. d. m. G. 38, 19. fgg. (YACOBI). 
-BHARAT2AKA	5010	BHARAṬAKADVĀTRIM̃ŚIKĀ, Hdschr. (AUFRECHT). 
-BHAVISHJAP	5011	BHAVIṢYAPURĀṆA Hdschr. (AUFRECHT). 
-BHAVISHJOTT.P	5012	BHAVIṢYOTT.P. , auch nach Mittheilungen von AUFRECHT. 
-BURNELL,T	5013	Classified Index to the Sanskrit Mss. in the Palace of Tanjore. By A. C. BURNELL. 
-C2A7C2VATA	5014	ŚĀŚVATA'S ANEKĀRTHASAMUCCAYA, herausgegeben von THEODOR ZACHARIAE. 
-C2A7KTA7N	5015	ŚĀKTĀNANDATARAM̃GIṆI Hdschr. (AUFRECHT). 
-C2A7RN5G	5016	ŚĀRÑG. PADDH. , auch nach Mittheilungen von AUFRECHT. 
-C2IVA-P	5017	ŚIVA-PURĀṆA (SK. , dschr. No. 126 in verzeichnis der Oxforder Handschriften (AUFRECHT). 
-C2RIMA7LA7M	5018	ŚRIMĀLĀMĀHĀTMYA, Hdschr. (AUFRECHT). 
-DARPAD	5019	DARPADALANA von KṢEMENDRA, Hdschr. (AUFRECHT). 
-DATTAKAC2	5020	DATTAKAŚIROMAṆI, Calcutta 1867 (JOLLY). 
-DEVI7BHA7G	5021	DEVĪBHĀGAVATAPURĀṆA, Hdschr. (AUFRECHT). 
-DRAVJAC2	5022	DRAVYAŚUDDHITATTVA, Hdschr. (AUFRECHT). 
-GAN2ITA,K4ANDRAGR	5023	GAṆITA,CANDRAGRAHĀDHIKĀRA (KERN). 
-HARSHAK4	5024	HARṢAC (1936), Bomb. Ausg. (KERN). 
-KA7C2I7KH	5025	KĀŚĪKHAṆḌA, HDSCHR. (AUFRECHT). 
-K4AMPAKA	5026	Ueber das CAMPAKAŚREṢṬHIKATHĀNAKAM, die Geschichte vom Kaufmann CAMPAKA. Herausgegeben von A. WEBER in Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin. Yahrgang 1883. S. 567. fgg. 885. fgg. Vgl. Mélanges asiatiques tirés du Bulletin de l'Académie Impériale des Sciences de St. Pétersbourg. Tome IX, S. 75. fgg. 
-KATHA7RN2AVA	5027	KATHĀRṆAVA , Hdschr. (AUFRECHT). 
-KA7TJ.KARM	5028	KĀTY(ĀYANA'S)KARMAPRADĪPA (STENZLER). 
-KA7TJ	5029	KĀTYĀYANA'S PARIBH (ĀṢĀS) IN 'Zwölf Hymnen des Rigveda, herausgegeben von ERNST WIDISCH'S. 169. fgg. 
-KA7VJA7L	5030	KĀVYĀLOKALOCANA, Hdschr. (AUFRECHT). 
-KHAN2D2APR	5031	KHAṆḌAPRAŚASTI im Pandit, Bed. 5 und 6 (AUFRECHT). 
-K4HA7NDOGJAP	5032	CHĀNDOGYAPARIŚIṢṬA nach Citaten in andern Werken (AUFRECHT). 
-KULA7RN2AVA	5033	KULĀRṆAVA , Hdschr. (AUFRECHT). 
-LEUMANN,Aup.Gl	5034	Glossar in. , Das Aupapātika Sūtra, herausgegeben von Dr. ERNST LEUMANN. 
-MATSJAP	5035	MATSYAPURĀṆA, Poona-Ausg. (AUFRECHT). 
-M.MÜLLER,Ren	5036	The Renaissanśe of Sanskrit Literature in M. MüLLER'S India what can it teach us? S. 281. fgg. Auch die vorangehenden Abschnitte werden so citirt. 
-NA7RADA	5037	NĀRADA (a. ) bezeichnet die ausführlichere Recension NĀRAD'S (JOLLY). 
-PADDH	5038	PADDHATI zu MĀN (AVA) GṚHY (ASŪTRA), Hdschr. (v. BRADKE). 
-PADJA7VALI7	5039	PADYĀVALĪ , Hdschr. (AUFRECHT). 
-PA7RC2VAN	5040	PĀRŚVANĀTHAKĀVYA, Hdschr. (AUFRECHT). 
-PRA7JAC2K4ITTAV	5041	PRĀYAŚCITTAVIVEKA, Hdschr. (AUFRECHT). 
-PRAKRIJA7K	5042	Notices of Sanskrit Mss. by RĀYENDRALĀLA MITRA. 
-R2KT	5043	ṚKTANTRA, herausgegeben von BURNELL (STENZLER). 
-SADUKTIK	5044	SADUKTIKARṆĀMṚTA von ŚRĪDHARADĀSA, Hdschr. (AUFRECHT). 
-SAM5KSHEPAC2	5045	SAM̃KṢEPAŚAM̃KARAJAYA von MĀDHAVA (AUFRECHT). 
-SARASVATI7K	5046	SARASVATĪKAṆṬHĀBHARAṆA, Hdschr. (AUFRECHT). 
-SCHIEFNER,TA7RAN	5047	TĀRĀNĀTHA'S Geschichte des Buddhismus in Indien, aus den Tibetschen übersetzt von ANTON SCHIEFNER. 
-SUBHA7SHITA7V	5048	SUBHĀṢITĀVALI von VALLABHADEVA, Hdschr. (AUFRECHT). 
-UTTAMAK4	5049	Ueber das UTTAMACARIKATHĀNAKAM, die Geschichte vom prinzen Trefflichst in Sitzungsserichte der Kön der Kön. Pr. Akademie der Ww- zu Berlin 1884, No. XVII. 
-VA7MANAP	5050	VĀMANAPURĀṆA, Hdschr. (AUFRECHT). 
-VA7RA7HAP	5051	VĀRĀHAPURĀNA , Hdschr. (YACOBI). 
-VASISHT2HA	5052	VASIṢṬHA nach der Ausgabe von FüHRER, Bombay 1883. 
-VIKR.dra7v	5053	KĀLIDĀSA'S VIKRAMORVAŚĪYAM nach drāvidischen Handschriften, herausgegeben von RICHARD PISCHERD in. , Monatsbericht der Königlich Preussischen Akademie der Wissenschaften zu Berlin"1875, S. 609. fgg. 
-ZACH.Beitr	5054	Beiträge zur indischen Lexicographie von THEODOR ZACHARIAE. 
-Z.f.d.K.d.M	5055	Zeitschrift für die Kunde des Morgenlandes. 
-ALAM5KA7RAC2	6001	ALAM̃KĀRAŚEKHARA, lith. Ausg. Benares 1923 (TH. AUFRECHT UND R. PI-AUCITY (ĀLAM̃KĀRA)) (R. PISCHEL). 
-Bydragen	6002	Bydragen (tot de Taal-, Land-en Volkenkunde van Nederlandsch Indie) (H. KERN). 
-C2A7K	6003	ŚĀK.Kāśm.  ist die von K. BURKHARD in den Sitzungsberichten der phil-hist. Klasse der Kais. Ak. d. Ww. in Wien, Bd. 107, veröffentlichte Kaśmirer Śakuntalā-Handschrift (C. CAPELLER). 
-C2UKAS	6004	ŚUKASAM̃DEŚA in Yournal of the Royal Asiatic Society of Great Britain & Ireland, Bd. XVI. 
-G4A7TAKAM	6005	JĀTAKAMĀLĀ, Hdschr. (H. KERN). 
-K4ANDRA7LOKA	6006	CANDRĀLOKAR. PISCHEL. 
-KA7VJA7L	6007	KĀVYĀLAM̃KĀRA des RUDRAṬA (R. PISCHEL). 
-KSHEM	6008	KṢEMENDRA'S KAVIKAṆṬĀBHARAṆA, herausgegeben von Y. SCHÖNBERG in den Sitzungsberichten der Phil-hist. Klasse der Kais. Ak. d. Ww. in Wien, Bd. 106 (C. CAPPELLER). 
-NIDA7NAS	6009	NIDĀNASŪTRA (A. WEBER). 
-PARAMA7RTHA	6010	PARAMĀRTHASĀRA (TH. AUFRECHT). 
-RUDRAT2A7LAM5KA7RAT2	6011	RUDRAṬĀLAM̃KĀRAṬIPPAṆAKA, auch RUDRAṬAKĀVYĀLAM̃KĀRAṬ. genannt (R. PISCHEL. ) 
-SAHR2DAJA7LOKA	6012	SAHṚDAYĀLOKAR. PISCHEL. 
-SARASVATI7K	6013	SARASVATĪKAṆṬHĀBHARAṆA, Calcutta 1883 (CAPPELLER). 
-SUBHA7SHITARATNABH	6014	SUBHĀṢITARATNABHĀṆḌĀGĀRA (TH. AUFRECHT). 
-TATTVAK	6015	TATTVAKAUMUDI (H. Kern). 
-VA7GBH	6016	VĀGBH.AṬA'S ALAM̃KĀRA, Calcutta 1883 (CAPPELLER). 
-WEBER	6017	WEBER , (BHAG) (AVATI). 
-DAMAJANTI7K	X001	?
-UTPALA	X002	?
-C2A7N5KH.A7R	X003	?
-NR2S.TA7P.UP	X004	?
-R2SHIMAN2D2ALASTOTRA	X005	?
-C2A7N5KH	X006	?
-ed.Bomb	X007	?
-MALLIN	X008	?
-Nachträge	X009	?
-SCHRÖDER	X010	?
-KUMA7RILA	X011	?
-SIDDH.K.ed.TA7R	X012	?
-WHITNEY	X013	?
-K4AN2D2IDA7SA	X014	?
-AUFRECHT	X015	?
-KA7D.ed.Bomb	X016	?
-C2U7DRADH	X017	?
-KAMALA7KARA	X018	?
-PANDIT	X019	?
-DRAVJAV	X020	?
-PAN4K4AT.ed.Bomb	X021	?
-R.GORR	X022	?
-R.ed.GORR	X023	?
-R.ed.Bomb	X024	?
-R.Schl	X025	?
-BHA7G.P.ed.Bomb	X026	?
-A7PAST.GAUT	X027	?
-A7PAST.GR2HJ	X028	?
-ZIMMER	X029	?
-ZACH	X030	?
-VARDHAMA7NAK4	X031	?
-C2AM5K.zu.BA7DAR	X032	?
-K4AKR.zu.SUC2R	X033	?
-VAIDJAKA	X034	?
-SIDDH.K	X035	?
-SATJA	X036	?
-VJA7SA	X037	?
-BHAR	X038	?
-KERN	X039	?
-TANTRAS	X040	?
-MANU	X041	?
-WEBER,RA7MAT.Up	X042	?
-ZIMMER,Altind.Leben	X043	?
-HALL	X044	?
-HEM.JOGAC2	X045	?
-HEM.Pr.Gr	X046	?
-C2A7J(PISCH.)	X047	?
-JOGAJ	X048	?
-KA7VJA7D	X049	?
-KAUTUKAS	X050	?
-NAIGH	X051	?
-PAT	X052	?
-KUHN	X053	?
-KUHN'S.Beitr	X054	?
-VISHN2U	X055	?
-BHA7G.P.ed.BURN	X056	?
-STENZLER	X057	?
-BAUDH.GR2HJ.PARIC2	X058	?
-BENFEY	X059	?
-SATUA	X060	?
-MBH.ed.Bomb	X061	?
-M.MÜLLER	X062	?
-BURNOUF	X063	?
-K4ARAKA.ed.Calc	X064	?
-MBH.ed.Calc	X065	?
-RA7G4AT.ed.Calc	X066	?
-HEM.Pr.Gr.ed.PISCHEL	X067	?
-TBR.Comm	X068	?
-KA7LIDA7SA	X069	?
-WILSON,SA7M5KHJAK	X070	?
-WILSON	X071	?
-DAC2AK.ed.WILSON	X072	?
-DA7RILA	X073	?
-RAGH.ed.Calc	X074	?
-DHU7RTAS.ed.Calc	X075	?
-MA7LAV.ed.BOLL	X076	?
-TAITT.PRA7T	X077	?
-BRA7HMAN2A	X078	?
-UPALEKHA	X079	?
-GELDNER	X080	?
-BR2HASPATI	X081	?
-WHITNEY,Ind	X082	?
-SMR2TIM	X083	?
-D.P	X084	?
-BHA7RADVA7G4A	X085	?
-DURGA.zu.NIR	X086	?
-MAHA7N	X087	?
-KA7N2VA-REC	X088	?
-C2A7K.PISCH	X089	?
-WRIGHT,Hist.of.Nep	X090	?
-MUIR.ST	X091	?
-HEDRI	X092	?
-PADMAP	X093	?
-PATAN4G4ALI	X094	?
-KA7C2JAPA	X095	?
-DELBRÜCK	X096	?
-TAWNEY	X097	?
-C.H.TAWNEY	X098	?
-JAVANEC2VARA	X099	?
-HULTZSCH	X100	?
-VR2TTARATNA7KARA	X101	?
-KAIJ	X102	?
-MED.g4	X103	?
-BHARATA	X104	?
-GARBE	X105	?
-I7C2OP	X106	?
-VRATARA7G4A	X107	?
-MA7DHAVI7JADHA7TUVR2TTI	X108	?
-BHA7G	X109	?
-AC2VAV	X110	?
-C2A7K.CH	X111	?
-ANTJESHT2IK	X112	?
-RUDRAJA7MALA	X113	?
-COLEBR.MISC.Ess	X114	?
-RA7JENDR.Not	X115	?
-ROTH	X116	?
-KA7TJ.C2R.PADDH	X117	?
-HARADATTA	X118	?
-DRAUP	X119	?
-Sch	X120	?
-MALLIKA7MA7RUTA	X121	?
-VIG4N4A7NEC2VARA	X122	?
-SUD	X123	?
-KA7TANTRA	X124	?
-BRA7HMAN2	X125	?
-K4HANDOGAPARIC2	X126	?
-C2IKSHA7	X127	?
-RA7M.RA7S	X128	?
-PUSHPADANTA	X129	?
-PARAMAHAM5SOP	X130	?
-AV.PADDH	X131	?
-OPPERT	X132	?
-KNAUER	X133	?
-AV.PRA7T	X134	?
-K4HANDOGOPARIC2	X135	?
-R.ed.SCHL	X136	?
-AUPAMANJAVA	X137	?
-JAC2NA	X138	?
-DURGA	X139	?
-JACOBI	X140	?
-R2GVIDHA7NA	X141	?
-BHA7GURI	X142	?
-SUBHA7SHITARATNABH.PRAK	X143	?
-SIDDH.K.ed.TA7RA7N	X144	?
-R2V.ed.M	X145	?
-A7NANDAGIRI	X146	?
-C2AM5KARA	X147	?
-LALLA	X148	?
-VIVEK	X149	?
-JOLLY	X150	?
-MAD	X151	?
-HIRAN2JAKEC2IN	X152	?
-ATHARVAC2IKHOP	X153	?
-UVAT2A	X154	?
-FOUCAUX	X155	?
-PETERSON	X156	?
-MA7LATI7M.ed.Bomb	X157	?
-DURGA7DA7SA.zu.VOP	X158	?
-RUDOLF_MEYER	X159	?
-KAP.(BALL.)	X160	?
-VEDA7NTASA7RA	X161	?
-KHILA	X162	?
-GARGA	X163	?
-K4AURAP.(A.)	X164	?
-GAN2.BHAGRAHAJ	X165	?
-ANUPADAS	X166	?
-C2A7K.(PISCH)	X167	?
-NERIOSENGH	X168	?
-KIELHORN	X169	?
-BÜHLER	X170	?
-HARSHAK4.(C2aka_1936)	X171	?
-Kön.Pr.Ak	X172	?
-K4KRADATTA	X173	?
-SCHÖNBERG,KSHEM	X174	?
-SCHÖNBERG,KSH	X175	?
-PULASTJA	X176	?
-GAN2IT.KAKSHA7DH	X177	?
-SA7MA7NJAN	X178	?
-SPEYER	X179	?
-Mel.asiat	X180	?
-RICE	X181	?
-G4AIMINI	X182	?
-PAN4K4AT.ed.KOSEG	X183	?
-NALOD	X184	?
-MAHA7VASTU.ed.SENART	X185	?
-MAHA7VASTU	X186	?
-VIKR.ed.PISCH	X187	?
-VIKR.ed.BOLL	X188	?
-C2A7K.ed.PISCH	X189	?
-VI7RAMITROD	X190	?
-PA7N2INI	X191	?
-AV.G4JOTISHA	X192	?
-AV.ANUKR	X193	?
-VA7SISHT2HA	X194	?
-RA7MADA7SA	X195	?
-PARA7C2ARA	X196	?
-ATHARVAPADDH	X197	?
-VIG4N4	X198	?
-HODGSON,Ess	X199	?
-HODGSON,Essays	X200	?
-MAN2IMA7LA7	X201	?
-JACOBI,KALPAS	X202	?
-WASSILIEW,der.Buddh	X203	?
-Ind	X204	?
-VISHN2UK4ANDRA	X205	?
-MAN2ITTHA	X206	?
-BHAR.NA7T2JAC2	X207	?
-KIELH.Rep.(1881)	X208	?
-G.GORR	X209	?
-PARIBHA7SHENDUC2EKHARA	X210	?
-GAN2IT.GRAHA7N	X211	?
-PISCHEL	X212	?
-AV.PAR	X213	?
-VALL	X214	?
-JA7SKA	X215	?
-UPAVANAVINODA	X216	?
-HARSHAK4.ed.Bomb	X217	?
-ST.JULIEN	X218	?
-Verz.d.Pet.H	X219	?
-KAIJAT2A	X220	?
-RA7GA	X221	?
-NÖLDEKE	X222	?
-MBH.ed.Vardham	X223	?
-HA7RI7TA	X224	?
-GRASSMANN	X225	?
-DHANURV	X226	?
-PADMA-P	X227	?
-SHAD2GURUC2ISHJA	X228	?
-VIG4N5A7NEC2VARA	X229	?
-JOLLY,Tagore_Law_Lecture	X230	?
-NIRGHAN2T2U	X231	?
-CSOMA	X232	?
-VARISHT2HA	X233	?
-GILD	X234	?
-MA7HABH	X235	?
-K4ANDRAGRAH	X236	?
-C2A7K.ed.PREMAK4	X237	?
-TRIVIKRAMA	X238	?
-BURNELL	X239	?
-PAN4K4A7C2IKA7(ed.SOLF)	X240	?
-GR2HJA7S.(ed.BLOOMFIELD)	X241	?
-BLOOMFIELD	X242	?
-KAHI7RASV	X243	?
-MA7DHAVI7JADHA7T	X244	?
-VIT2T2HALA	X245	?
-SA7DHANAM	X246	?
-Verz.d.Cambr.H	X247	?
-VARA7H	X248	?
-UTPALINI7	X249	?
-EGGELING	X250	?
-WHITNEY,Gr	X251	?
-C2U7LAPA7N2I7	X252	?
-PRA7JAC2K4ITTAVIVEKA	X253	?
-MA7N2D2AVJA	X254	?
-HIOUEN-THSANG	X255	?
-WASSILJEW	X256	?
-MADHUS	X257	?
-G4JOT	X258	?
-ANUPADA	X259	?
-VA7D2I	X260	?
-VIG4AJAGAN2I7	X261	?
-Sa7g	X262	?
-TANTRASA7RA	X263	?
-GAN2IT.PARVASAM5BH	X264	?
-LANMAN	X265	?
-VARARUK4I	X266	?
-VA7GBHAT2A	X267	?
-MA7NAVA	X268	?
-VIC2VAPR	X269	?
-P.W	X270	?
-JANTRA7DHJ	X271	?
-RA7JAM	X272	?
-PAIT2HI7NASI	X273	?
-COWELL	X274	?
-PV.PRA7T	X275	?
-NR2S.UP.(Bibl.ind.)	X276	?
-ARG4	X277	?
-RUDRAT2A,KA7VJA7LAM5KA7RA	X278	?
-PARA7C2ARASMR2TI	X279	?
-MAC2	X280	?
-SA7MAVIDH.BR	X281	?
-BHA7G.ed.Bomb	X282	?
-BH	X283	?
-K4AKRADATTA	X284	?
-KLUGE	X285	?
-Wiener.Ak	X286	?
-VI7RAMITRODAJA	X287	?
+A7C2V.C2R	1:001	ĀŚVALĀYANA's ŚRAUTSŪTRA in der Bibl. ind.
+A7C2V.GR2HJ	1:002	ĀŚVALĀYANA'S GṚHYASŪTRA; Ausg. von STENZLER.
+A7C2V.GR2HJ.PARIC2	1:003	PARIŚIṢṬA ZU ĀŚV. GṚHY. in der Bibl. ind.
+AGNI-P	1:004	AGNIPURĀṆA in der Bibl. ind.
+AIT.A7R	1:005	AITAREYĀRAṆYAKA in der Bibl. ind. In der Regel citirt nach Seite und Zeile (KERN und ROTH).
+AIT.BR	1:006	AITAREYABRĀHMAṆA, Ausg. von HAUG.
+AIT.UP	1:007	AITAREYOPANIṢAD in der Bibl. ind.
+AK	1:008	AMARAKOŚA, Ausg. von LOISELEUR DESLONGCHAMPS.
+A7K4A7RA7DARC2A	1:009	, Benares 1921 (STENZLER).
+AMR2T.UP	1:010	AMṚTABINDŪPANIṢAD in der Bibl. ind. (GELDNER und ROTH).
+A7NANDAG	1:011	ĀNANDAGIRI, Glossator zu ŚAM̃KARĀCĀRYA'S Comm. zu BṚH. ĀR Up. in der Bibi. ind. (KERN).
+ANUKR.zuR2V	1:012	ANUKRAMAṆIKĀ zu ṚV. im Comm. SĀYAṆA'S.
+A7PAST	1:013	ĀPASTAMBA'S DHARMASŪTRA, Ausg. von BÜHLER.
+A7PAST.C2R	1:014	ĀPASTMBA'S ŚRAUTASŪTRA, Hdschr. (GARME und ROTH).
+A7RJABH	1:015	ĀRYABHAṬA Ausg. von KERN (KERN).
+A7RJAV	1:016	ĀRYAVIDYĀSUDHĀKARA, Bombay 1868 (KERN).
+A7RSH.BR	1:017	ĀRṢEYABRĀHMAṆA, Ausg. von BURNELL.
+A7RUN2.UP	1:018	ĀRUṆEYOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).
+A7TMOPAN	1:019	ĀTMOPANIṢAD in der Bibl. ind. (GELDER und ROTH).
+AV	1:020	ATHARVAVEDA, Ausg. von ROTH und WHITNEY (ROTH).
+AV.G4JOT	1:021	JYOTIṢA zum AV. , Hdschr. (ROTH).
+AV.PAIPP	1:022	AV. der PAIPPALĀDA-Schule, Hdschr. (ROTH).
+AV.PARIC2	1:023	PARIŚIṢṬA zum AV. , Hdschr. (ROTH).
+AV.PRA7JAC2K4	1:024	PRĀYAŚCITTA zum AV. , Hdschr. (ROTH).
+BA7DAR	1:025	BĀDARĀYAṆA'S BRAHMASŪTRA in der Bibl. ind.
+B.A.J	1:026	Bombay Asiatic Yournal (GELDNER).
+BA7LAR	1:027	BĀLARĀMĀYAṆA, Benares 1869 (KERN).
+Beitr.z.K.d.ig.Spr	1:028	Beiträge zur Kunde der indogermanischen Sprachen.
+BENF.Chr	1:029	BENFEY'S Chrestomathie.
+BHAG	1:030	BHAGAVADGITĀ, Ausg. von SCHLEGEL.
+BHA7G.P	1:031	BHĀGAVATAPURĀṆA. Die 9 ersten Skandha nach BURNOUF's. Ausgabe, wenn nicht ausdrücklich. ed. Bomb. hinzugefügt wird; die letzten Skandha nach der ed. Bomb. In Klammern eingeschlossene Zahlen verweisen auf ed. Bomb.
+BHA7R.NA7T2JAC2	1:032	BHĀRATĪYANĀṬYAŚĀSTRA am Schluss von DAŚAR. In der Bi?? in.
+BHA7SHA7P	1:033	BHĀṢĀPARICCHEDA in der Bibl. ind.
+BHAT2T2	1:034	BHAṬṬIKĀVYA, Calcutta 1828.
+BHA7VAPR	1:035	BHĀVAPRAKĀŚA, Calcutta 1875 und Hdschr. (ROTH).
+BHAVISHJOTT.P	1:036	BHAVIṢYOTTARAPURĀṆA nach Citaten in andern Werken.
+BHOG4A-K4AR	1:037	BHOJACARITRA, Madras 1862 (STENZLER).
+BHOG4A-PR	1:038	BHOJAPRABANDHA, Benares 1925(KERN).
+Bibl.ind	1:039	Bibliotheca indica.
+BI7G4AG	1:040	BĪJAGAṆITA, Calcutta 1846(KERN).
+BRAHMABINDU7P	1:041	BRAHMABINDŪPANIṢAD in der Bibl. ind. (GELDER uns ROTH).
+BRAHMA-P	1:042	BRAMAPURĀṆA nach Citaten in verschiedenen Werkes.
+BRAHMAS	1:043	BĀDAR.
+BRAHMOP	1:044	BRAHMOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).
+BR2HADD	1:045	BṚHADDEVATĀ.
+BR2H.A7R.UP	1:046	BṚHADĀRAṆYAKOPANIṢAD in der Bibl. ind.
+BÜHLER,Rep	1:047	Detailed Report of a Tour in search of Sanskrit Mss. made. in Kāsmir, Rajputana, and Central India. By G. BÜHLER, Bombay 1877.
+BÜHL.GUZ	1:048	Catalogue of S. Mss. fromm Guzerat etc. by G. BÜHLER. Bombay 1871-1873 (ROTH).
+BURN.Intr	1:049	BURNOUF, Introdution a l'historie du Buddhisme Indien.
+C2ABDAK4	1:050	ŚABDACNDRIKĀ, nach GOLDSTÜCKER.
+C2A7K	1:051	ŚĀKUNTALA, Ausg. von BÖHTLINGK, wenn nicht ausdrücklich PISCH. (PISCHEL) oder PRAMAC. (PREMACANDRA) hinzugefügt wird.
+C2AM5K	1:052	ŚAM̃KARĀCĀRYA als Commentator verchiedener UPANIṢAD.
+C2A7N2D2	1:053	The Aphorisms of SĀṆḌILYA in der Bibl. ind.
+C2A7N5KH.BR	1:054	ŚĀÑKHĀYANA'S BRĀHMAṆA (WEBER).
+C2A7N5KH.C2R	1:055	ŚĀÑKHĀYANA'S ŚRAUTASŪTRA (WEBER).
+C2A7N5KH.GR2HJ	1:056	ŚĀÑKHĀYANA'S GṚHYASŪTRA, herausg. von OLDENBERG in Ind. St. 15.
+C2A7NT	1:057	ŚĀNTANAVA'S PHIṬSŪTRA, AUSG. VON KIELHORN.
+C2A7RN5G.PADDH	1:058	ŚĀRÑGADHARA'S PADDHATI, Hdschr. im Asiatischen Museum der Kais. Ak. d. Ww. in St. petersbug.
+C2A7RN5G.SAM5H	1:059	ŚĀRÑGADHARA'S SAM̃HITĀ, Bombay 1853 (ROTH).
+C2AT.BR	1:060	ŚATAPATHABRĀHMAṆA, nach WEBER'S Index.
+Cat.C.PR	1:061	A Catalogue of S. Mss. existing in the central provinces. Ed. by F. KIELHORN. Nagpur 1874(ROTH).
+Cat.NW.PR	1:062	A Catalogue of S. Mss. in private libarties of the North-Western Provinves. I. Benares 1874 (ROTH).
+C2ATR	1:063	ŚATRUM̃JAYAMĀHĀTMYA, Ausg. von WEBER.
+CHILDERS	1:064	CHILDERS' Pali-Wörterbuch.
+Chr	1:065	BÖHTLINGK'S Sanskrit-Chresthomathie, 2te Aufl.
+C2IC2	1:066	ŚIŚUPĀLAVADHA, Calcutta 1815.
+C2IRA-UP	1:067	ŚIRAUPANIṢAD in der Bibl. ind. (GELDNER und ROTH).
+COLEBR.Alg	1:068	COLEBROOKE, Algebra with Arithmetic and Mensuration u. s. w. London 1817.
+COLEBR.Misc.Ess	1:069	Miscellaneous Essays by H. T. COLEBROOKE. London. 1837.
+C2RI7P	1:070	ŚRĪPATI.
+C2ULBAS	1:071	ŚULBASŪTRA in der Zeitschirft The Pandit IX. X und New Series I (CAPPELLER).
+C2VETA7C2V.UP	1:072	ŚVETĀŚVATAROPANIṢAD in der Bibl. ind.
+DAC2AK	1:073	DAŚAKUMĀRA, Ausg. von BÜHLER (CAPPELLER).
+DAC2AR	1:074	DAŚARŪPA in der Bibl. ind.
+DAIV.BR	1:075	DAIVATABRĀHMAṆA, Calcutta 1875 und Ausg. von BURNELL. Mangalore 1873 (ROTH).
+DEVATA7DHJ.BRA7HM	1:076	DAIV. BR. <NF>
+DHAMMAP	1:077	DHAMMAPADA, Ausg. von FAUṢÖLL.
+DHANV	1:078	DHANVANTARI'S Wörterbuch, Hdschr. (ROTH).
+DHA7TUP	1:079	DHĀTUPĀṬHA, Ausg. von WESTERGAARD.
+DHJA7NAB.UP	1:080	DHYĀNABINDŪPANIṢAD in der Bibl. ind. (GELDNER und ROTH).
+DHU7RTAN	1:081	DHŪRTANĀTAKA, Hdschr. (CAPPELLER).
+DHU7RTAS	1:082	DHŪRTASAMĀGAMA in LASSEN'S Anthologie.
+DH.V	1:083	DHANAM̃JAYAVIJAYA, Calcutta 1871 (CAPPELLER).
+DIVJA7VAD	1:084	DIVYĀVADĀNA, Hdschr. (SCHIEFNER).
+G4A7BA7LOP	1:085	JĀBĀLOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).
+G4AIM	1:086	JAIMINI'S Mimām̃sādarśana in der Bibl. ind.
+G4AIM.BHA7R	1:087	JAIMINI'S BHĀRATA, nach Citaten in Ind. St. <NF>
+GAL	1:088	GALANO's Wörterbuch, Abschrift von WEBER;vgl. Monatsbericht der Kön. Pr. Akad. der Wissensch. 1876, S. 801. fgg. (CAPPELLER).
+gan2a	1:089	gaṇa im Gaṇapātha zu P.
+GAN2AR	1:090	GAṆARATNAMAHODADHI, nach der im Druck befindlichen Ausg. von EGGELING. Nur ein paar Mal gelegentlich citirt.
+GAN2IT	1:091	GAṆITĀDHĀYA in BHĀSKARA'S SIDDHĀNTA ŚIROMAṆI, Benares 1866(KERN).
+GAN2IT.ADHIM	1:092	GAṆITA, ADHIMĀSANIRṆAYA (KERN).
+GAN2IT.BHAGAN2	1:093	GAṆITA, BHAGAṆĀDHYĀYA (KERN).
+GAN2IT.GRAH	1:094	GAṆITA, GRAHĀNAYADHĀYA (KERN).
+GAN2IT.PRATJABD	1:095	GAṆITA, PRATYABDAŚUDDI (KERN).
+GAN2IT.TRIPR	1:096	GAṆITA, TRIPRAŚANĀDHIKĀRA (KERN).
+GARBHOP	1:097	GARBHOPANIṢAD in Bibl. ind. (GELDNER und ROTH).
+GAUD2AP	1:098	GAUḌAPĀDA, Commentator der SĀM̃KHYAKĀRIKĀ.
+GAUT	1:099	GAUTAMA'S DHARMAŚĀSTRA, Ausg. von STENZLER.
+GI7T	1:100	GĪTAGOVINDA, Ausg. von LASSEN.
+GOBH	1:101	GOBHILA'S GṚYASŪTRA in der Bibl. ind. (ROTH).
+GOLA7DHJ	1:102	BHĀSKARA'S GOLĀDHYĀYA (KERN).
+GOLD	1:103	GOLDSTÜCKER'S Wörterbuch
+GOP.BR	1:104	GOPATHABRĀHMAṆA in der Bibl. ind. (ROTH).
+GOVINDA7N	1:105	GOVINDĀNANDA, Glossator zu ŚAM̃KARĀCĀRYA'S Comm. zu BĀDAR. (KERN).
+H	1:106	HEMACANDRA'S ABHIDHĀNACINTĀMAṆI, Ausg. von BÖHTLINGK und RIEU.
+HALA7J	1:107	HALĀYUDHA'S Wörterbuch, Ausg. von AUFRECHT.
+H.an	1:108	HEMACANDRA'S ANEKĀRTHASAM̃GRAHA.
+HA7R	1:109	HĀRĀVALI.
+HARISV	1:110	HARISVĀMIN.
+HARIV	1:111	HARIVAM̃ŚA. Mit einer Zahi die ältere Calc. Ausg. gemeint, drei Zahlen die neuere lithographirte.
+HARSHAK4	1:112	HARṢACARITA, Calcutta 1876 (KERN).
+HA7SJ	1:113	HĀSYĀRṆAVA, Bombay 1757 und Hdschr. (CAPPELLER).
+HAUG,Acc	1:114	HAUG, Ueber das Wesen und den Werth des vedischen Accents. München 1874.
+HEMA7DRI	1:115	HEMĀDRI'S CATURVARGACINTĀMAṆI in der Bibl. ind.
+HEM.JOG	1:116	HEMACANDRA'S YOGAŚĀSTRA in Z. d. d. m. G/. 28. Aus einem hdschr. Comm. hat WINISCH manche Berichtigung und Erklärung mir bereitwilligst zukommen lassen.
+HEM.Pr.Gr.ed.Bomb	1:117	HEMACANDRA's Prākrit-Grammatik, Bombay (STENZLER)
+HID2	1:118	HIḌIMBAVADHA, Ausg. von Bopp.
+HIT	1:119	HITOPADEŚA, Ausg. von SCHLEGEL und LASSEN.
+HIT.ed.JOHNS	1:120	HITOPADEŚA, Ausg. von YOHNSON, Lonon und Hertford 1847.
+JA7G4N4	1:121	YĀJŃAVALKYA's Gesetzbuch, Ausg. von STENZLER.
+J.A.O.S	1:122	Yournal of the American Oriental Society.
+Ind.Antiq	1:123	Indian Antiquary (ROTH).
+Ind.St	1:124	Indische Studien von WEBER.
+JOGAS	1:125	YOGASŪTRA.
+JOGAT.UP	1:126	YOGATATTVOPANIṢAD in der Bibl. ind. (GELDNER und ROTH)
+JOLLY,Schuld	1:127	JOLLY, ueber das indische Schuldrecht, in Müchener Philos. Philol. Abh. 1877, S. 287. fgg.
+J.R.A.S	1:128	Yournal of the Royal Asiatic Society (KERN).
+KA7C2	1:129	KĀŚIKĀ VṚTTI in der Zeitschrift The PANDIT VII. fgg.
+KA7D	1:130	KĀDAMBARI, Calcutta Sam̃vat 1919 (KERN).
+K4AKR	1:131	CAKRADATTA, Commentator von CARAKA und SUŚRUTA, Hdschr. (ROTH).
+KA7LAK4	1:132	KĀLACAKRA, Hdschr. (SCHIEFNER).
+KA7M.NI7TIS	1:133	KĀMANDAKĪYANĪTISĀRA in der Bibl. ind.
+KAN2	1:134	KAṆĀDA'S VAIŚEṢIKADARŚANA in der Bibl. ind.
+KA7N2D2	1:135	KĀṆḌŪPĀKHYĀNA in LA.
+K4AN2D2AK	1:136	KṢEMIŚVARA'S CAṆḌAKAUŚIKA (PISCHEL).
+KAP	1:137	KAPILA'S SĀM̃KHYAPRAVACANA. Einen vollständigen Index hat WINDISCH ZU Verfügung gestellt.
+KA7RIKA7	1:138	Kārikā.
+K4ARAKA	1:139	CARAKASAM̃HITĀ, Calcutta 1929 und 1877 und Hdschr. im Besitz von ROTH (KERN und ROTH).
+KARMAPR	1:140	KARMAPRADĪPA (STENZLER). Steht unter dem falschen Titel KĀTYĀYANASMṚTI im DHARMAŚĀSTRASAM̃GRAHA, Vol. I, S 603-644.
+KA7T2H	1:141	KĀṬHAKA (WEBER).
+KATHA7S	1:142	KATHĀSARITSĀGARA, Ausg. von BROCKHAUS.
+KA7TJ.C2R	1:143	KĀTYĀYANA'S ŚRAUTSŪTRA, nach WEBER'S Index.
+KA7TJ.DH	1:144	KĀTYĀYANA'S DHARMAŚĀSTRA (STENZILER).
+KA7TJ.SNA7NAS	1:145	KĀTYĀYANA'S SNĀNASŪTRA (STENZLER).
+KAUC2	1:146	KAUŚIKA'S SŪTRA zum AV. , Hdschr. (ROTH und WEBER).
+K4AURAP	1:147	CAURAPAŃCĀŚIKĀ, Ausg. von BOHLEN.
+KAUSH.A7R	1:148	KAUṢITAKĀRAṆYAKA (WEBER).
+KAUSH.UP	1:149	KAUṢITAKIBRĀHMAṆOPANIṢAD in der Bibl. ind.
+KAUTUKAR	1:150	KAUTUKARATNĀKARA, Hdschr. (CAPPELLER).
+KA7VJAPR	1:151	KĀVYAPRAKĀŚA, Calcutta 1866. Nach Ullāsa und Sūtra citirt, wenn nicht S. (Seite) und Z. (Zeile) hinzungefügt werden.
+KENOP	1:152	KENOPANIṢAD in der Bibl. ind.
+K4HANDOM	1:153	CHANDOMANJARI, herusg. von BROCKHAUS in Berichte über die Verhadlungen der Kön. Sächsischen Gesellschaft der Wissenschaftten zu Leipzig Phil. -hist. Kl. Bd. VI, 1854.
+K4HA7ND.UP	1:154	CHĀNDOGYOPANIṢAD in der Bibl. ind.
+KIR	1:155	KIRĀTĀRJUNIYA, Calcutta 1814.
+KR2SHIS	1:156	PARĀŚARA'S KṚṢISAM̃GRAHA, Calcutta 1862(ROTH).
+KSHITI7C2	1:157	KṢITĪŚAVAM̃ŚĀVALĪCARITA, Ausg. von PERTSCH.
+KSHURIKOP	1:158	KṢURIKOPANIṢAD in der Bibl. ind.
+KULL	1:159	KULLŪKA, Commentator des MANU.
+KUMA7RAS	1:160	KUMĀRASAM̃BHAVA, Ausg. von STENZLER.
+KUMA7RASV	1:161	KUMĀRASVĀMIN, Commentator des PRATĀPAR. (PISCHEL).
+KUSUM	1:162	KUSUMĀŃJALI, Ausg. von COWELL.
+KUVALAJ	1:163	KUVALAYĀNANDA. , nach zwei lithogr. Ausgg.
+LA	1:164	LASSEN'S Anthologie 3te Ausg.
+LAGHUK	1:165	LAGHUKAUMUDĪ, Ausg. von BALLANTYNE, Benares 1876(CAPPELLER).
+LALIT	1:166	LALITAVISTARAPURĀṆA in der Bibl. ind. (KERN).
+LA7T2J	1:167	LĀṬYĀYANA'S ŚRAUTASŪTRA in der Bibl. ind.
+LI7LA7V	1:168	BHĀSKARA'S LĪLĀVATĪ, Calcutta 1846(KERN).
+L.K	1:169	LAGHUK.
+Lot.delab.l	1:170	BURNOUF, Lotus de la bonne loi.
+M	1:171	MĀNAVADHARMAŚĀSTRA.
+MADANAV	1:172	MADANAPĀLA'S MADANAVINODA, Benares 1869 und Hdschr. (ROTH).
+MA7DH.KA7LAN	1:173	MĀDHAVA'S KĀLANIRṆAYA (WEBER).
+MAHA7BH	1:174	MAHĀBHĀṢYA, lith. in Benares.
+MAHA7BH.(K.)	1:175	KIELHORN'S Ausg. des MAHĀBHĀṢYA.
+MAHA7VI7RAK4	1:176	MAHĀVĪRACARITA, Ausg. von TRITHEN.
+MAHI7DH	1:177	MAHĪDHARA, Commentator der VS.
+MAITRJUP	1:178	MAITRYUPANIṢAD in der Bibl. ind. Die Accente, die wegen ihrer Fehlerhaftigkeit oft weggelassen oder durch (!) als verdächtig bezeichnet wurden, hat SCHRÖDER einer Hdschr. entnommen.
+MAITR.S	1:179	MAITRĀYAṆI SAM̃HITĀ, zur Herausgabe vorbereitet von L. SCHRÖDER. Da die accentuirten Hdschr. nicht gleich zu Anfang zur Hand waren, konnten einige Accente erst in den Nachträgen angegeben werden (SCHRÖDER).
+MA7LATI7M	1:180	MĀLATĪMĀDHAVA, nach zwei Ausgaben, Calcutta 1830 und Bombay 1876.
+MA7LAV	1:181	MĀLAVIKĀGNIMITRA, Ausg. von TULLIBERG.
+MA7N2D2.C2IKSHA7	1:182	MĀṆḌŪKI ŚIKṢĀ(WEBER).
+MA7N.GR2HJ	1:183	MĀNAVAGṚHYASŪTRA, nach einer Hdschr. in der Universitätsbibliothek zu Bombay (SCHRÖDER).
+MA7N.K.S	1:184	MĀNAVAKALPASŪTRA, nach Citaten bei GOLD.
+MANTRABR	1:185	MANTRABRĀHMAṆA, Calcutta 1872(ROTH).
+MA7RK.P	1:186	MĀRKAṆḌEYAPURĀṆA in der Bibl. ind.
+Mat.med	1:187	The Materia medica of the Hindus compiled from Sankr. medical works by UDOY CHAND DUTT Civil Medicinal officer. With a Glossary of Indian Plants by GE. KING. Superint. R. Bot. Garden Calc. and the author. Calcutta 1877.
+MAYR,Ind.Erb	1:188	Das indische Erbrecht von AUREL MAYR, Wien 1873.
+MBH	1:189	MAHĀBHĀRATA, citirt nach Parvan, Adhjāja und Śloka der Bomb. Ausg. Die ältere Calcuttaer Ausg. mit zwei Zahlen wird nur dann angeführt, wenn sie eine abweichende Lesart bietet.
+MED	1:190	MEDINIKOŚA.
+MED.avj	1:191	AVYAYĀNEKĀRTHAVARGA am Ende des MEDINIKOŚA.
+MEGH	1:192	MEGHADŪTA, Ausg. von STENZLER.
+MIT	1:193	MITĀKṢARĀ. Bei zwei Zahlen ist der VYAVAHĀRĀDHYĀYA, Calcutta 1829, gemeint, bei zwei Zahlen mit folgendem {%a%}oder{%b%} nebst Angabe der Zeile -- das vollständige Werk in 4to.
+M.K.S	1:194	MĀN. K. S.
+MR2K4K4H	1:195	MṚCCHAKAṬIKA, Ausg. von STENZLER. Comm. zu MṚCCH. sind die Auszüge in den Anmerkungen zu meiner Uebersetzung dieses Schauspiels.
+MUDRA7R	1:196	MUDRĀRĀKṢASA, nach zwei Ausgaben, Calcutta 1831 und 1926 (CAPPELLER).
+NA7GA7N	1:197	NĀGĀNANDA nach zwei Calcuttaer Ausgaben (CAPPELLER)
+NAISH	1:198	NAIṢADHACARITA.
+NA7R	1:199	NĀRADA'S DHARMAŚĀSTRA (JOLLY).
+NIGH.PR	1:200	NIGHAṆṬUPRAKĀŚA (ROTH).
+NI7L	1:201	A rational Refutation of the Hindu Phisosphical Systems, by NEHEMIAH NILAKAṆṬHA SA'STRI GORE. Translated etc. by RITZ-EDWARD HALL. Calcutta 1862.
+NI7LAK.miteinerZahl	1:202	NĪL.
+NI7LAK	1:203	NĪLAKAṆṬHA, Commentator des MBH.
+NI7LAR.UP	1:204	NĪLARUDROPANIṢAD in der Bibl. ind. (GELDNER und ROTH).
+NIR	1:205	NIRUKTA, Ausg. von ROTH (ROTH).
+NJA7JAM	1:206	JAIMINIYANYĀYAMĀLĀVISTARA, Ausg. von GOLDSTÜCKER UND Cowell (KERN).
+NJA7JAS	1:207	GAUTAMA'S NYĀYADARŚANA in der Bibl. ind. Die Ausg. Calcutta 1828 wird durch Beifügung von (1828) bezeichnet. (KERN).
+NJ.K	1:208	NYĀYAKOSA or Dictionary of the technical Terms of the NYĀYA Philosphy, by BHIMĀCHĀRYA YHALAKIKAR. Bombay 1875.
+NR2S.UP	1:209	NṚSIM̃HATĀPANIYOPANIṢAD, herausg. von WEBER in Ind. St. 9 und in der Bibl. ind.
+P	1:210	PĀṆINI.
+PAN4K4AD	1:211	PAŃCADAṆḌACCHATTRABANDHA, herausg. von WEBER.
+PAN4K4AR	1:212	NĀRADA'S PAŃCARĀTRA in der Bibl. ind.
+PAN4K4AT	1:213	ohne nähere Angabe PAŃCATANTRA, vollständige Ausg. von KOSEGARTEN. Mit Beifügung von ed. Bomb. --die Ausg. von BÜHLER und KIELHORN.
+PARA7C2	1:214	PARĀŚARA'S DHARMAŚĀSTRA (STENZLER).
+PA7R.GR2HJ	1:215	PĀRASKARA'S GṚHYASŪTRA, Ausg. von STENZLER.
+PARIBH	1:216	PARIBHĀṢĀ in PARIBHĀṢENDUŚEKHARA, Ausg. von KIELHORN.
+PAT.zuP	1:217	PATAŃJALI ZU PĀṆINI.
+PIN2D2OP	1:218	PIṆḌOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).
+PISCHEL,deGr.pr	1:219	PISCHEL, de Grammaticis prācriticis. Vratislaviae 1874.
+PRAB	1:220	PRABODHACANDRODAYA, Ausg. von BROCKHAUS.
+PRAC2NOP	1:221	PRAŚNOPANIṢAD in der Bibl. ind.
+PRA7JAC2K4ITTAT	1:222	PRĀYAŚCITTATATTVA (ROTH).
+PRAJOGAR	1:223	NĀRĀYAṆABHAṬṬA'S PRAYOGARATNA (STENZLER).
+PRASANNAR	1:224	JAYADEVA'S PRASANNARĀGHAVA (KERN).
+PRATA7PAR	1:225	PRATĀPARUDRIYA.
+PRIJ	1:226	PRIYADARŚIKĀ, Calcutta 18?? (CAPPELLER).
+Procc.A.S.B	1:227	Proceedings of the Asiatic Society of Bengal.
+PUSHPAS	1:228	PUṢPASŪTRA (WEBER).
+R	1:229	RĀMĀYANA. Das 1ste und 2te Kāṇḍa nach der Ausg. von SCHLEGEL, das 3--6te nach der von GORRESIO, das 7te nach der Bomb. Ausg., wenn nicht ausdrücklich eine andere Ausgabe genannt ist. Eine eingeklammerte Zahl bezieht ist sich auf ed. Bomb.
+RA7G4AN	1:230	RĀJANIGHAṆṬU, Hdschr. (ROTH).
+RA7G4AT	1:231	RĀJATARAM̃GIṆĪ. Die 6 ersten Bücher nach der Ausg. von TROYER. Die Beträge aus dem 7ten und 8ten Buche von KERN.
+RAGH	1:232	RAGHUVAM̃ŚA, Ausg. von STENZLER, wenn nicht ed. Calc. hinzuge- fügt wird.
+RATNAM	1:233	RATNAMĀLĀ. (ROTH).
+ROXB	1:234	Flora indica or description of Indian Plants. By the late WILLIAM ROXBURGH. Serampore 1832 (ROTH).
+R2TUS	1:235	RṬUSAM̃HĀRA, Ausg. von BOHLEN.
+R2V	1:236	ṚGVEDA (ROTH).
+R2V.PRA7T	1:237	PRĀTIŚĀKHYA zum ṚGVEDA.
+SADDH.P.4	1:238	das 4te Kapitel des SADDHARMAPUṆḌARĪKA, lithographirt in Parabole de l'Enfant egare. Par. PH. ED. FOUCAUX. Paris. 1854.
+SA7H.D	1:239	SĀHITYADARPAṆA in der Bibl. ind.
+SA7J	1:240	SĀYAṆA.
+SA7MAV.BR	1:241	SĀMAVIDHĀNABRĀHMAṆA, Ausg. von BURNELL.
+SAM5HITOPAN	1:242	SAM̃HITOPANIṢAD, Ausg. von BURNELL.
+SA7M5KHJAK	1:243	SĀM̃KHYAKĀRIKĀ, Ausg. von WILSON.
+SAM5NJ.UP	1:244	SAM̃NYĀSOPANIṢAD in der Bibl. ind. (GELDNER und ROTH).
+SAM5SK.K	1:245	ANANTADEVA'S SAM̃SKĀRAKAUSTUBHA, obl. fol.
+SA7RAS	1:246	SĀRASUNDARĪ, ein Commentar zu AK.
+SA7RA7V	1:247	SĀRĀVALI, citirt bei UTPALA ZU VARĀH. BṚH.
+SARVAD	1:248	SARVADARŚANASAM̃GRAHA in der Bibl. ind. (KERN).
+SARVOPAN	1:249	SARVOPANIṢATSĀRA in der Bibl. ind. (GELDNER und ROTH).
+SA7V	1:250	SĀVITRI, herausg. von Bopp.
+SHAD2V.BR	1:251	ṢAḌVIM̃ŚABRĀHMAṆA (WEBER).
+SIDDH.C2IR	1:252	SIDDHĀNTAŚIROMAṆI (KERN).
+Spr	1:253	Indische Sprüche, herausg. von O. BÖHTLINGK. 2te Aufl. Von 7614 an in Melanges asiatiques, T. VIII, S. 217. fgg. Ebendaselbst S. 203. fgg. stehen die durch "zu Spr. " bezeichneten Varianten.
+S.S.S	1:254	SAM̃GITASĀRASAM̃GRAHA, Calcutta 1932 (CAPPELLER).
+SUBHA7SHITAR	1:255	SUBHĀṢITARATNĀKARA, Bombay 1872.
+SUC2R	1:256	SUŚRUTA (ROTRH).
+SUPARN2	1:257	SUPARṆĀDHYA, herausg. von ELIMAR GRUBE in Ind. St. 14.
+SU7RJAD	1:258	SŪRYADEVAYAJVAN (KERN).
+SU7RJAS	1:259	SŪRYASDDHĀNTA in der Bibl. ind.
+SV	1:260	SĀMAVEDA (ROTH).
+SV.A7R	1:261	ĀRAṆYAKA zum SV. (ROTH).
+TAITT.A7R	1:262	TAITTIRIYĀRAṆYAKA in der Bibl. ind.
+TAITT.UP	1:263	TAITTIRIYOPANIṢAD in der Bibl. ind.
+TA7N2D2JA-BR	1:264	TĀṆḌYABRĀHMANA in der Bibl. Im grossen Wörterbuch als PAŃCAV. BR. citirt.
+TARKAS	1:265	TARKASAM̃GRAHA, Allahabad 1849(ROTH).
+TATTVAS	1:266	TATTVASAMĀSA, Mirzapore 1850(ROTH).
+TBR	1:267	TAITTIRIYA BRĀHMAṆA (ROTH).
+TRIK	1:268	TRIKĀṆḌAŚEṢA.
+TS	1:269	TAITTIRYASAM̃HITĀ (ROTH und WEBER).
+TS.PRA7T	1:270	PRĀTIŚĀKHYA zur TS. , Ausg. von WHITNEY.
+UG4G4VAL	1:271	UJJVALADATTA, Commentator der UṆĀDISŪTRA.
+UN2A7DIS	1:272	UṆĀDISŪTRA, herausg. von AUFRECHT.
+UTTARAR	1:273	UTTARARĀMACRITA, nach zwei Ausgaben, Calcutta 1831 und 1862.
+VA7GBH	1:274	VĀGBHAṬA'S ĀYURVEDADARŚANA (ROTH).
+VAG4RAS	1:275	VAJRASŪCI, Ausg. von WEBER.
+VAIDJABH	1:276	VAIDYABHĀṢYA (ROTH).
+VAITA7N	1:277	VAITĀNASŪTRA, Ausg, von GARBE.
+VA7JU-P	1:278	VĀYUPURĀṆA, nach Citaten in andern Werken.
+VA7LAKH	1:279	VĀLAKHILYA, die zwischen ṚV. 8, 84 und 49 eingeschobenen Lieder (ROTH).
+VA7MANA	1:280	VĀMANA'S KĀVYĀLAM̃KĀRAVṚTTI, Ausg. von CAPPELLER.
+VAM5C2ABR	1:281	VAM̃ŚABRĀHMAṆA, Ausg. von BURNELL (ROTH).
+VARA7H.BR2H	1:282	VARĀHAMIHIRA'S BṚHAJJĀTAKA (KERN).
+VARA7H.BR2H.S	1:283	VARĀHAMIHIRA'S BṚHATSAM̃HITĀ (KERN).
+VARA7H.JOGAJ	1:284	VARĀHAMIHIRA'S YOGAYĀTRĀ, herausg. von KERN in Ind. St. 10. 14 und 15.
+VARA7H.LAGH	1:285	VARĀHAMIHIRA'S LAGHUJĀTAKA. Die zwei ersten Adhjaja herausgegeben von WEBER in Ind. St. 2.
+Va7rtt	1:286	Vārttika.
+VA7S	1:287	VĀSANTIKĀ, Hdschr. (CAPPELLER).
+VA7SAV	1:288	VĀSAVADATTĀ in der Bibl. ind.
+VEN2I7S	1:289	VEṆĪSAM̃HĀRA, Ausg. von GRILL (CAPPELLER).
+Verz.d.B.H	1:290	WEBER, Verzeichniss der Berliner Handschriften.
+Verz.d.Oxf.H	1:291	AUFRECHT, Verzeichniss der Oxforder Handschriften.
+VET	1:292	VETĀLAPAŃCAVIM̃ŚATI in LA.
+VIDDH	1:293	VIDDHAŚĀLABHAŃJIKĀKHYANĀṬIKĀ in der Zeitschrift PRATNAKAMRANANDINI(CAPPELLER).
+VIKR	1:294	VIKRAMORVAŚI, Ausg. von BOLLENSEN.
+VIKRAMA7N5KAK4	1:295	VIKRAMĀÑKADEVACARITA, Ausg. von BÜHLER.
+VISHN2US	1:296	VIṢṆUSŪTRA, zur Herausgabe vorbereitet von Y. JOLLY (JOLLY)
+VP	1:297	VIṢṆUPURĀṆA ed. Bomb.
+VP.²	1:298	2te Auflage von WILSON's Uebersetzung des VIṢṆUPURĀṆA, herausgegeben von HALL.
+VS	1:299	VĀJASANEYISAM̃HITĀ (ROTH und WEBER).
+VS.PRA7T	1:300	PRĀTIŚĀKHYA zu VS in Ind. St. 4.
+WEBER,G4JOT	1:301	WEBER, Ueber den Vedakalender, Namens JYOTIṢAM.
+WEBER,KR2SHN2AG4	1:302	WEBER, Ueber die KṚṢṆJANMĀṢṬAMĪ. Berlin 1868.
+WEBER,Nax	1:303	WEBER, Die vedischen Nachrichten von den naxatra. Berlin 1860.
+WILSON,Sel.W	1:304	Select Works of H. H. WILSON.
+WISE	1:305	Commentary on the Hindu System of Medicine, by T. A. WISE. Calcutta 1845.
+Z.d.d.m.G	1:306	Zeitschrift der deutschen morgenlandischen Gesellschaft
+AINSLIE	2:307	AINSLIE, Materi indica. London 1826.
+A7NANDAL	2:308	ĀNANDALAHARI in HAEBELIN's Anthologie.
+BAUDH	2:309	BAUDHĀYANA, nach Citaten in andern Werken.
+BRAHMAVAIV.P	2:310	BRAHMAVAIVARTAPURĀṆA.
+BÜHLER,Rep.1872-73	2:311	BÜHLER, Report on Sanskrit Mss. 1872--73.
+C2A7NTIC2	2:312	ŚĀNTIŚATAKA in HAEBERLIN'S Anthologie.
+Cat.GUJAR	2:313	A Catalogue of Sanskrit Manuscripts contained in the private libraries of GUYARĀT, KĀṬHIĀVĀD, KATCHCHH, SINDH and KHĀDE'S. Compeld unter the superintendence of G. BÜHLER (ROTH).
+Cat.WILLMOT	2:314	A Catalogue of Sanskrit Mss. existing in the central provinces, prepared by order of E. WILLMOT Esq. (ROTH).
+C2I7LA7N5KA	2:315	ŚĪLĀÑKA'S Commentar zum ĀCĀRĀÑGASŪTRA, Calcutta 1878 (YACOBI).
+C2KDR	2:316	ŚABDAKALPADRUMA.
+C2OBH	2:317	ŚOBHANAMUNI'S ŚOBHANASTUTAYAS in Z. d. d. m. G. 32, 509. fgg. (YACOBI).
+C2RUT.(BR.)	2:318	ŚRUTABODHA, Ausg. von BROCKHAUS.
+CUNNINGHAM,Arch.Surv	2:319	CUNNINGHAM, Archaeological Survey of India.
+DAC2AK.(1925)	2:320	DAŚAKUMĀRACARITA, Calcutta 1234 {#saMvatsarE#} (CAPPELLER).
+DA7J	2:321	DĀYABHĀGA, Calcutta 1829.
+DEC2I7N	2:322	HEMACNDRA'S DEŚINĀMĀLĀ, Hdschr. (PISCHEL).
+DHU7RTAS	2:323	DHŪRTAS. wird von nun an nach der lithographirten Ausgabe von CAPPELLER citirt.
+FÜHRER,BR2H	2:324	Darstellung der Lehre von den Schriften in BṚHASPATI'S DHARMAŚĀSTRA. Inauguraldissertation von ALOIS ANTON FÜBER.
+GAN2IT.BHAGRAH	2:325	GAṆNITI, BHAGRAHAYUTYADHIKĀRA (KERN).
+GAN2IT.KAKSH	2:326	GAṆITA, KAKṢĀDHYĀYA (KERN).
+GAN2IT.SPASHT2	2:327	GAṆITA, SPAṢṬĀDHIKĀRA (KERN).
+GA7R.UP	2:328	GĀRUḌOPANIṢAD in der Bibl. ind.
+G4AT2A7DH	2:329	JAṬĀDHARA im ŚKDR.
+GOLA7DHJ.BHUV	2:330	GOLĀDHYĀYA, BHUVANAKOŚA (KERN).
+GR2HJA7S	2:331	GṚHYĀSAM̃GRAHA in der Bibl. ind.
+HA7LA	2:332	HĀLA. Citirt nach der neuen noch im Druck befindlichen Ausgabe von WEBER (CAPPELLER).
+HAM5SOP	2:333	HAM̃SOPANIṢAD in der Bibl. ind. (GELDNER).
+HANUM.UP	2:334	HANUMADUKTARĀMOPANIṢAD in der Bibl. ind. (GELDNER).
+HARIV.LANGL	2:335	LANGLOIS' Uebersetzung des Harivam̃śa.
+HA7SJ	2:336	HĀSY. wird von nun an nach der lithograph. Ausgabe von CAPPELLER citirt.
+HEM.PAR	2:337	HEMACANDRA'S PARIŚIṢṬAPARVAN, Hdschr. (YACOBI).
+Ind.Str	2:338	WEBER, Indische Streifen.
+J.A.S.Beng	2:339	Yournal of the Asiatic Society of Bengal. Part I. (History, Antiquities, &c. ).
+JOGAC2.UP	2:340	YOGAŚIKHOPANIṢAD in der Bibl. ind. (GELDNER).
+K4AITANJ	2:341	CAITANY. == CAITANYACANDRODAYA in der Bibl. ind. (PISCUEL).
+KALPAS	2:342	KALPASŪTRA, herausg. von H. YACOBI (YACOBI und KERN).
+K4A7N2	2:343	CĀṆAKYA in HAEBERLIN'S Anthologie.
+KAP	2:344	The Aphorisms of the Sankhya Philosophy, of KAPILA, Allahabad 1852.
+KA7RAN2D2	2:345	KĀRAṆḌAVYŪHA, Calcutta 1873(KERN).
+KA7T	2:346	KĀTANTRA, heraugsgegeben von EGGELING.
+KA7T2H	2:347	KĀṬHAKA Hdschr. (v. SCHRÖDER und WEBER).
+KA7T2H.GR2HJ	2:348	KĀṬHAKAGṚHYASŪTRA, Hdschr. (JOLLY).
+KAP.S	2:349	KAPIṢṬHALAKAṬHASAM̃HITA, Hdschr. (V. SCHRÖDER).
+K4U7LIKOP	2:350	CŪLIKOPANIṢAD in der Bibl. ind. (GELDNER).
+VARA7H.LAGHUG4	2:351	VARĀHAMIHIRA'S LAGHUJĀTAKA.
+MAGAVJ	2:352	Ueber zwei Parteischriften zu Gunsten der MAGA, resp. ŚĀKADVIPIYA BRĀHMANA. Von A. WEBER.
+MAHA7C2	2:353	MAHĀŚĀNTI, Hdschr. (ROTH).
+MAITR.PADDH	2:354	PADDHATI ZU MAITR. S. , Hdschr. (V. SCHRÖDER).
+MA7N.C2R	2:355	MĀNAVAŚRAUTASŪTRA, Hdschr. (V. SCHRÖDER).
+MA7N2D2.UP	2:356	MĀṆḌŪKYOPANIṢAD in der BIbl. ind.
+MOLESW	2:357	A Dictionary, Marāṭhi and English, compiled by Y. T. MOLESWORTH, Bombay 1857.
+Mon.d.B.A	2:358	Monatsberichte der Königlich Preussichen Akademie der Wissenschaften in Berlin.
+NA7DAR.UP	2:359	NĀDABINŪPANIṢAD in der Bibl. ind. (GELDNER).
+NIGH	2:360	YĀSKA'S NIRUKTA sammt den NIGHAṆṬAVAS, herausgegeben und erläutert von RUDOLPH ROTH.
+NIRN2AJAS	2:361	NIRṆAYASINDHU.
+OPP.CAT	2:362	List of Sanskrit Manuscripts in Private libraries of southern India. Compiled, arranged and indexed by GUSTAV OPPERT.
+PAN4K4AT.ed.orn	2:363	KOSEGARTEN, PANITSCHATANTRUM sive quinque partitum de moribus exponens. Pars secunda, textum sanscritum, ornatiorem tenens.
+RA7G4AV	2:364	RĀJAVALLABHA, nach Citaten ŚKDR.
+SETUB	2:365	SETUBANDHA, herausgegeben von SIEGFRIED GOLDSCHMIDT.
+TAL.BR	2:366	A legend from the TALAVAKĀRA or YAIMINIYA BRĀHMAṆA of the SĀMAVEDA by A. C. BURNELL, Mangalore 1878.
+TEG4OB.UP	2:367	TEJOBINDŪPANIṢAD in der Bibl. ind. (GELDNER).
+VA7STUV	2:368	VIŚVAKARMA'S VĀSTUVIDYĀ, Hdschr (KERN).
+VIC2VA	2:369	VIŚVAKOŚA (PISCHER).
+VIVA7DAK4	2:370	VIVĀDACINTĀMAṆI, Calcutta {#saMvat#} {#1234#} {#zAkE#} {#5678#} {#vaizakhE. #}
+VIVEKAV	2:371	VIVEKAVILĀSA im Yournal PRATNAKAMRANANDINI.
+VOP	2:372	VOPADEVA'S MUGDHABODHA, herausgegeben und erklärt von O. BÖHTLINGK.
+WEBER,Lit	2:373	Akademische Vorlesung über Indische Literaturgeschichte. Von ALBRECHT WEBER. Zweite vermehrte Auflage.
+WILSON,Sel.Spec	2:374	WILSON, Select Specimens of the Theatre of the Hindus.
+APARA7RKA	3:375	APARĀRKA (JOLLY).
+BHA7M	3:376	BHĀMATĪ in der Bibl. ind. (STENZLER).
+BR2HANM	3:377	BṚHANMANU, nach Citaten in verschiedenen juristischen Büchern(JOLLY).
+BR2HASP	3:378	BṚHASPATI, nach Citaten in verschiedenen jurischen Büchern (JOLLY).
+Cat.ALLAR	3:379	A Catalogue of Sanscrit Manuscripts in Oudh (ROTH).
+Cat.KIELH	3:380	Cat. C. PR.
+C2RUT	3:381	ŚRUTABODHA in der Zeitschrift für die Kunde des Morgenlandes, Bd. IV.
+C2UKRAN	3:382	ŚUKRANĪTI in OPPERT, On the army organization of the Ancient Hindus S. 107 (WEBER).
+DEVALA	3:383	DEVALA nach Citaten in verschiedenen juristischen Schriften (JOLLY).
+DONNER,PIN2D2	3:384	PIṆḌAPITṚYAYNA, von Dr. O. DONNER. Berlin. 1870.
+EITEL,Chin.B	3:385	Hand-Book for the student of Chinese Buddhism, by Rev. E. l. EITEL. London, 1870.
+GAN2ITA,MADHJA7M(A7DHJA7JA)	3:386	GAṆITA,MADHYĀM(ĀDHYĀYA)KERN.
+GOBH.C2RA7DDHAK	3:387	GOBHILA'S ŚRĀDDHAKALPA in der Bibl. ind.
+HAEB.Anth	3:388	HAEBERLIN'S Anthology, Calcutta 1847.
+HILLEBR.N	3:389	HILLEBRANDT'S altindisches Neu- und Vollmondsopfer.
+KA7D	3:390	KĀD. Die eingeklammerten Zahlen verweisen auf die Calc. Ausg. 1872.
+KAIVALJOP	3:391	KAIVALYOPANIṢAD in der Bibl. ind.
+KAT2HOP	3:392	KAṬHOP(ANIṢAD) in der Bibl. ind.
+KA7TJ(A7JANA)	3:393	KĀTY(ĀYANA) nach Citaten in verschiedenen juristischen Werken(JOLLY).
+KA7TJ.C2RA7DDHAK	3:394	KĀTYĀYANA'S ŚRĀDDHAKALPASŪTRA (STENZLER).
+K4AURAP	3:395	CAURAPAŃCĀŚAT, herausgegeben von M. ARIEL im Yornal aistique, 4me serie, Bd. XI, S. 469. fgg. (CAPPELLER).
+KUHN'S.Z	3:396	Zeitschrift für vergleichende Sprachforschung anf dem Gebiete der indogermanischen Sprachen.
+KUMA7RAS	3:397	KUMĀRAS. 8. FGG. finde man im 1ten Bande Pandit und besonders herausgegeben von TĀRĀNĀTHA TARKAVĀCHASPATI, Calcutta 1868.
+LIA	3:398	LASSEN'S Indische Alterthunmskunde.
+MBH.ed.Vardh	3:399	MBH. ed. Vardh. ist die auf Kosten des Fürsten von Vardhamāna (Burdwan) gedruckte Ausg. des MAHABHĀRATA. Sie enthält nur die 12 ersten Parvan.
+MEDHA7T	3:400	MEDHĀTITHI, ein Scholiast des MANU (JOLLY).
+MÜLLER,SL	3:401	A History of Ancient Sanskrit Literature. By MAX MÜLLER. 1859.
+MUN2D2.UP	3:402	MUṆḌAKOPANIṢAD in der Bibl. ind.
+OLD.Buddha	3:403	OLD. Buddha-Buddha. Sein Leben, seine Lehre, seine Gemeinde. Von HERMANN OLDENBERG. Berlin 1881.
+PRAG4A7PATI	3:404	PRAJĀPATI , nach Citaten in verschiendenen juristischen Werken (JOLLY).
+PR.P	3:405	PRACAṆḌAPĀṆḌAVA, EIN SCHAUSPIEL. HDSCHR. (CAPPELLER).
+RA7MAPU7RVAT.UP	3:406	RĀMAPŪRVATĀPANIYOPANIṢAD in der Bibl. ind.
+RASAR	3:407	RASAR. RASARATNĀKARA, Calcutta 1878 (ROTH).
+RASENDRAK4	3:408	RASENDRACINTĀMAṆI Calcutta 1878 (ROTH).
+SOMAKARMAPR	3:409	SOMAKARMAPRADĪPA des RĀMA, Hdschr. (ROTH).
+SUKHA7V	3:410	SUVAPNACNTĀṆI (PISCHEL).
+VAG4RAK4K4H	3:411	VAJRACCHEDIKĀ, herausgegeben von (F. MAX MÜLLER).
+VASISHT2HA	3:412	VASIṢṬHA, nach der Ausg. von Benares (JOLLY).
+VET.(U.)	3:413	VETĀLAPAŃCA VIM̃ŚATIKĀ, herausgegeben von HEINRICH UHLE.
+VJUTP	3:414	VYUPATTI, ein Sanskrit-Tibetisches Wörterbuch aus dem TAŃJUR (SCHIEFNER).
+VR2SHABH	3:415	VṚṢADĀNUJA im 3ten und 4ten Bande des Pandit (CAPPELLER).
+WEBER,RA7MAT	3:416	WEBER'S Ausg. RĀMATĀPANIYOPANIṢAD.
+WIND.SANC	3:417	FRIDERICI HENR. HUG. WINDIṢMANNI SANCARA sive de theologumenis Vedanticorum.
+BHA7M.V	3:418	BHĀMINIVILĀSA, Ausg. von ABELBERGAIGNER(CAPPELLER. )
+C2AM5K.VIG4	4:419	ŚAM̃KARAVIJAYA in der Bibl. ind.
+CANTOR	4:420	CANTOR, Geschichte der Mathematik (WINDISCH) .
+GAN2ITA,GRAHAK4K4H	4:421	GAṆITA,GRAHACCHĀYĀDHIKĀRA (KERN) .
+GAN2ITA,SU7RJAGR	4:422	GAṆITA,SŪRYAGRAHAṆĀDHIKĀRA (KERN) .
+GOVARDH	4:423	Govardhana's SAPTAŚATĪ (WEBER) .
+KAN2T2HAC2R.UP	4:424	KAṆṬHAŚRUTYUPANIṢAD in der Bibl. ind.
+KIELHORN,Rep	4:425	Report on the search for Sanskrit Mss. in the Bombay Presidency, during the year 1880-81. by F. KIELHORN(ROTH) .
+LOKAPR	4:426	LOKAPRAKĀŚA (JOLLY) .
+PRATIG4N4A7S	4:427	PRATIJŃĀS(ŪTRA) berausg. von A. WEBER.
+RA7G4AN	4:428	RĀJAN. 13 nach der Ausg. von R. GARBE.
+SADDH.P	4:429	SADDHARMAPUṆḌARĪKA (KERN) .
+SVAPNAK4(INTA7MAN2I)	4:430	SVAPNAC(INTĀMAṆI)PISCHEL .
+VI7RAM	4:431	VĪRAMITRODAYA, Khadirapura 1815(STENZLER) .
+ALAM5KA7RAR	5:432	ALAM̃KĀRARATNĀKARA des ŚOBHĀKARA, Deccan. Coll. Hdschr. No. 227 (PISCHER).
+ALAM5KA7RAS	5:433	ALAM̃KĀRASARVASVA von RUYYAKA, Deccan Coll. Hdschr. No. 231 (PISCHER).
+ALAM5KA7RAT	5:434	ALAM̃KĀRATILAKA, Hdschr. (AUFRECHT).
+ALAM5KA7RAV	5:435	ALAM̃KĀRAVIMARŚINĪ von JAYARATHA, Deccan Coll. Hdschr. No. 230 (PISCHER).
+ANARGHAR	5:436	ANARGHARĀGHAVA, Calcutta Śaka 1782 (AUFRECHT).
+ASAHA7JA	5:437	ASAHĀYA , ein Commentator des NĀRADA (JOLLY).
+BAUDH	5:438	BAUDH. (mit Angaben der Abschnitte) nach Mittheilungen von BÜHLER.
+Berl.Mon	5:439	Monatsbericht der Königlich Preussischen Akademie der Wissenschaften zu Berlin.
+BHADRAB	5:440	BHADRABĀHUCARITRA, herausgegeben von H. Y. YACOBI in Z. d. d. m. G. 38, 19. fgg. (YACOBI).
+BHARAT2AKA	5:441	BHARAṬAKADVĀTRIM̃ŚIKĀ, Hdschr. (AUFRECHT).
+BHAVISHJAP	5:442	BHAVIṢYAPURĀṆA Hdschr. (AUFRECHT).
+BHAVISHJOTT.P	5:443	BHAVIṢYOTT.P. , auch nach Mittheilungen von AUFRECHT.
+BURNELL,T	5:444	Classified Index to the Sanskrit Mss. in the Palace of Tanjore. By A. C. BURNELL.
+C2A7C2VATA	5:445	ŚĀŚVATA'S ANEKĀRTHASAMUCCAYA, herausgegeben von THEODOR ZACHARIAE.
+C2A7KTA7N	5:446	ŚĀKTĀNANDATARAM̃GIṆI Hdschr. (AUFRECHT).
+C2A7RN5G	5:447	ŚĀRÑG. PADDH. , auch nach Mittheilungen von AUFRECHT.
+C2IVA-P	5:448	ŚIVA-PURĀṆA (SK. , dschr. No. 126 in verzeichnis der Oxforder Handschriften (AUFRECHT).
+C2RIMA7LA7M	5:449	ŚRIMĀLĀMĀHĀTMYA, Hdschr. (AUFRECHT).
+DARPAD	5:450	DARPADALANA von KṢEMENDRA, Hdschr. (AUFRECHT).
+DATTAKAC2	5:451	DATTAKAŚIROMAṆI, Calcutta 1867 (JOLLY).
+DEVI7BHA7G	5:452	DEVĪBHĀGAVATAPURĀṆA, Hdschr. (AUFRECHT).
+DRAVJAC2	5:453	DRAVYAŚUDDHITATTVA, Hdschr. (AUFRECHT).
+GAN2ITA,K4ANDRAGR	5:454	GAṆITA,CANDRAGRAHĀDHIKĀRA (KERN).
+HARSHAK4	5:455	HARṢAC (1936), Bomb. Ausg. (KERN).
+KA7C2I7KH	5:456	KĀŚĪKHAṆḌA, HDSCHR. (AUFRECHT).
+K4AMPAKA	5:457	Ueber das CAMPAKAŚREṢṬHIKATHĀNAKAM, die Geschichte vom Kaufmann CAMPAKA. Herausgegeben von A. WEBER in Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin. Yahrgang 1883. S. 567. fgg. 885. fgg. Vgl. Mélanges asiatiques tirés du Bulletin de l'Académie Impériale des Sciences de St. Pétersbourg. Tome IX, S. 75. fgg.
+KATHA7RN2AVA	5:458	KATHĀRṆAVA , Hdschr. (AUFRECHT).
+KA7TJ.KARM	5:459	KĀTY(ĀYANA'S)KARMAPRADĪPA (STENZLER).
+KA7TJ	5:460	KĀTYĀYANA'S PARIBH (ĀṢĀS) IN 'Zwölf Hymnen des Rigveda, herausgegeben von ERNST WIDISCH'S. 169. fgg.
+KA7VJA7L	5:461	KĀVYĀLOKALOCANA, Hdschr. (AUFRECHT).
+KHAN2D2APR	5:462	KHAṆḌAPRAŚASTI im Pandit, Bed. 5 und 6 (AUFRECHT).
+K4HA7NDOGJAP	5:463	CHĀNDOGYAPARIŚIṢṬA nach Citaten in andern Werken (AUFRECHT).
+KULA7RN2AVA	5:464	KULĀRṆAVA , Hdschr. (AUFRECHT).
+LEUMANN,Aup.Gl	5:465	Glossar in. , Das Aupapātika Sūtra, herausgegeben von Dr. ERNST LEUMANN.
+MATSJAP	5:466	MATSYAPURĀṆA, Poona-Ausg. (AUFRECHT).
+M.MÜLLER,Ren	5:467	The Renaissanśe of Sanskrit Literature in M. MüLLER'S India what can it teach us? S. 281. fgg. Auch die vorangehenden Abschnitte werden so citirt.
+NA7RADA	5:468	NĀRADA (a. ) bezeichnet die ausführlichere Recension NĀRAD'S (JOLLY).
+PADDH	5:469	PADDHATI zu MĀN (AVA) GṚHY (ASŪTRA), Hdschr. (v. BRADKE).
+PADJA7VALI7	5:470	PADYĀVALĪ , Hdschr. (AUFRECHT).
+PA7RC2VAN	5:471	PĀRŚVANĀTHAKĀVYA, Hdschr. (AUFRECHT).
+PRA7JAC2K4ITTAV	5:472	PRĀYAŚCITTAVIVEKA, Hdschr. (AUFRECHT).
+PRAKRIJA7K	5:473	Notices of Sanskrit Mss. by RĀYENDRALĀLA MITRA.
+R2KT	5:474	ṚKTANTRA, herausgegeben von BURNELL (STENZLER).
+SADUKTIK	5:475	SADUKTIKARṆĀMṚTA von ŚRĪDHARADĀSA, Hdschr. (AUFRECHT).
+SAM5KSHEPAC2	5:476	SAM̃KṢEPAŚAM̃KARAJAYA von MĀDHAVA (AUFRECHT).
+SARASVATI7K	5:477	SARASVATĪKAṆṬHĀBHARAṆA, Hdschr. (AUFRECHT).
+SCHIEFNER,TA7RAN	5:478	TĀRĀNĀTHA'S Geschichte des Buddhismus in Indien, aus den Tibetschen übersetzt von ANTON SCHIEFNER.
+SUBHA7SHITA7V	5:479	SUBHĀṢITĀVALI von VALLABHADEVA, Hdschr. (AUFRECHT).
+UTTAMAK4	5:480	Ueber das UTTAMACARIKATHĀNAKAM, die Geschichte vom prinzen Trefflichst in Sitzungsserichte der Kön der Kön. Pr. Akademie der Ww- zu Berlin 1884, No. XVII.
+VA7MANAP	5:481	VĀMANAPURĀṆA, Hdschr. (AUFRECHT).
+VA7RA7HAP	5:482	VĀRĀHAPURĀNA , Hdschr. (YACOBI).
+VASISHT2HA	5:483	VASIṢṬHA nach der Ausgabe von FüHRER, Bombay 1883.
+VIKR.dra7v	5:484	KĀLIDĀSA'S VIKRAMORVAŚĪYAM nach drāvidischen Handschriften, herausgegeben von RICHARD PISCHERD in. , Monatsbericht der Königlich Preussischen Akademie der Wissenschaften zu Berlin"1875, S. 609. fgg.
+ZACH.Beitr	5:485	Beiträge zur indischen Lexicographie von THEODOR ZACHARIAE.
+Z.f.d.K.d.M	5:486	Zeitschrift für die Kunde des Morgenlandes.
+ALAM5KA7RAC2	6:487	ALAM̃KĀRAŚEKHARA, lith. Ausg. Benares 1923 (TH. AUFRECHT UND R. PI-AUCITY (ĀLAM̃KĀRA)) (R. PISCHEL).
+Bydragen	6:488	Bydragen (tot de Taal-, Land-en Volkenkunde van Nederlandsch Indie) (H. KERN).
+C2A7K	6:489	ŚĀK.Kāśm.  ist die von K. BURKHARD in den Sitzungsberichten der phil-hist. Klasse der Kais. Ak. d. Ww. in Wien, Bd. 107, veröffentlichte Kaśmirer Śakuntalā-Handschrift (C. CAPELLER).
+C2UKAS	6:490	ŚUKASAM̃DEŚA in Yournal of the Royal Asiatic Society of Great Britain & Ireland, Bd. XVI.
+G4A7TAKAM	6:491	JĀTAKAMĀLĀ, Hdschr. (H. KERN).
+K4ANDRA7LOKA	6:492	CANDRĀLOKAR. PISCHEL.
+KA7VJA7L	6:493	KĀVYĀLAM̃KĀRA des RUDRAṬA (R. PISCHEL).
+KSHEM	6:494	KṢEMENDRA'S KAVIKAṆṬĀBHARAṆA, herausgegeben von Y. SCHÖNBERG in den Sitzungsberichten der Phil-hist. Klasse der Kais. Ak. d. Ww. in Wien, Bd. 106 (C. CAPPELLER).
+NIDA7NAS	6:495	NIDĀNASŪTRA (A. WEBER).
+PARAMA7RTHA	6:496	PARAMĀRTHASĀRA (TH. AUFRECHT).
+RUDRAT2A7LAM5KA7RAT2	6:497	RUDRAṬĀLAM̃KĀRAṬIPPAṆAKA, auch RUDRAṬAKĀVYĀLAM̃KĀRAṬ. genannt (R. PISCHEL. )
+SAHR2DAJA7LOKA	6:498	SAHṚDAYĀLOKAR. PISCHEL.
+SARASVATI7K	6:499	SARASVATĪKAṆṬHĀBHARAṆA, Calcutta 1883 (CAPPELLER).
+SUBHA7SHITARATNABH	6:500	SUBHĀṢITARATNABHĀṆḌĀGĀRA (TH. AUFRECHT).
+TATTVAK	6:501	TATTVAKAUMUDI (H. Kern).
+VA7GBH	6:502	VĀGBH.AṬA'S ALAM̃KĀRA, Calcutta 1883 (CAPPELLER).
+WEBER	6:503	WEBER , (BHAG) (AVATI).
