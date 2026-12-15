@@ -1,0 +1,20 @@
+name: data-validate
+
+# Pilot caller for the org-wide reusable gate (sanskrit-lexicon/.github).
+# The checks live in the .github repository; this file only opts in.
+# Ported from PWG (.github/workflows/data-validate.yml) 15-12-2026,
+# epic E038 wave 1 / import map I5.
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: sanskrit-lexicon/.github/.github/workflows/data-validate.yml@main
