@@ -1,4 +1,4 @@
-_Created: 13-06-2026 · Last updated: 05-09-2026_
+_Created: 13-06-2026 · Last updated: 15-12-2026_
 
 # Changelog
 
@@ -9,6 +9,9 @@ dated maintenance snapshots; keep upcoming work under [Unreleased] until it is
 ready for a dated entry.
 
 ## [Unreleased]
+
+### Changed
+- Performance: [`abbrev/updateByLine.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/abbrev/updateByLine.py) (the universal correction-loop transaction tool) now reads/writes via builtin `open` + single join instead of per-line `codecs` streams, with precompiled change-line regexes. Semantics preserved exactly — including the codecs line-boundary fallback for exotic boundaries and the H8842 line-number `< 1` refusal carried over from local `main`; new [`abbrev/test_updateByLine.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/abbrev/test_updateByLine.py) locks exit codes, output bytes and no-output-on-error. Measured on the canonical 643,112-line `pw.txt` (interleaved medians): 2.1× with 5,000 changes, 2.8× with 50,000 changes; output byte-identical in both cases. The 17 per-issue historical copies under `pwkissues/`/`pwkvn/`/`vn-sch/`/`pw_ls/` are unchanged.
 
 ### Added
 - Preface smoke suite ported from PWG ([`tests/`](https://github.com/sanskrit-lexicon/PWK/tree/main/tests), H5799 pattern): locks the 5-page × DE/EN/RU front-matter contract, the combined [`pwpref_all.{de,en,ru}.md`](https://github.com/sanskrit-lexicon/PWK/tree/main/prefaces) completeness (TOC, section headings, scan-source notes) and exact build reproducibility; new CI job `smoke-tests`. Fixed [`prefaces/build_combined.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/prefaces/build_combined.py) so it reads the YAML block when a dated header precedes it (the 05-09-2026 header pass had silently broken regeneration) and keeps the per-file header/byline out of the combined body.
