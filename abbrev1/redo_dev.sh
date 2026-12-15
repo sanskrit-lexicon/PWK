@@ -1,3 +1,6 @@
+#!/bin/sh
+# H9049 (E038 wave 5): shebang added for the shellcheck error gate — the
+# script was shebang-less (SC2148); POSIX sh, run as "sh redo_dev.sh N".
 sfx="$1"
 if [ ! $1 ] ; then
     echo usage "sh redo_dev.sh N"
