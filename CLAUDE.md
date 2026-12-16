@@ -1,4 +1,4 @@
-_Created: 07-05-2026 · Last updated: 05-09-2026_
+_Created: 07-05-2026 · Last updated: 16-12-2026_
 
 # CLAUDE.md
 
@@ -56,9 +56,11 @@ flowchart LR
 
 ### Bibliography cross-reference pipeline (`pw_ls/pwbib/`)
 
-Sequential scripts refine `<ls>` tags and bibliography:
-- `crefmatch.py` — match correction references against bibliography
-- `pwbib1.py` — parse and update `pwbib1.txt`
+Sequential scripts refine `<ls>` tags and bibliography (Python 3
+since H9046/H9051, E038 wave 2 — `pwbib1.py` executes end-to-end
+under py3, locked by `tests/test_pwbib_pipeline.py`):
+- `pwbib1.py` — parse `pwbib0.txt` (via `pwbib_parse0.py`) and romanize AS titles to Unicode (`transcoder.py` + `as_roman.xml`), writing `pwbib1.txt`
+- `crefmatch.py` — match `pwbib1.txt` against the `sortedcrefs.txt` bibliography list
 - `fuzzymatch1/` and `fuzzywork/` — fuzzy matching for unresolved refs
 
 `bibminuscref.txt` and `crefminusbib.txt` are the two gap files driving the correction series (issues #18–#59).
@@ -81,8 +83,10 @@ sh xmlchk_xampp.sh pw
 
 ### Bibliography pipeline (from `pw_ls/pwbib/`)
 ```bash
-python crefmatch.py pw.txt pwbib0.txt crefmatch_log.txt
-python pwbib1.py pwbib1.txt pwbib1_out.txt
+# as_roman.xml is read from the cwd, so run from inside pw_ls/pwbib/
+python3 pwbib1.py pwbib0.txt pwbib1.txt
+python3 crefmatch.py pwbib1.txt ../pw_dhaval/abbrvwork/abbrvoutput/sortedcrefs.txt crefmatch.txt pwbib_new.txt pwbib_unused.txt > crefmatch_log.txt
+# or: sh redo.sh  (runs both steps)
 ```
 
 ### Abbreviation markup (from `abbrev/` or `pwkissues/issue88/`)

@@ -1,6 +1,6 @@
 # PWK Runbook
 
-_Created: 15-12-2026 · Last updated: 15-12-2026_
+_Created: 15-12-2026 · Last updated: 16-12-2026_
 
 _Dr. Mārcis Gasūns_
 
@@ -62,13 +62,25 @@ sh generate_dict.sh pw ../../pw
 sh xmlchk_xampp.sh pw
 ```
 
-Bibliography pipeline (from `pw_ls/pwbib/`) — **frozen py2 scripts**,
-see the py3-port child under epic E038 before trusting a rerun:
+Bibliography pipeline (from `pw_ls/pwbib/`) — **Python 3** since
+H9046/H9051 (E038 wave 2): `crefmatch.py`, `pwbib1.py` and its local
+deps `pwbib_parse0.py`/`transcoder.py` are ported, and `pwbib1.py`
+executes end-to-end under py3 (locked by
+[`tests/test_pwbib_pipeline.py`](tests/test_pwbib_pipeline.py)).
+Real chain (`as_roman.xml` is read from the cwd, so run from inside
+`pw_ls/pwbib/`):
 
 ```bash
-python crefmatch.py pw.txt pwbib0.txt crefmatch_log.txt
-python pwbib1.py pwbib1.txt pwbib1_out.txt
+python3 pwbib1.py pwbib0.txt pwbib1.txt
+python3 crefmatch.py pwbib1.txt ../pw_dhaval/abbrvwork/abbrvoutput/sortedcrefs.txt crefmatch.txt pwbib_new.txt pwbib_unused.txt > crefmatch_log.txt
 ```
+
+`sh redo.sh` runs exactly these two steps. The regenerated
+`pwbib1.txt` is byte-identical to the committed 2016 file (503
+records), so neither it nor `pwbib_parse0_log.txt` is regenerated;
+rerun into a scratch output and diff before overwriting any
+committed sidecar (`crefmatch_log.txt` drift is documented in the
+H9046 [`CHANGELOG.md`](CHANGELOG.md) entry).
 
 Maintained (py3, tested) bibliography tooling lives in
 `pw_ls/pwbib/authority/` (authority crosswalk, registry refresh,
