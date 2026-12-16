@@ -1,4 +1,4 @@
-_Created: 15-12-2026 · Last updated: 15-12-2026_
+_Created: 15-12-2026 · Last updated: 16-12-2026_
 
 # tests/fixtures/pwbib/ — H9046 crefmatch smoke fixtures
 
@@ -15,7 +15,7 @@ Nothing here is real PW data except where noted.
 | `crefs_fixture.txt` | 5 `@`-separated fields (abbrv, key1, key2, L, count) — the sortedcrefs format | Synthetic. `KAP`/`RV` match adjusted bib keys; `MBH` and `GHOST` match no bib key; `NEW1` is removed by the pwbib_new adjustment. |
 | `pwbib_new_fixture.txt` | `;` comments + `ABBRV …` lines — the [`pw_ls/pwbib/pwbib_new.txt`](https://github.com/sanskrit-lexicon/PWK/blob/main/pw_ls/pwbib/pwbib_new.txt) format | Synthetic. |
 | `pwbib_unused_fixture.txt` | `;` comments + bare keys | **Verbatim copy** of [`pw_ls/pwbib/pwbib_unused.txt`](https://github.com/sanskrit-lexicon/PWK/blob/main/pw_ls/pwbib/pwbib_unused.txt): `init_pwbib_unused` hard-compares the key set against the in-script `prev_pwbib_unusedkeys` list, so any synthetic variant would abort the run. |
-| `pwbib0_fixture.txt` | `+.ABBRV. == Title (vol. N)` / `.ABBRV. Raw title (vol. N)` — the [`pw_ls/pwbib/pwbib0.txt`](https://github.com/sanskrit-lexicon/PWK/blob/main/pw_ls/pwbib/pwbib0.txt) parseable format | Synthetic, for the pwbib1.py blocker test; its content is never reached under py3 (the script dies at import), but it is kept valid so the test can flip to a real run once the py2-only dependencies are ported. |
+| `pwbib0_fixture.txt` | `+.ABBRV. == Title (vol. N)` / `.ABBRV. Raw title (vol. N)` — the [`pw_ls/pwbib/pwbib0.txt`](https://github.com/sanskrit-lexicon/PWK/blob/main/pw_ls/pwbib/pwbib0.txt) parseable format | Synthetic, for the `test_pwbib1_fixture_smoke` execution test: `pwbib1.py` runs end-to-end under py3 on this fixture since its dependencies were ported (H9051; the H9046 blocker test it replaced asserted the old py2-import failure). |
 
 ## Notes
 

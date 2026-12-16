@@ -9,9 +9,10 @@
     details of fields written)
     Starts with as_roman.xml as per pw_dhaval
     Python 3 port 15-12-2026 (H9046, E038 wave 2): print() calls + utf-8
-    stdout.  NOTE: py3 EXECUTION is still blocked by the py2-only local
-    imports pwbib_parse0 and transcoder (print statements); this file
-    itself parses under py3 (see tests/test_pwbib_pipeline.py).
+    stdout.  py3 EXECUTION works end-to-end: the local imports
+    pwbib_parse0 and transcoder were ported the same day (H9051), so
+    this file runs under py3 on the fixture and the real chain
+    (see tests/test_pwbib_pipeline.py).
 """
 import codecs,sys,re
 # H9046 py3 port: force utf-8 stdout, matching the py2 .encode('utf-8') prints.
