@@ -159,7 +159,6 @@ unmarked class. It is a PWG-side candidate for M4, not adjudicated here.
 (b) The `<N>` counts in the PWG tooltip (A4) are historical, not current
 attestation: `a. a. O.` carries `<N>390</N>` against 12 tagged today,
 `Unterschrr.` 144 against 145. They must not be read as denominators.
-`rel.` was not probed in `pwg.txt`; its authority is the PWG tooltip row.
 
 ### 2.5 What the printed vol. 1 list is — and is not
 
@@ -265,10 +264,11 @@ printed work sigla (a bibliography concern, `pw_ls/pwbib`); PWK #12 / #15 /
 
 ## 6. Residuals filed with this plan
 
-| Tag | Residual | Owner |
-|---|---|---|
-| `@DO` | M1 chain registration sweep (edges + REUSE_INDEX + kosha note); and the H9092 executor must read §2.3 before running M3 | agent |
-| `@DECIDE` | `ebend.` tag-type policy: keep the 464 `<ls>ebend.…</ls>` as printed citations, or re-type to `<ab>` so the tooltip fires | MG |
+| Tag | Residual | Owner | Uprava GTD row (17-12-2026) |
+|---|---|---|---|
+| `@DO` | M1 chain registration sweep (edges + REUSE_INDEX + kosha note); and the H9092 executor must read §2.3 before running M3 | agent | `ZSI` |
+| `@DECIDE` | `ebend.` tag-type policy: keep the 464 `<ls>ebend.…</ls>` as printed citations, or re-type to `<ab>` so the tooltip fires | MG | `ZSJ` |
+| `@DO` | Merge PR #177 (this document) — the repository is PR-only for agents under the Uprava H4086 allowlist — then close H9090 | agent, after a human merge | `ZSK` |
 
 ## 7. Limits
 
@@ -276,10 +276,11 @@ printed work sigla (a bibliography concern, `pw_ls/pwbib`); PWK #12 / #15 /
   blob `affc899`; any change to either file moves them. The classifier and
   the overlap probe are re-runnable from the method in §2.
 - The §2.4 counts are exact-string occurrences over `pwg.txt` (a letter
-  directly before the label excludes the hit); only `a. a. O.` was classified
-  by container there: `folg.` has 41 of its 42 untagged occurrences inside
-  longer `<ab>` labels; `Aufl.` has 35 inside `<ls>` and 47 outside both tag
-  types — neither was adjudicated.
+  directly before the label excludes the hit). The container of the untagged
+  remainder was measured for three labels only: `a. a. O.` — 1,107, all
+  inside `<ls>`; `folg.` — 1 inside `<ls>`, 41 inside longer `<ab>` labels;
+  `Aufl.` — 35 inside `<ls>`, 47 outside both tag types. Only the first is
+  adjudicated in this plan.
 - The 303 / 304 difference in §2.5 is one printed entry the line pattern does
   not capture; it was not chased.
 - PWK vols. 2–7 front matter is not digitised (F4), so no ported gloss is a
