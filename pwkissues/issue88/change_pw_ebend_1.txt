@@ -1,0 +1,11 @@
+; ********************************************************
+; change_pw_ebend_1.txt  (Uprava H9092, plan M3; 17-12-2026)
+; the one untagged 'ebend.' of pw.txt — the exact active bad pattern of plan section 2.3.
+; install route (issue88 readme, fence F6):
+;   cp /c/xampp/htdocs/cologne/csl-orig/v02/pw/pw.txt temp_pw_0.txt
+;   python updateByLine.py temp_pw_0.txt change_pw_ebend_1.txt temp_pw_ebend_1.txt
+;   sh generate_dict.sh pw <devdir> ; xml validity ; then the consolidated csl-orig batch
+; base: csl-orig main 6fc1ae9, blob 4bd5ec4, sha256 f46715853cd3f841ec9c6f841acb852039304964e407a1efe8ec17b7af7bcc8c
+; ********************************************************
+557960 old <div n="1">— 2〉 {%erretten, befreien, — aus%} (<ab>Abl.</ab>). {#udDArita#} {{PAÑCAT. ed. KOSEG.-><ls>PAÑCAT. ed. Bomb. 2,41,10</ls>||20251003|Jim Funderburk|https://github.com/sanskrit-lexicon/PWG/issues/160/ (issue86fix)|}}. {#udDarita#} fehlerhaft ebend. <ls n="PAÑCAT. ed. Bomb.">2,12,7</ls> {{‹und ed.› KOSEG.114,17.141,10.->und <ls>PAÑCAT. 114,17.</ls> <ls n="PAÑCAT.">141,10</ls>.||20160118|Jim Funderburk.|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/237|inferred}}
+557960 new <div n="1">— 2〉 {%erretten, befreien, — aus%} (<ab>Abl.</ab>). {#udDArita#} {{PAÑCAT. ed. KOSEG.-><ls>PAÑCAT. ed. Bomb. 2,41,10</ls>||20251003|Jim Funderburk|https://github.com/sanskrit-lexicon/PWG/issues/160/ (issue86fix)|}}. {#udDarita#} fehlerhaft <ab>ebend.</ab> <ls n="PAÑCAT. ed. Bomb.">2,12,7</ls> {{‹und ed.› KOSEG.114,17.141,10.->und <ls>PAÑCAT. 114,17.</ls> <ls n="PAÑCAT.">141,10</ls>.||20160118|Jim Funderburk.|https://github.com/sanskrit-lexicon/CORRECTIONS/issues/237|inferred}}

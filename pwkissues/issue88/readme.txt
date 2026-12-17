@@ -429,3 +429,18 @@ lineadj 11-13-2023
 *******************************************************************
 *******************************************************************
 
+*********************************************************************
+12-17-2026  Uprava H9092 (plan M3)  docs/ABBREV_IMPROVEMENT_PLAN_2026-12-16.md
+
+ebend_classify.py  denominator of every 'ebend.' in pw.txt. Read only.
+  python ebend_classify.py <csl-orig/v02/pw/pw.txt>
+  848 = 382 <ab>ebend.</ab> + 387 <ls>ebend.</ls> + 77 <ls>ebend. ...</ls>
+      + 1 untagged (line 557960) + 1 word substring (hervorhebend., line 556062)
+  So the 'unmarked ~466' is NOT an unmarked population. No re-typing before a ruling (GTD ZSJ).
+
+change_pw_ebend_1.txt  the one untagged instance, in the updateByLine.py format.
+  python updateByLine.py temp_pw_0.txt change_pw_ebend_1.txt temp_pw_ebend_1.txt
+  1 transaction; line 557960: 'fehlerhaft ebend. <ls' -> 'fehlerhaft <ab>ebend.</ab> <ls'
+  NOT installed: generate_dict.sh + xmlchk not yet run; ships with the next
+  consolidated csl-corrections batch (too small for its own batch).
+  Base: csl-orig main 6fc1ae9, blob 4bd5ec4.
