@@ -10,6 +10,9 @@ ready for a dated entry.
 
 ## [Unreleased]
 
+### Added
+- Nightly bug hunt PWK 18.12.2026: 6 findings identified (HIGH off-by-one in `remove_lnums` auto-fixed, MEDIUM/LOW reported). Worktree-landed `BUGHUNT-FINDINGS-PWK-18.12.2026.md` at repo root via claimed worktree off `origin/main`, PR-merged.
+
 ### Changed
 - Performance: [`abbrev/updateByLine.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/abbrev/updateByLine.py) (the universal correction-loop transaction tool) now reads/writes via builtin `open` + single join instead of per-line `codecs` streams, with precompiled change-line regexes. Semantics preserved exactly — including the codecs line-boundary fallback for exotic boundaries and the H8842 line-number `< 1` refusal carried over from local `main`; new [`abbrev/test_updateByLine.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/abbrev/test_updateByLine.py) locks exit codes, output bytes and no-output-on-error. Measured on the canonical 643,112-line `pw.txt` (interleaved medians): 2.1× with 5,000 changes, 2.8× with 50,000 changes; output byte-identical in both cases. The 17 per-issue historical copies under `pwkissues/`/`pwkvn/`/`vn-sch/`/`pw_ls/` are unchanged.
 - Copy-refresh (GTD `ZKG`): the 17 frozen per-issue `updateByLine.py` copies are now byte-identical to the optimized [`abbrev/updateByLine.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/abbrev/updateByLine.py) — 12 plain copies verbatim, 5 copies (issue88/ablists, issue91, issue93, issue95, issue111) keeping their `sys.stdout.reconfigure(encoding='utf-8')` variant line. Verified per copy: mixed `new`/`ins`/`del`, CRLF and exotic-boundary inputs, and mismatch exit behaviour all match the canonical script, and a 5,000-change run on canonical `pw.txt` is byte-identical from plain and variant copies alike.
