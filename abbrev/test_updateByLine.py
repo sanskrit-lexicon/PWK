@@ -90,6 +90,21 @@ class TestUpdateByLine(unittest.TestCase):
     def test_old_mismatch_exits_1_no_output(self):
         self.assert_run(b"l1\nl2\n", b"1 old WRONG\n1 new X\n", 1, None)
 
+    def test_old_mismatch_diagnostic_is_plain_utf8_not_bytes_repr(self):
+        # py2-era print(out.encode('utf-8')) renders b'...' in py3,
+        # garbling every non-ASCII diagnostic. The mismatch report
+        # must carry the plain utf-8 text.
+        proc, out = run_update(
+            self,
+            "héllo wörld\n".encode("utf-8"),
+            "1 old WRONG\n1 new X\n".encode("utf-8"))
+        self.assertEqual(proc.returncode, 1)
+        self.assertIsNone(out)
+        self.assertIn(b"Change old text:", proc.stdout)
+        self.assertIn("héllo wörld".encode("utf-8"), proc.stdout)
+        self.assertNotIn(b"b'Change", proc.stdout)
+        self.assertNotIn(b"b'h", proc.stdout)
+
     def test_lnum_zero_exits_1_no_output(self):
         # H8842: line 0 must not silently edit the last line (recs[-1]).
         self.assert_run(b"l1\nl2\n", b"0 old l2\n0 new X\n", 1, None)
