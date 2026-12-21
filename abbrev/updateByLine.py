@@ -23,11 +23,16 @@
  Nov 27, 2018. Changed print X to print(X), for python3 compatibility.
 """
 #
-from __future__ import print_function
 import codecs
 import io
 import re
 import sys
+
+# py3 renders print(<bytes>) as a b'...' repr — the py2-era
+# encode-then-print idiom garbled every diagnostic that
+# carried non-ASCII text. Force utf-8 stdout and print plain str
+# (the H9046 pattern used by the pw_ls/pwbib py3 ports).
+sys.stdout.reconfigure(encoding='utf-8')
 
 _OLD_RE = re.compile(r'^([0-9]+) old (.*)$')
 _NEW_RE = re.compile(r'^([0-9]+) (new|ins|del) (.*)$')
@@ -63,9 +68,9 @@ class Change(object):
   if (not m) or (not m1):
    print('Change error(1) @ line %s:' % n)
    out= 'oldline=%s' % oldline
-   print(out.encode('utf-8'))
+   print(out)
    out= 'newline=%s' % newline
-   print(out.encode('utf-8'))
+   print(out)
    exit(1)
   self.chgcode = m1.group(2)
   nold = m.group(1)
@@ -76,9 +81,9 @@ class Change(object):
    print('Change error(2) @ line %s:' % n)
    print('nold(%s) != nnew(%s)' % (nold,nnew))
    out= 'oldline=%s' % oldline
-   print(out.encode('utf-8'))
+   print(out)
    out= 'newline=%s' % newline
-   print(out.encode('utf-8'))
+   print(out)
    exit(1)   
   self.lnumstr = nold # same as nnew
   self.oldtext = oldtext
@@ -121,7 +126,7 @@ def update(filein,changein,fileout):
   irec = lnum - 1 # since lnum assumed to start at 1
   try:
    oldrec = recs[irec]
-  except:
+  except IndexError:
    print("lnum error: ",change.lnumstr)
    exit(1)
   # oldrec is a list of lines, typically with just 1 line.
@@ -135,11 +140,11 @@ def update(filein,changein,fileout):
    print("CHANGE ERROR #2: Old mismatch line %s of %s" %(change.n,changein))
    print("Change record lnum =",lnum)
    out = "Change old text:\n%s" % change.oldtext
-   print(out.encode('utf-8'))
+   print(out)
    out = "Change old input:\n%s" % oldtext
-   print(out.encode('utf-8'))
+   print(out)
    out = "line from %s:" % filein
-   print(out.encode('utf-8'))
+   print(out)
    exit(1)
   code = change.chgcode
   # update counter

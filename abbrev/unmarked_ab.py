@@ -2,7 +2,6 @@
 """unmarked_ab.py
  
 """
-from __future__ import print_function
 import sys, re,codecs
 import digentry
 
