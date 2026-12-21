@@ -1,7 +1,7 @@
-"""Regression tests for the pwkvn digentry copies (21-12-2026 pass).
+"""Regression tests for the legacy digentry copies (PR #180 + GTD ZV2, 21-12-2026).
 
-The three legacy copies under the declared-py2 prefix ``pwkvn/`` were
-fixed to match the canonical [`abbrev/digentry.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/abbrev/digentry.py)
+The twenty legacy copies under the declared-py2 prefixes ``pwkvn/``
+(3) and ``pwkissues/`` (17) were fixed to match the canonical [`abbrev/digentry.py`](https://github.com/sanskrit-lexicon/PWK/blob/main/abbrev/digentry.py)
 (PR #179 fixes, propagated 21-12-2026):
 
 - plain-str diagnostics under forced utf-8 stdout (no ``b'...'`` repr);
@@ -35,6 +35,13 @@ COPIES = [
     (REPO / "pwkvn" / "step1" / "althws" / "digentry.py", "L", "L"),
     (REPO / "pwkvn" / "step0" / "meta" / "digentry.py", "n", "n"),
 ]
+# The 17 frozen copies under pwkissues/ (GTD ZV2 pass, 21-12-2026):
+# byte-census showed ALL of them standard pre-fix (0617e8cc..., no
+# <n>-style variants — unlike pwkvn/step0/meta), each wholesale-copied
+# from the canonical post-fix abbrev/digentry.py.
+for _rel in sorted(_p for _p in (REPO / "pwkissues").rglob("digentry.py")
+                   if "__pycache__" not in _p.parts):
+    COPIES.append((_rel, "L", "L"))
 
 
 def _load(path, tag):
