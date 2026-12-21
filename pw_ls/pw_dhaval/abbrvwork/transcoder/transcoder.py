@@ -2,6 +2,15 @@
 #-*- coding:utf-8 -*-
 
 """ Python version of transcoder. 
+    Python 2 FROZEN (declared 21-12-2026, GTD ZV1): this copy still uses
+     bare unichr()/xrange() and py2 print statements — it crashes under
+     Python 3 (unichr undefined at line ~217). Its callers in
+     pw_ls/pw_dhaval/abbrvwork/ (abbrv.py, stdabbrv.py) are py2-frozen
+     research artifacts of the same lane (declared-py2 prefix in
+     ruff.toml); porting this module alone would break the py2 lane
+     without making it py3-runnable. Ported sibling:
+     pw_ls/pwbib/transcoder.py (H9051). Do NOT run under py3.
+
     Uses built-in library xml.etree.ElementTree,
     rather than lxml.
 """ 
