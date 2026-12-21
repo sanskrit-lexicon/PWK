@@ -4,8 +4,11 @@
   and generate a list of Entry objects
   Adapted for temp_pwkvn_22.txt
 """
-from __future__ import print_function
 import sys,re,codecs
+
+# Same H9046-pattern fix as updateByLine.py: py3 print(<bytes>)
+# renders a b'...' repr; force utf-8 stdout, print plain str.
+sys.stdout.reconfigure(encoding='utf-8')
 
 class Entry(object):
  Ldict = {}
@@ -26,6 +29,10 @@ class Entry(object):
   self.lsarr = []
   
 def init(filein):
+ # Ldict is a class-level registry: reset it per parse, or a second
+ # init() in the same process falsely reports duplicate <n> values
+ # from the first file. Duplicate detection within one file stands.
+ Entry.Ldict.clear()
  # slurp lines
  with codecs.open(filein,encoding='utf-8',mode='r') as f:
   lines = [line.rstrip('\r\n') for line in f]
@@ -49,7 +56,7 @@ def init(filein):
    elif line.startswith('<n>'):  # error
     print('init_entries Error 1. Not expecting <L>')
     print("line # ",idx+1)
-    print(line.encode('utf-8'))
+    print(line)
     exit(1)
    else: 
     # keep looking for <LEND>
@@ -62,7 +69,7 @@ def init(filein):
    elif line.startswith('<LEND>'): # error
     print('init_entries Error 2. Not expecting <LEND>')
     print("line # ",idx+1)
-    print(line.encode('utf-8'))
+    print(line)
     exit(1)
    else: 
     # keep looking for <L>
