@@ -50,7 +50,7 @@ csl-orig batched-PR delivery rule.
 |---|---|---|
 | 1 | Live-verify the two re-runnable pipelines (`verbs01/redo.sh`, `pw_ls/pwbib/redo.sh`) against current siblings and record the fresh counts in the manual (the AMAR manual's "measured, not copied" standard) | open |
 | 2 | Deduplicate the vendored engine: pick a canonical `updateByLine.py`/`digentry.py`/`transcoder.py` (or vendor from [sanskrit-util](https://github.com/sanskrit-lexicon/sanskrit-util)) and note per-folder copies as frozen | open |
-| 3 | Add a `docs/` decision note on the pwbib display layer (deploy `sortbib.txt` → `disp.php`, or retire the 2016 artifacts) — resolves manual appendix §5 | open |
+| 3 | Add a `docs/` decision note on the pwbib display layer (deploy `sortbib.txt` → `disp.php`, or retire the 2016 artifacts) — resolves manual appendix §5 | decision prep brought 22-12-2026: [`pw_ls/pwbib/displayprep/DEPLOY_OR_RETIRE_PROPOSAL_2026-12-22.md`](https://github.com/sanskrit-lexicon/PWK/blob/main/pw_ls/pwbib/displayprep/DEPLOY_OR_RETIRE_PROPOSAL_2026-12-22.md) (inventory + both options costed; recommends deploy gated on the Cologne sqlite wiring statement; MG D3 ruling pending) |
 | 4 | Fix the `abbrev1/readme.txt` landmine at source: move the pasted OLD-notes block into `abbrev/readme.txt` or mark each command block with its home directory | open |
 | 5 | Guard the validate-then-restore scripts (`redo_dev.sh`, `redolocal.sh`) with a trap so an aborted run still restores `csl-orig` | open |
 | 6 | Extend the manual with a worked end-to-end example the day a new `pwkissues/issueNNN/` is actually opened (real counts, real change file) | open |
